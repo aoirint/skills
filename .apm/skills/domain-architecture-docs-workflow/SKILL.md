@@ -232,6 +232,9 @@ the source when they change together; link it to a shared operation rather than 
 operation. Verify commands, paths, environment
 variables, CI jobs, package contents, and release targets against the repository.
 
+When readers look up a task to run it, use
+[command examples](references/command-examples.md).
+
 ### 5. Migrate without losing information
 
 Apply this checklist when reorganizing existing documentation. The passage map
