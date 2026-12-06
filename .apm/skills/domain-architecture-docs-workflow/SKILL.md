@@ -232,8 +232,10 @@ the source when they change together; link it to a shared operation rather than 
 operation. Verify commands, paths, environment
 variables, CI jobs, package contents, and release targets against the repository.
 
-When readers look up a task to run it, use
-[command examples](references/command-examples.md).
+When readers look up a task to run it, use a heading or label that names the task. Put a complete
+example there, with any prerequisites, inputs, or working directory the reader needs. Keep
+dependent steps in order, and group related examples or options when readers compare them or
+consult them as a list.
 
 ### 5. Migrate without losing information
 

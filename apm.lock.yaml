@@ -923,7 +923,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:853018cd643a7b1fd442788cdecae11e648dcd8943d22df34b67a924b27f242c
+  content_hash: sha256:c02a1691faa308e9c6ddc2f10101b392dab4587559bfd3e0bae6128f0586b3df
 - kind: project-relative
   target: codex
   value: .agents/skills/domain-architecture-docs-workflow/agents/openai.yaml
@@ -933,15 +933,6 @@ deployments:
   - .
   active_owner: .
   content_hash: sha256:92810bc64095da4048cb1dd60630a03ec4eec9397aa88dcfcb4bd50ccbd14ee9
-- kind: project-relative
-  target: codex
-  value: .agents/skills/domain-architecture-docs-workflow/references/command-examples.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  active_owner: .
-  content_hash: sha256:6b885cc2a24af0a5dd3f12ca5ae162b49ff37593c022da89480c5dab8d0ed675
 - kind: project-relative
   target: codex
   value: .agents/skills/domain-architecture-docs-workflow/references/visual-documentation-assets.md
@@ -2736,7 +2727,6 @@ local_deployed_files:
 - .agents/skills/domain-architecture-docs-workflow/README.md
 - .agents/skills/domain-architecture-docs-workflow/SKILL.md
 - .agents/skills/domain-architecture-docs-workflow/agents/openai.yaml
-- .agents/skills/domain-architecture-docs-workflow/references/command-examples.md
 - .agents/skills/domain-architecture-docs-workflow/references/visual-documentation-assets.md
 - .agents/skills/english-prose-quality-check
 - .agents/skills/english-prose-quality-check/README.md
@@ -3010,9 +3000,8 @@ local_deployed_file_hashes:
   .agents/skills/docker-quality-check/references/registry-image-deletion.md: sha256:a02688f52be5fccef96a2f25a70451eb8c579a46aa21ce27ee57ebc3a3f71a7e
   .agents/skills/docker-quality-check/references/runtime-isolation-validation.md: sha256:7eaadd59b0db06e156e52013e1beafaef8eb04ea47954a8db6e577a224cd8e02
   .agents/skills/domain-architecture-docs-workflow/README.md: sha256:e1486f65a56133bd07b061d1d7d25988246956a15e4c03bc3b416d2f88a5f1b3
-  .agents/skills/domain-architecture-docs-workflow/SKILL.md: sha256:853018cd643a7b1fd442788cdecae11e648dcd8943d22df34b67a924b27f242c
+  .agents/skills/domain-architecture-docs-workflow/SKILL.md: sha256:c02a1691faa308e9c6ddc2f10101b392dab4587559bfd3e0bae6128f0586b3df
   .agents/skills/domain-architecture-docs-workflow/agents/openai.yaml: sha256:92810bc64095da4048cb1dd60630a03ec4eec9397aa88dcfcb4bd50ccbd14ee9
-  .agents/skills/domain-architecture-docs-workflow/references/command-examples.md: sha256:6b885cc2a24af0a5dd3f12ca5ae162b49ff37593c022da89480c5dab8d0ed675
   .agents/skills/domain-architecture-docs-workflow/references/visual-documentation-assets.md: sha256:967e49ba1593e58753ff48c94394d0edcadfba55574151f91cf7679d6aa7b774
   .agents/skills/english-prose-quality-check/README.md: sha256:2e908b0e5929bba8880ef6677f1a0355015c4e6297b01c3db512a09bb59b4de9
   .agents/skills/english-prose-quality-check/SKILL.md: sha256:db9a3a784d2901c6adb809a1a9f16c1f902da4c8ee1d537c3d2ef38005dbaf84
