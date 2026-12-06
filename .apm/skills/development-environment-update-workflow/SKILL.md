@@ -126,10 +126,15 @@ compatibility inputs here; changing them requires an authorized repository scope
 ### Apply and verify
 
 1. Execute only the authorized operations after their gates pass. Capture the
-   relevant prior versions, configuration, and restoration information without
-   overwriting existing backups or exposing secrets. Preserve file metadata
-   where required by the owning procedure. Recheck candidate identity and the
-   actual package transaction before mutation; stop on changed artifacts,
+   relevant prior versions and recovery information. For a tracked configuration
+   file, record a commit that reproduces its current bytes and check both staged
+   and unstaged changes before relying on Git for recovery. Use an isolated
+   worktree when it contains the intended state. If recovery needs bytes or file
+   metadata unavailable from Git or the owning manager, save only the required
+   files and metadata in a task-specific temporary location and record the exact
+   paths. Avoid exposing secrets or overwriting existing copies. Recheck
+   candidate identity and the actual package transaction before mutation. Stop
+   on changed artifacts,
    unexpected removals, privilege requirements, or dependency expansion.
 2. Apply a small coherent group, then verify before continuing. Confirm the
    effective executable path, owner, version, and project-selected runtime in
@@ -149,7 +154,11 @@ compatibility inputs here; changing them requires an authorized repository scope
    rollback from a backup's existence alone; verify the restored resolution
    and representative workload. Report a recovery blocker if restoration is
    unavailable, destructive, or outside authorization.
-5. Report observed baseline, decision, exact applied changes, effective versions,
+5. Remove only this task's temporary copies after the required checks pass
+   or rollback is verified. If a required restart or recovery is pending,
+   record the retained paths, reason, and remaining check. Remove those copies
+   when that check passes or the replacement is explicitly accepted.
+6. Report observed baseline, decision, exact applied changes, effective versions,
    check results, deferred targets, coverage gaps, and remaining exception or
    restart follow-up. Distinguish a proposal, successful installer exit,
    verified command resolution, and demonstrated project compatibility.

@@ -66,7 +66,11 @@ canonical ordinal.
 
 On resume, reconstruct—not merely read—the semantic fingerprint. Rehash the part, require the complete schema and exact
 key/range arrays, verify non-null/type rules, per-stratum contributions, semantic invariants, and sidecar identity, then
-rebuild the ordered root. Quarantine mismatches by rename.
+rebuild the ordered root. Quarantine mismatches by renaming the affected data and sidecars away from the
+resumable paths, without overwriting prior attempts. Record the paths and rejection reason. Remove this temporary
+quarantine after the replacement passes the same checks and the ordered root is rebuilt. If the rebuild fails,
+keep the quarantine through diagnosis and retry. If the run is abandoned, remove it after diagnosis or record it
+as retained evidence with a specific review or expiration condition. Preserve sealed runs and their lineage.
 
 Before the expensive pass, require small fixtures for contract/schema parsing, scalar JSON types, CLI and canonical-path
 guards, partial-output rejection, partition closure, atomic publication, rare RNG fallback, threshold inclusivity, float

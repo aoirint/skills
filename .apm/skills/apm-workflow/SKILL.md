@@ -58,8 +58,9 @@ its detailed procedure.
    | Reconcile notices, remove a third-party dependency, or complete the handoff | [Notices and completion checks](references/completion.md) |
 
 3. Follow the selected procedure's ordering and stop conditions. Before a
-   lockfile rebuild, preserve ownership evidence and back up only exact verified
-   generated collision paths using the migration procedure. A collision,
+   lockfile rebuild, record the lockfile recovery source and preserve ownership
+   evidence. Move only exact, verified generated collision paths using the
+   migration procedure. A collision,
    missing selected output, unexpected lock rewrite, integrity failure, or
    unresolved target discrepancy is not a clean deployment.
 4. After deployment, review refs, hashes, generated output and staged changes;

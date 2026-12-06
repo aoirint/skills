@@ -62,10 +62,11 @@ description: >-
 
 5. Before editing a privileged Linux configuration file or Windows host configuration such as `.wslconfig`, show the
    exact file, intended change, expected effect, restart requirement, and rollback path. Preserve the original
-   content and applicable Linux mode/ownership or Windows metadata in a collision-resistant backup. If the file was
-   absent, record that fact and the hash of the exact task-created bytes. Restore absence only after confirming the
-   path is still a regular file with that hash; any mismatch or replacement blocks deletion as a possible later user
-   change. Do not overwrite or remove unrelated later user changes.
+   content and applicable Linux mode/ownership or Windows metadata in a task-specific temporary backup. Use a
+   collision-resistant location with access restricted to the account performing the recovery. Record the exact
+   backup paths. If the file was absent, record that fact and the hash of the exact task-created bytes. Restore absence
+   only after confirming the path is still a regular file with that hash. Any mismatch or replacement blocks deletion
+   as a possible later user change. Do not overwrite or remove unrelated later user changes.
 
 6. Apply the smallest change that addresses the observed failure. Validate syntax before restarting. For systemd
    units, run `systemd-analyze verify`, `systemctl daemon-reload`, and the narrow unit start or enable operation.
@@ -76,6 +77,11 @@ description: >-
    will end. Obtain explicit confirmation before `wsl.exe --shutdown` because it stops every running WSL
    distribution. After restart, recheck the current boot logs, unit result, and actual mount or process state. If
    restart is not confirmed or cannot be observed, defer and mark restart verification unverified.
+
+8. Remove this task's temporary copies after the required validation, including any restart, passes or after
+   verified restoration of the prior files and behavior. If verification is deferred or restoration is blocked,
+   record the exact retained paths, why they are still needed, and the remaining check. Remove the copies when
+   that check passes or the replacement is explicitly accepted.
 
 For diagnosis-only or evidence-incomplete work, keep observed facts, sanitized evidence gaps, hypotheses, planned
 changes, applied changes, and post-change verification separate. Leave unavailable configuration, logs, and restart
@@ -144,7 +150,7 @@ processing `fstab` before the DrvFs source exists.
 
 - Record the original symptom and baseline. Record an evidence-backed cause when established; otherwise record the
   remaining hypotheses and evidence gap without inventing a pass.
-- Preserve a rollback artifact for every privileged file changed.
+- Record the recovery source for each changed privileged file and account for each temporary copy at handoff.
 - Pass configuration-specific validation without suppressing real errors.
 - Verify the requested behavior after the required WSL restart, or clearly leave that restart verification to the
   user.

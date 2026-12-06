@@ -43,11 +43,10 @@
    APM 0.37 introduced lockfile v4. APM 0.36.1 and older refuse v4, so coordinate
    the CLI and lockfile migration across affected machines and CI runners. See
    the [0.37.0 release notes](https://github.com/microsoft/apm/releases/tag/v0.37.0).
-   If migration requires a rebuild, preserve the old lockfile and ownership
-   evidence as described below. Remove only the validated project lockfile,
-   run `apm lock`, review the result, and complete the deployment ledger
-   before the frozen install and audit checks below. Do not edit `apm_version` by hand. Review lock-format changes
-   separately from dependency updates.
+   If migration requires a rebuild, record how to recover the old lockfile
+   and preserve its ownership evidence as described below. Do not edit
+   `apm_version` by hand. Review lock-format changes separately from dependency
+   updates.
 6. If the lockfile records a newer, not-yet-eligible APM version, do not execute
    that CLI merely to preserve its generator version. Report the mismatch and
    wait for maintainer direction before the destructive regeneration in step 5.
@@ -80,24 +79,15 @@ Skill or resource from the new lockfile.
 2. Identify collisions in the actual target root. Distinguish paths owned by the old
    APM ledger from project-authored Skills, files owned by another package, and unknown
    local content. Never move or delete a path whose ownership is ambiguous.
-3. Before removing the old lockfile, move only the exact, verified APM-owned generated
-   collision paths to a task-specific temporary backup outside the repository. Preserve
-   relative paths and hashes so the old deployment can be restored. Do not use
-   `--force` to overwrite a collision or clear the entire agent target.
-4. Remove only the validated project lockfile, regenerate it with the selected CLI,
-   and complete the deployment ledger using section 1.2 before the frozen install.
-   A skipped-file or collision warning is a blocker, even when the command exits
-   successfully.
-5. Compare the new package list, requested Skill subsets, deployed paths, and target
-   roots with the manifest and the old snapshot. Every removed or added path needs an
-   expected dependency or generator explanation; an unexpectedly missing selected
-   Skill is lock-generation failure.
-6. Run `apm audit --ci` and directly verify representative restored files and hashes.
-   If regeneration, installation, comparison, or audit fails, restore the old lockfile
-   and backed-up paths instead of accepting a partial deployment.
-7. Delete the temporary backup only after the new lockfile, deployed output, diff, and
-   audit all pass. Record any ownership ambiguity or tool collision behavior in the
-   handoff.
+3. Before removing the old lockfile, record the recovery source in section 1.2.
+   Move only the exact, verified APM-owned generated collision paths to a
+   task-specific temporary location outside the repository. Preserve relative paths
+   and hashes so the old deployment can be restored. Do not use `--force` to
+   overwrite a collision or clear the entire agent target.
+4. Remove only the validated project lockfile, then use section 1.2 to regenerate
+   it with the selected CLI and verify the deployment. Apply that section's recovery
+   and cleanup steps to the entire rebuild, including failures while moving files.
+   Record any ownership ambiguity or tool collision behavior in the handoff.
 
 ### 1.2 Complete a new or rebuilt deployment ledger
 
@@ -110,9 +100,16 @@ files**; failure does not imply that the target is unchanged. See the
 Use this preparation only for an approved new deployment, source change, or
 lockfile rebuild. Ordinary repeat installs and CI remain frozen.
 
-1. Preserve the prior lockfile and exact verified owned output as in section
-   1.1. For a first deployment, inventory existing target files and ownership
-   before installing; do not overwrite unmanaged or ambiguously owned paths.
+1. Record how to recover the prior lockfile before the first write. If it is
+   tracked, check both staged and unstaged changes and confirm the recorded
+   commit can reproduce the current working-tree bytes. Use that commit for
+   comparison and path-specific recovery when both checks are clean. Otherwise
+   use a clean worktree if it contains the intended starting state, or preserve
+   the exact prior lockfile in the task's temporary location without changing
+   the index. Record an absent lockfile as absent. Inventory existing target
+   files and ownership before installing. For a rebuild, move only verified
+   collisions as in section 1.1. Stop before overwriting unmanaged paths,
+   ambiguously owned paths, or uncommitted edits to other deployed files.
 2. Run `apm lock` and review the resolved full SHAs, selected Skills, targets,
    and expected output changes. Record that snapshot. CLI migration alone does
    not approve dependency updates; stop on an unapproved resolution change.
@@ -126,8 +123,11 @@ lockfile rebuild. Ordinary repeat installs and CI remain frozen.
    ref, or unexplained ownership/path change requires restoration and a stop.
 5. Run `apm install --frozen`, verify that the lockfile bytes remain unchanged,
    then run `apm audit --ci` and verify actual target/file hashes. Review the
-   complete diff before committing. Keep the backup until all checks pass.
-6. On any failure, inspect partial output and restore the prior lockfile and
-   exact backed-up files; remove only newly created paths whose ownership is
-   proven by this attempt. If ownership or restoration cannot be established,
-   stop and report the remaining state rather than clearing the target.
+   complete diff before committing. Remove the task's temporary copies and
+   confirm their removal once all checks pass.
+6. On any failure, inspect partial output, restore the prior lockfile and
+   exact moved files, and remove only newly created paths proven to belong to
+   this attempt. Preserve later edits and the existing index. Verify the restored
+   bytes and remove the task's temporary copies. If recovery is blocked, record
+   the exact retained paths, reason, and remaining recovery check. Remove those
+   copies after verified recovery or explicit acceptance of the replacement.

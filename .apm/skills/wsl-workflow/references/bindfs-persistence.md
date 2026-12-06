@@ -98,15 +98,15 @@ This failure has a recognizable evidence chain:
 This points to ordering, not malformed bindfs options. Remove only the affected bindfs entries from `/etc/fstab` and
 represent them as explicit systemd mount units. Leave unrelated `fstab` entries and `/etc/wsl.conf` settings intact.
 
-Before editing, create a collision-resistant backup while preserving metadata, for example:
+Before editing, create a root-only task directory and preserve the file and its metadata, for example:
 
 ```shell
-backup=/etc/fstab.backup.$(date -u +%Y%m%dT%H%M%SZ)
-sudo test ! -e "$backup" || { printf 'backup already exists: %s\n' "$backup" >&2; exit 1; }
-sudo cp --preserve=mode,ownership,timestamps /etc/fstab "$backup"
+backup_dir=$(sudo mktemp -d /var/tmp/wsl-bindfs.XXXXXXXX) || exit 1
+sudo cp --preserve=mode,ownership,timestamps -- /etc/fstab "$backup_dir/fstab"
 ```
 
-Record the resolved backup path. Refuse to overwrite an existing backup.
+Record the resolved backup path and verify the copy before editing. If copying fails, stop and remove the
+incomplete copy and empty task directory once the original is confirmed intact.
 
 ## Explicit systemd mount unit
 
@@ -118,9 +118,8 @@ Record the resolved backup path. Refuse to overwrite an existing backup.
 
    Inspect the resolved path under `/etc/systemd/system` before writing. For every affected `.mount`, `.path`, or
    readiness unit, record file existence and hash plus `systemctl is-enabled` and `systemctl is-active` results. If
-   a unit file already exists, preserve it in a collision-resistant, metadata-preserving backup and record that
-   path. For a new file, record removal of that exact file as its rollback. Never overwrite an existing unit without
-   a reviewed backup.
+   a unit file already exists, preserve its metadata in the same task directory under a distinct filename, and
+   record and verify the copy before editing. For a new file, record removal of that exact file as its rollback.
 
 2. Create `/etc/systemd/system/<escaped-name>.mount`. The `Where=` value must exactly correspond to the escaped
    filename:
@@ -204,7 +203,9 @@ test, prefer `wsl.exe --terminate <Distribution>` and warn that its current sess
 `wsl.exe --shutdown`
 only after explicit confirmation because it stops every running distribution. On the next start, inspect only the
 current boot and repeat the unit and `findmnt` checks. Absence of the old error plus a live mount establishes
-persistence; either fact alone is insufficient.
+persistence. After these checks pass, remove only the recorded task copies and their empty directory. If restart
+verification is deferred, report the retained paths and keep them until that verification passes or the replacement
+is explicitly accepted.
 
 ## Recovery
 
@@ -220,11 +221,14 @@ If the persistence change fails:
    another startup owner.
 5. Remove only newly created unit files, restore every replaced unit from its verified backup, and restore each
    unit's prior enabled/disabled state.
-6. Restore the timestamped `fstab` backup only when it is the verified rollback target; do not overwrite later
+6. Restore `fstab` from the recorded temporary copy only when it is the verified rollback target. Preserve later
    unrelated changes.
 7. Run `systemctl daemon-reload`, repeat syntax validation, and verify the restored enablement and target mount
    state against the inventory. Restore prior active state only when doing so is safe and authorized; otherwise
    record the deferred runtime restoration.
+8. Remove the recorded copies and their empty task directory once restoration is verified. If recovery is blocked
+   or deferred, report each retained path, reason, and remaining check. Remove the copies once recovery is verified
+   or the replacement is explicitly accepted.
 
 Do not disable SSH verification, weaken FUSE access, or grant broad filesystem permissions as a mount-order
 workaround.
