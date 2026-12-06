@@ -1,5 +1,7 @@
-lockfile_version: '1'
-apm_version: 0.35.0
+lockfile_version: '4'
+apm_version: 0.39.1
+manifest_targets:
+- codex
 dependencies:
 - repo_url: mizchi/skills
   name: empirical-prompt-tuning
@@ -19,7 +21,7 @@ dependencies:
     .agents/skills/empirical-prompt-tuning/README.md: sha256:c7db7d27122bcffe416e5607700a7cd1778cad260d3e104c5bb6da7b7f976b3d
     .agents/skills/empirical-prompt-tuning/SKILL-ja.md: sha256:0a38d830802c2e08a7faca13928fedf6911e00b896946b4b03910d662de6dea5
     .agents/skills/empirical-prompt-tuning/SKILL.md: sha256:252418e7ef022981d2dda2e3ec57fa1c786d30af68c50b7e062edf1d7361b0cb
-  content_hash: sha256:20e7fba93c7267ba6e3a7b27787ca49191b762dffcfb804b01da9183b1b0c891
+  content_hash: sha256:e63612c58b18aeb5a5ac9af60da324d3a22bfee925345e9239cd94c529e52341
   is_dev: true
 deployments:
 - kind: project-relative
@@ -93,7 +95,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:ad6ac6b1bcca5384025b533ac1b0ce7ecf699c0520cf5b72373113c1f369e295
+  content_hash: sha256:e592e5db5cd61c19b038038687fc333d0b712e4f87279718c55236dd694613e9
 - kind: project-relative
   target: codex
   value: .agents/skills/apm-workflow/references/collection-maintenance.md
@@ -2916,7 +2918,7 @@ local_deployed_file_hashes:
   .agents/skills/apm-workflow/references/apm-bootstrap.json: sha256:4da9bfa17c484f13438c122311442cb004cdf97b87bbec1bfc5868e72e84576f
   .agents/skills/apm-workflow/references/bootstrap-refresh.md: sha256:9f6817c0d9cfff674afc918a249959c216193f035cce5ad91928d46a171e09bc
   .agents/skills/apm-workflow/references/cli-acquisition.md: sha256:996f339a598826261d85ad8beba37c2f1501ed4a91e136ff5b4b26f8133a0798
-  .agents/skills/apm-workflow/references/cli-selection.md: sha256:ad6ac6b1bcca5384025b533ac1b0ce7ecf699c0520cf5b72373113c1f369e295
+  .agents/skills/apm-workflow/references/cli-selection.md: sha256:e592e5db5cd61c19b038038687fc333d0b712e4f87279718c55236dd694613e9
   .agents/skills/apm-workflow/references/collection-maintenance.md: sha256:e859dd72ea48ea0cad3108e3ca6ac6a4f6b15bb8af93b0e7f86b40c6a24fcb72
   .agents/skills/apm-workflow/references/completion.md: sha256:9be00c33d344270a5dfd08ae7ed6dbabf0718ceae8aafa6bd35906a84658d9d9
   .agents/skills/apm-workflow/references/dependency-deployment.md: sha256:bdd80adca211cda0ddf62659d8424eca96106d236af9e831eeb04e6c1bcd9f59

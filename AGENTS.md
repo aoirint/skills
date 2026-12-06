@@ -47,6 +47,11 @@ skill or duplicating supporting resources.
   public deployment scope and requires explicit maintainer approval.
 - Keep the root README's collection command global. Individual skill READMEs
   use local installation so the dependency is recorded in the consumer project.
+- When changing the `apm-workflow` bootstrap version, update this repository's
+  CI pin in `.github/actions/check-repository-source/action.yml` and any pins for
+  local work on this repository in the same change. Follow `apm-workflow` to
+  migrate this repository's lockfile. Consumer CI templates and projects have
+  separate version policies.
 - Preserve the existing `apm.yml`; do not run `apm init --yes` in this
   repository.
 - Treat `apm.yml`, `apm.lock.yaml`, and `.agents/` deployment output as one
