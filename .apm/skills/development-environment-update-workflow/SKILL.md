@@ -90,8 +90,24 @@ compatibility inputs here; changing them requires an authorized repository scope
    Supply `security-check` with exact current/candidate identities, artifact
    age, source, architecture, resolved dependencies, and advisory evidence.
    OS-package revisions and backports must be assessed against their actual
-   distribution. An urgent fix needs the owning policy's explicit exception
-   decision when a gate is unmet; urgency does not authorize execution.
+   distribution. For a local update, select the newest reviewed official
+   stable release that has completed seven full days since publication,
+   subject to the applicable policy and compatibility requirements. An urgent
+   fix needs the owning policy's explicit exception decision when a gate is
+   unmet; urgency does not authorize execution.
+
+   Record the local installation and its candidate, the owning Skill's
+   reviewed default or bootstrap pin, and any consumer project or CI pins as
+   separate decisions. Use project pins as compatibility inputs for local
+   work and follow the owning workflow when working in a pinned project.
+
+   If this research confirms a newer normally eligible release than the
+   owning Skill's current pin, propose a separate review to the user. Name
+   the Skill, current pin and candidate, official source and publication and
+   eligibility times, and relevant compatibility evidence. A release still
+   on cooldown, an equal version, or an absent Skill pin needs no pin-refresh
+   proposal. Keep Skill and consumer pins as found unless their changes are
+   explicitly authorized. Follow the existing exception process when needed.
 3. Produce an exact operation plan per environment: installation owner and
    scope, old/new versions and artifact identities, commands, affected files
    and selectors, dependency changes, permissions, restart needs, verification,

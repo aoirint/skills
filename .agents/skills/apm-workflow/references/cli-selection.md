@@ -9,8 +9,9 @@
 1. Locate `apm.yml`, `apm.lock.yaml`, `apm-policy.yml`, existing agent
    directories, and repository guidance. Read `apm_version` and
    `lockfile_version` from an existing lockfile before running a mutating APM
-   command; treat them as compatibility evidence, not an instruction to keep an
-   older CLI forever.
+   command. Record any explicitly reviewed CLI pin and check that it is
+   compatible with the lockfile. Treat its generator version as compatibility
+   evidence.
 2. Read [the bootstrap manifest](apm-bootstrap.json). Its version is
    the newest APM release whose provenance, artifacts, checksums, publication
    date, and cooldown status this Skill has reviewed. When
@@ -29,17 +30,21 @@
    an unreviewed executable's version unverified rather than running it for
    inventory. Path precedence does not override cooldown eligibility.
 
-   Select the manifest version when it is already installed and invoke an
-   off-PATH copy by absolute path. Do not modify PATH to satisfy one repository
-   task. If the selected version is absent, use the verified temporary-artifact
-   flow in [CLI acquisition](cli-acquisition.md) instead of installing it implicitly.
-5. If the lockfile records an older APM version than the selected eligible
-   version, capture it for comparison and regenerate it from scratch with the
-   selected executable. Do not edit `apm_version` by hand: remove only the
-   validated project lockfile, run `apm lock`, review the complete result, and
-   then complete the deployment ledger as described below before the frozen
-   install and audit checks. Treat substantial lock-format
-   churn separately from a dependency update.
+   For routine work, select the project's reviewed pin when one exists, or
+   the Skill bootstrap for an unpinned project. If a different generator in
+   the existing lockfile requires a decision, agree on compatibility and scope
+   before writing anything. Invoke an off-PATH copy by absolute path. If the
+   selected version is absent, use the verified temporary-artifact flow in
+   [CLI acquisition](cli-acquisition.md).
+5. When an authorized CLI migration requires a lockfile rebuild, capture the
+   old lockfile for comparison and regenerate it with the selected executable.
+   APM 0.37 introduced lockfile v4. APM 0.36.1 and older refuse v4, so coordinate
+   the CLI and lockfile migration across affected machines and CI runners. See
+   the [0.37.0 release notes](https://github.com/microsoft/apm/releases/tag/v0.37.0).
+   Remove only the validated project lockfile, run `apm lock`, review the result,
+   and complete the deployment ledger before the frozen install and audit
+   checks below. Do not edit `apm_version` by hand. Review lock-format changes
+   separately from dependency updates.
 6. If the lockfile records a newer, not-yet-eligible APM version, do not execute
    that CLI merely to preserve its generator version. Report the mismatch and
    wait for maintainer direction before the destructive regeneration in step 5.
@@ -47,9 +52,9 @@
    as step 5. Selecting the newest normally eligible CLI is not a cooldown
    exception.
 7. Use the official lockfile migration guidance to understand schema changes,
-   but do not substitute `apm install` for the from-scratch regeneration in
-   step 5. Restore and stop if a frozen or allegedly read-only command rewrites
-   the lockfile unexpectedly.
+   but do not substitute `apm install` for the planned rebuild in step 5.
+   Restore and stop if a frozen or allegedly read-only command rewrites the
+   lockfile unexpectedly.
 8. If `apm.yml` exists, preserve it. Do not run `apm init --yes`, because it
    overwrites an existing manifest.
 9. If no manifest exists, inspect the repository's agent targets and run

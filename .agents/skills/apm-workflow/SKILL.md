@@ -6,10 +6,10 @@ description: Select a reviewed APM CLI version, then set up, pin, deploy, audit,
 # APM Workflow
 
 Keep agent context reproducible and reviewable. Select the newest reviewed APM
-release that has completed the seven-day cooldown or has a manifest-recorded
-maintainer exception for a specific unmet gate. Filesystem location and local
-recency do not establish eligibility. Require full commit pins, lockfile
-hashes, and review for every changed third-party dependency.
+release that has completed the seven-day cooldown or has an explicit exception
+for a specific unmet gate, within the authorized operation's version scope.
+Require full commit pins, lockfile hashes, and review for every changed
+third-party dependency.
 
 ## When to Use
 
@@ -26,9 +26,12 @@ its detailed procedure.
 - Apply `security-check` to CLI and dependency code. Require full commit pins,
   content hashes, source/license review, and seven-day eligibility or the exact
   documented maintainer exception. An exception waives only its named gate.
-- Select the reviewed eligible CLI by exact version, not PATH precedence or
-  local recency. Do not change PATH or the active installation without explicit
-  authorization for that user-environment change.
+- Use a project's reviewed CLI pin for its routine work. Use this Skill's
+  bootstrap as the reviewed default for unpinned project work. For a local
+  installation update, apply `development-environment-update-workflow` to
+  select a candidate independently. Resolve the exact executable for the
+  chosen scope. Changing PATH or the active installation requires explicit
+  authorization for that environment change.
 - Treat canonical source, generated deployment, ownership ledger, and notices
   as one reviewable result. Regenerate managed output rather than hand-editing it.
 - Never use `--force`, `--allow-insecure`, or an insecure HTTP source unless an

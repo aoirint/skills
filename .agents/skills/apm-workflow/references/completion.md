@@ -19,9 +19,9 @@ Before handoff, reconcile `THIRD_PARTY_NOTICES.md` with the reviewed lockfile:
 - `apm.yml` is present and was not overwritten accidentally.
 - An unpublished project keeps `version: 0.0.0` until its distribution and
   versioning design is approved.
-- The selected APM CLI was the newest reviewed release that completed the
-  seven-day cooldown or had a manifest-recorded maintainer exception for the
-  specific unmet gate; its absolute path and version were recorded.
+- The exact APM CLI matched the authorized scope's reviewed version and
+  satisfied the applicable adoption policy or its documented exception. Its
+  absolute path and version were recorded.
 - No PATH, active APM installation, or other user-environment state changed
   without explicit authorization.
 - Any lock-format migration was explicit and reviewed separately from resolved

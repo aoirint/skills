@@ -10,7 +10,9 @@ Treat installation, self-update, PATH changes, and replacement of the active
 APM binary as user-environment changes. A request to maintain one repository
 does not authorize them.
 
-Read [the bootstrap manifest](apm-bootstrap.json), then consult the
+Read [the bootstrap manifest](apm-bootstrap.json) for the Skill's
+reviewed default. For a separately pinned or approved version, use the
+verified release metadata and checksums for that exact version. Consult the
 current [official installation guide](https://microsoft.github.io/apm/getting-started/installation/),
 [`apm self-update` reference](https://microsoft.github.io/apm/reference/cli/self-update/),
 and installer source in the
@@ -22,12 +24,12 @@ SHA-256 values.
 
 When the selected version is not installed:
 
-1. Download the exact official release archive named in the bootstrap manifest
-   to a unique operating-system temporary directory. Verify its hard-coded
-   SHA-256 before extraction, extract the complete bundle, and invoke the
+1. Download the exact reviewed official release archive to a unique
+   operating-system temporary directory. Verify its expected SHA-256 before
+   extraction, extract the complete bundle, and invoke the
    packaged executable by absolute path. Do not add it to PATH, copy a shim,
    place it in the repository, or alter the active APM installation.
-2. Confirm `--version` exactly matches the manifest. If the official artifact
+2. Confirm `--version` exactly matches the selected version. If the official artifact
    is not portable on the current platform, cannot preserve its adjacent
    runtime files, or fails integrity verification, stop instead of inventing an
    installation layout or choosing an ineligible version.
