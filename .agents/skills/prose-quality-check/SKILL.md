@@ -56,7 +56,10 @@ without carrying their forms into other genres.
    not the goal.
 3. Apply the same test to references: keep those needed for
    understanding, verification, practical use, or attribution. Do not add links
-   merely because they were consulted during research. Be able to explain why
+   merely because they were consulted during research. Read the linked passage
+   and check what the reader must do before continuing. Describe a useful
+   example as a reference. Use prerequisite wording only when a later step
+   depends on the reader completing that work. Be able to explain why
    the particular source fits that need, such as its authority on the specific
    claim, direct evidence, or the feature an example illustrates. Include that
    explanation only when readers need it; do not repeat what context already

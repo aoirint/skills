@@ -921,7 +921,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:4ecb54f845c58aa03e0c47fe23f916d4267d4c14cf09bb79d76caa761c1dcadf
+  content_hash: sha256:dc4386ae288150c83d3fe478521d142b61bafdc99646b02182e7edaa28cd1148
 - kind: project-relative
   target: codex
   value: .agents/skills/domain-architecture-docs-workflow/agents/openai.yaml
@@ -2055,7 +2055,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:07ae80bb35a57ce01ecc751ad598d9365cbe33e08f943cdef2d97757f7d98eb2
+  content_hash: sha256:ce620e7d26b8b5dc7632a444d96480da52c0caaa9ee3b2bf342657ff1dbeeda6
 - kind: project-relative
   target: codex
   value: .agents/skills/prose-quality-check/SKILL.md
@@ -2064,7 +2064,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:25a253ec43adb2c9ccbdb8dbd85eef96d76119dd68a029b32a765edcbfd2ff84
+  content_hash: sha256:0b1d16b3ffc5cbc87274799532fa954f076c210aeab2eaedd03399d5ea759244
 - kind: project-relative
   target: codex
   value: .agents/skills/prose-quality-check/agents/openai.yaml
@@ -2998,7 +2998,7 @@ local_deployed_file_hashes:
   .agents/skills/docker-quality-check/references/registry-image-deletion.md: sha256:a02688f52be5fccef96a2f25a70451eb8c579a46aa21ce27ee57ebc3a3f71a7e
   .agents/skills/docker-quality-check/references/runtime-isolation-validation.md: sha256:7eaadd59b0db06e156e52013e1beafaef8eb04ea47954a8db6e577a224cd8e02
   .agents/skills/domain-architecture-docs-workflow/README.md: sha256:e1486f65a56133bd07b061d1d7d25988246956a15e4c03bc3b416d2f88a5f1b3
-  .agents/skills/domain-architecture-docs-workflow/SKILL.md: sha256:4ecb54f845c58aa03e0c47fe23f916d4267d4c14cf09bb79d76caa761c1dcadf
+  .agents/skills/domain-architecture-docs-workflow/SKILL.md: sha256:dc4386ae288150c83d3fe478521d142b61bafdc99646b02182e7edaa28cd1148
   .agents/skills/domain-architecture-docs-workflow/agents/openai.yaml: sha256:92810bc64095da4048cb1dd60630a03ec4eec9397aa88dcfcb4bd50ccbd14ee9
   .agents/skills/domain-architecture-docs-workflow/references/visual-documentation-assets.md: sha256:967e49ba1593e58753ff48c94394d0edcadfba55574151f91cf7679d6aa7b774
   .agents/skills/english-prose-quality-check/README.md: sha256:2e908b0e5929bba8880ef6677f1a0355015c4e6297b01c3db512a09bb59b4de9
@@ -3106,8 +3106,8 @@ local_deployed_file_hashes:
   .agents/skills/node-quality-check/assets/pnpm-workspace.yaml: sha256:c2e65b05e43b96b835f138ce1bd7a1cd0d3bb7205d103dc427d837d5d5a0224a
   .agents/skills/node-quality-check/scripts/test_resolve_node_contract.sh: sha256:87b48e1444c2d78ab0f2c02057976879fa61ebc3ec9025fb2aaa6f21154a2748
   .agents/skills/prose-quality-check/README.md: sha256:a799be9d0af50e20a0862b251ddd40fb1e0c34265e16584ac7bd99433bac41e2
-  .agents/skills/prose-quality-check/SKILL.ja.md: sha256:07ae80bb35a57ce01ecc751ad598d9365cbe33e08f943cdef2d97757f7d98eb2
-  .agents/skills/prose-quality-check/SKILL.md: sha256:25a253ec43adb2c9ccbdb8dbd85eef96d76119dd68a029b32a765edcbfd2ff84
+  .agents/skills/prose-quality-check/SKILL.ja.md: sha256:ce620e7d26b8b5dc7632a444d96480da52c0caaa9ee3b2bf342657ff1dbeeda6
+  .agents/skills/prose-quality-check/SKILL.md: sha256:0b1d16b3ffc5cbc87274799532fa954f076c210aeab2eaedd03399d5ea759244
   .agents/skills/prose-quality-check/agents/openai.yaml: sha256:a0abf6489b64a09c4322c23e453912ecdc88a3dcf1131ee39d2367e8a2d865e0
   .agents/skills/prose-quality-check/assets/markdownlint-cli2.yaml: sha256:1044e29915fe15e9083f808d1170c84cfc0b848123c0da435cabb9512d39c203
   .agents/skills/prose-quality-check/references/durable-context.md: sha256:027cc12a9d479890c4a6a88d223c619b2568370aeb6ff37fabb351af85f1dd28
