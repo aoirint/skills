@@ -239,10 +239,6 @@ the source when they change together; link it to a shared operation rather than 
 operation. Verify commands, paths, environment
 variables, CI jobs, package contents, and release targets against the repository.
 
-When a page offers commands for independent tasks, give each task a complete
-command in its own copyable block with the context needed to run it. Keep
-commands that must run in order together.
-
 ### 5. Migrate without losing information
 
 Apply this checklist when reorganizing existing documentation. The passage map
