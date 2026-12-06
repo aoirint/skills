@@ -48,7 +48,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:e0d74b6166c810e57869ac349e400b73fb6502e46c3b979b9489bd3305b7faa0
+  content_hash: sha256:6c6e57d8bd3a630194d8b3c46c1a459dec6fff4a87fc81fa584f4df63083fbb1
 - kind: project-relative
   target: codex
   value: .agents/skills/apm-workflow/agents/openai.yaml
@@ -66,7 +66,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:9112412627ced083e1e687d4b3623217af40cc3f815a2ce294e5e8d5aac1c331
+  content_hash: sha256:4da9bfa17c484f13438c122311442cb004cdf97b87bbec1bfc5868e72e84576f
 - kind: project-relative
   target: codex
   value: .agents/skills/apm-workflow/references/bootstrap-refresh.md
@@ -75,7 +75,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:e12c66f02ca6b3b56d5679fe2f28b9c23d4ce060cf7f448204da40d7508c0e32
+  content_hash: sha256:9f6817c0d9cfff674afc918a249959c216193f035cce5ad91928d46a171e09bc
 - kind: project-relative
   target: codex
   value: .agents/skills/apm-workflow/references/cli-acquisition.md
@@ -84,7 +84,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:9274eeaab5ea5d1c6e9ec015ee36a4dcc2dc3e8f2be8bcad3f5cdac5ebde3dd4
+  content_hash: sha256:996f339a598826261d85ad8beba37c2f1501ed4a91e136ff5b4b26f8133a0798
 - kind: project-relative
   target: codex
   value: .agents/skills/apm-workflow/references/cli-selection.md
@@ -93,7 +93,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:de702d4227b7e8b3c97b16a0cfa581e97560d6238f6884d85a7bd4453ae16f19
+  content_hash: sha256:ad6ac6b1bcca5384025b533ac1b0ce7ecf699c0520cf5b72373113c1f369e295
 - kind: project-relative
   target: codex
   value: .agents/skills/apm-workflow/references/collection-maintenance.md
@@ -111,7 +111,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:83ca37b3a24f5d57b374aa5d4d0ede40c9b7879ddb30ee88b1cb3a4f0dce513e
+  content_hash: sha256:9be00c33d344270a5dfd08ae7ed6dbabf0718ceae8aafa6bd35906a84658d9d9
 - kind: project-relative
   target: codex
   value: .agents/skills/apm-workflow/references/dependency-deployment.md
@@ -120,7 +120,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:e43aa1dbc4b786d016ff38f9af5c92341950104c1a0bd0fe9a8f52c29a2e1b65
+  content_hash: sha256:bdd80adca211cda0ddf62659d8424eca96106d236af9e831eeb04e6c1bcd9f59
 - kind: project-relative
   target: codex
   value: .agents/skills/apm-workflow/references/dependency-updates.md
@@ -777,7 +777,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:010ef84119b7518b52c7b949c288228df85a43d01cdc638a1d39b9150e9aa4ec
+  content_hash: sha256:1f8184c274476ea3a4f2cf397f5112e9e6943ef166d7a74803624346f06abdbc
 - kind: project-relative
   target: codex
   value: .agents/skills/development-environment-update-workflow/agents/openai.yaml
@@ -2911,15 +2911,15 @@ local_deployed_files:
 - .agents/skills/wsl-workflow/references/bindfs-persistence.md
 local_deployed_file_hashes:
   .agents/skills/apm-workflow/README.md: sha256:e346edab06f5ec792cdb77edcaa8042f523af67753dc4fe72498ae1899b87c89
-  .agents/skills/apm-workflow/SKILL.md: sha256:e0d74b6166c810e57869ac349e400b73fb6502e46c3b979b9489bd3305b7faa0
+  .agents/skills/apm-workflow/SKILL.md: sha256:6c6e57d8bd3a630194d8b3c46c1a459dec6fff4a87fc81fa584f4df63083fbb1
   .agents/skills/apm-workflow/agents/openai.yaml: sha256:f3c083196472ec9253886b369202ddeb8eb2534fd2da9799798bae2eb33b2e55
-  .agents/skills/apm-workflow/references/apm-bootstrap.json: sha256:9112412627ced083e1e687d4b3623217af40cc3f815a2ce294e5e8d5aac1c331
-  .agents/skills/apm-workflow/references/bootstrap-refresh.md: sha256:e12c66f02ca6b3b56d5679fe2f28b9c23d4ce060cf7f448204da40d7508c0e32
-  .agents/skills/apm-workflow/references/cli-acquisition.md: sha256:9274eeaab5ea5d1c6e9ec015ee36a4dcc2dc3e8f2be8bcad3f5cdac5ebde3dd4
-  .agents/skills/apm-workflow/references/cli-selection.md: sha256:de702d4227b7e8b3c97b16a0cfa581e97560d6238f6884d85a7bd4453ae16f19
+  .agents/skills/apm-workflow/references/apm-bootstrap.json: sha256:4da9bfa17c484f13438c122311442cb004cdf97b87bbec1bfc5868e72e84576f
+  .agents/skills/apm-workflow/references/bootstrap-refresh.md: sha256:9f6817c0d9cfff674afc918a249959c216193f035cce5ad91928d46a171e09bc
+  .agents/skills/apm-workflow/references/cli-acquisition.md: sha256:996f339a598826261d85ad8beba37c2f1501ed4a91e136ff5b4b26f8133a0798
+  .agents/skills/apm-workflow/references/cli-selection.md: sha256:ad6ac6b1bcca5384025b533ac1b0ce7ecf699c0520cf5b72373113c1f369e295
   .agents/skills/apm-workflow/references/collection-maintenance.md: sha256:e859dd72ea48ea0cad3108e3ca6ac6a4f6b15bb8af93b0e7f86b40c6a24fcb72
-  .agents/skills/apm-workflow/references/completion.md: sha256:83ca37b3a24f5d57b374aa5d4d0ede40c9b7879ddb30ee88b1cb3a4f0dce513e
-  .agents/skills/apm-workflow/references/dependency-deployment.md: sha256:e43aa1dbc4b786d016ff38f9af5c92341950104c1a0bd0fe9a8f52c29a2e1b65
+  .agents/skills/apm-workflow/references/completion.md: sha256:9be00c33d344270a5dfd08ae7ed6dbabf0718ceae8aafa6bd35906a84658d9d9
+  .agents/skills/apm-workflow/references/dependency-deployment.md: sha256:bdd80adca211cda0ddf62659d8424eca96106d236af9e831eeb04e6c1bcd9f59
   .agents/skills/apm-workflow/references/dependency-updates.md: sha256:1fbed28f1c6199da029394e26704e0f812b74ffc9a33e2acbf5b227ee1d2d3c9
   .agents/skills/apm-workflow/references/upstream-sources.md: sha256:7507a8ce63d30c2749d1c4f5ba96c6b7d5be829df7d5f542455426499f84e1fd
   .agents/skills/apm-workflow/scripts/propose_bootstrap_update.py: sha256:878feade115442de0c9c0f23856b1fca0b79cad117a1c1de75467cfd5ac9013c
@@ -2984,7 +2984,7 @@ local_deployed_file_hashes:
   .agents/skills/dependency-update-workflow/references/candidate-evaluation.md: sha256:23296f2ed12f76b9f6bf9d26cea78052747ca17a8b91b4973dbd564b22cd24bc
   .agents/skills/dependency-update-workflow/references/repository-discovery.md: sha256:9a5ca568d72f46410e36cf8b542ff0db2935fbcde4eb8201c64acb70e7e9b5c1
   .agents/skills/development-environment-update-workflow/README.md: sha256:70f32971fb6920f345cfaaefc3c28f7886cc588f37ddd40dc42abdda1e51da62
-  .agents/skills/development-environment-update-workflow/SKILL.md: sha256:010ef84119b7518b52c7b949c288228df85a43d01cdc638a1d39b9150e9aa4ec
+  .agents/skills/development-environment-update-workflow/SKILL.md: sha256:1f8184c274476ea3a4f2cf397f5112e9e6943ef166d7a74803624346f06abdbc
   .agents/skills/development-environment-update-workflow/agents/openai.yaml: sha256:82e01ae11a094de4a617550532b4af5605166616a7510f624cec41726c2fbf5c
   .agents/skills/development-environment-update-workflow/references/platform-discovery.md: sha256:745ba8380f934f42a415ebd2284bd94d736b899c3cbe7aa5de7b141555f26d90
   .agents/skills/docker-quality-check/README.md: sha256:912a73d3de06babc6eed1ecdaf275139ae465797083dc5427affb54d00c57bf0
