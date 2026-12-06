@@ -9,8 +9,8 @@
 1. Locate `apm.yml`, `apm.lock.yaml`, `apm-policy.yml`, existing agent
    directories, and repository guidance. Read `apm_version` and
    `lockfile_version` from an existing lockfile before running a mutating APM
-   command. Record any explicitly reviewed CLI pin and check that it is
-   compatible with the lockfile. Treat its generator version as compatibility
+   command. Record any project CLI pin and check that it is compatible with
+   the lockfile. Use the lockfile's generator version as compatibility
    evidence.
 2. Read [the bootstrap manifest](apm-bootstrap.json). Its version is
    the newest APM release whose provenance, artifacts, checksums, publication
@@ -30,11 +30,11 @@
    an unreviewed executable's version unverified rather than running it for
    inventory. Path precedence does not override cooldown eligibility.
 
-   For routine work, select the project's reviewed pin when one exists, or
+   For routine work, select the project's CLI pin when one exists, or
    the Skill bootstrap for an unpinned project. If a different generator in
    the existing lockfile requires a decision, agree on compatibility and scope
    before writing anything. Invoke an off-PATH copy by absolute path. If the
-   selected version is absent, use the verified temporary-artifact flow in
+   selected version is absent, use the temporary download and checksum steps in
    [CLI acquisition](cli-acquisition.md).
 5. When an authorized CLI migration requires a lockfile rebuild, capture the
    old lockfile for comparison and regenerate it with the selected executable.

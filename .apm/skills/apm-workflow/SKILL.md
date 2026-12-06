@@ -5,9 +5,9 @@ description: Select a reviewed APM CLI version, then set up, pin, deploy, audit,
 
 # APM Workflow
 
-Keep agent context reproducible and reviewable. Select the newest reviewed APM
-release that has completed the seven-day cooldown or has an explicit exception
-for a specific unmet gate, within the authorized operation's version scope.
+Apply `security-check` to APM release selection. Within the task's version scope,
+use the newest release that passes the applicable checks and has completed
+the seven-day cooldown. An explicit exception can waive its named gate.
 Require full commit pins, lockfile hashes, and review for every changed
 third-party dependency.
 
@@ -26,8 +26,8 @@ its detailed procedure.
 - Apply `security-check` to CLI and dependency code. Require full commit pins,
   content hashes, source/license review, and seven-day eligibility or the exact
   documented maintainer exception. An exception waives only its named gate.
-- Use a project's reviewed CLI pin for its routine work. Use this Skill's
-  bootstrap as the reviewed default for unpinned project work. For a local
+- Use the project's CLI pin for routine project work. Use this Skill's
+  bootstrap for unpinned project work. For a local
   installation update, apply `development-environment-update-workflow` to
   select a candidate independently. Resolve the exact executable for the
   chosen scope. Changing PATH or the active installation requires explicit
