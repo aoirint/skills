@@ -180,6 +180,15 @@ For the rationale and limits of external guidance, consult
      itself establish a behavior change. Keep any inference at the narrowest
      supported scope and identify the actor or source when that distinction
      affects how the statement is read.
+   - For each action, check what makes it necessary for the reader's task and
+     circumstances. State whether everyone must do it, only readers in a
+     specified situation must do it, or it is optional. For choices, say how to
+     tell which options apply and whether to pick one or combine those needed.
+     An audience label such as "first-time users" alone does not establish a
+     prerequisite. Confirm the dependency in the procedure or with its owner.
+     Read the wording in context to check that it conveys the intended force,
+     including when an instruction implies a required order without saying so.
+     Keep recommendations and optional steps recognizable as such.
 2. Remove explanations or caveats that do not help readers act, decide, or
    understand. Prefer the current valid instruction when sufficient; do not
    narrate irrelevant rejected or legacy alternatives.
