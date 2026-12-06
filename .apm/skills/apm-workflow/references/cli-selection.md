@@ -36,14 +36,17 @@
    before writing anything. Invoke an off-PATH copy by absolute path. If the
    selected version is absent, use the temporary download and checksum steps in
    [CLI acquisition](cli-acquisition.md).
-5. When an authorized CLI migration requires a lockfile rebuild, capture the
-   old lockfile for comparison and regenerate it with the selected executable.
+5. When upgrading a repository to a new APM CLI version, migrate its lockfile
+   to the format that version normally writes. The newer CLI's ability to read
+   the old format is insufficient grounds for retaining it. If compatibility
+   requires an exception, record which consumers need the old format and why.
    APM 0.37 introduced lockfile v4. APM 0.36.1 and older refuse v4, so coordinate
    the CLI and lockfile migration across affected machines and CI runners. See
    the [0.37.0 release notes](https://github.com/microsoft/apm/releases/tag/v0.37.0).
-   Remove only the validated project lockfile, run `apm lock`, review the result,
-   and complete the deployment ledger before the frozen install and audit
-   checks below. Do not edit `apm_version` by hand. Review lock-format changes
+   If migration requires a rebuild, preserve the old lockfile and ownership
+   evidence as described below. Remove only the validated project lockfile,
+   run `apm lock`, review the result, and complete the deployment ledger
+   before the frozen install and audit checks below. Do not edit `apm_version` by hand. Review lock-format changes
    separately from dependency updates.
 6. If the lockfile records a newer, not-yet-eligible APM version, do not execute
    that CLI merely to preserve its generator version. Report the mismatch and
