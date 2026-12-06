@@ -158,6 +158,13 @@ Make indexes navigational rather than duplicative. State the section boundary an
 answered by every child document. Ensure the root README exposes `docs/README.md`; do not rely on
 contributors discovering `docs/` by browsing the tree.
 
+When one page summarizes another, follow the reader's task through both pages,
+including direct arrivals at the detailed page. Compare what the current page
+lets readers do with what the destination adds. Keep the reader on the current
+page when it already serves the task. Refer back to a summary for a specific
+item with distinct value, such as a shared platform requirement or a shorter
+example that serves a different use.
+
 Split concern documents when they change independently. Good architecture concerns include models
 and invariants, workflows and lifecycles, component or integration boundaries, and consequential
 decisions. Good domain concerns follow an independently versioned external dependency. Good
@@ -231,6 +238,10 @@ keep transient previews out of the documented deliverables. Keep an asset-specif
 the source when they change together; link it to a shared operation rather than duplicating that
 operation. Verify commands, paths, environment
 variables, CI jobs, package contents, and release targets against the repository.
+
+When a page offers commands for independent tasks, give each task a complete
+command in its own copyable block with the context needed to run it. Keep
+commands that must run in order together.
 
 ### 5. Migrate without losing information
 
