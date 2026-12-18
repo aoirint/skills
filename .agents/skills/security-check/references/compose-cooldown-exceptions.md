@@ -1,5 +1,7 @@
 # Docker Compose Cooldown Exceptions
 
+Follow the [shared cooldown exception rules](cooldown-exception-records.md).
+
 Use this comment for an image adopted before the applicable cooldown because of a
 security fix. Confirm that the current artifact is affected and the selected
 digest contains the fix. The comment records the exception; it does not authorize
@@ -25,5 +27,4 @@ review evidence, and gaps in the pull request.
 image: <registry/image>:<tag>@sha256:<digest>
 ```
 
-Apply the shared expiry and advisory rules. Removing an expired Compose
-comment does not change the image or require a restart.
+Removing an expired Compose comment does not change the image or require a restart.
