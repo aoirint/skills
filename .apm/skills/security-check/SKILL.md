@@ -169,7 +169,7 @@ description: >-
 - If the project does not define a cooldown, recommend documenting one before
   relying on an exception. Apply the baseline above and any stricter
   requirements in the meantime; an unspecified period is not a waiver.
-- For an approved security-related cooldown exception, use the
+- For a security-related cooldown exception, use the
   [recording rules](references/cooldown-exception-records.md) and the format for
   the affected configuration:
   [Docker Compose](references/compose-cooldown-exceptions.md) or

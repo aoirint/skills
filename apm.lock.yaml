@@ -2345,7 +2345,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:12da0d213d90e92cc7d2e1c5cc8ef73169abb602f040fab87b13d00f5c2632b3
+  content_hash: sha256:d16a80f3a36493a3030e288f03e87c7140bbdf0b3a4763237229262a4c50734d
 - kind: project-relative
   target: codex
   value: .agents/skills/security-check/agents/openai.yaml
@@ -3166,7 +3166,7 @@ local_deployed_file_hashes:
   .agents/skills/rollout-workflow/SKILL.md: sha256:6f6863f0f12f401277273fe917c4edd9da59165b65716891c30ad90ca8230cfb
   .agents/skills/rollout-workflow/agents/openai.yaml: sha256:543a7befd986c51540ef35603fe63830f5032dc02b31f89e7f2179df3b3ca5dc
   .agents/skills/security-check/README.md: sha256:77d4bcc70596b8f4d215ab50ca009e6f325b322240bdd7c69348f4373cb1bc3d
-  .agents/skills/security-check/SKILL.md: sha256:12da0d213d90e92cc7d2e1c5cc8ef73169abb602f040fab87b13d00f5c2632b3
+  .agents/skills/security-check/SKILL.md: sha256:d16a80f3a36493a3030e288f03e87c7140bbdf0b3a4763237229262a4c50734d
   .agents/skills/security-check/agents/openai.yaml: sha256:6dc7863bcac5c5019b10945b3f4a7d0525f5611a12278b872d45954572ba2a13
   .agents/skills/security-check/references/advisory-review.md: sha256:bd01b017828ae75ca0baf126d20545669175dde84f8dd4d385cb701dbfc33dc9
   .agents/skills/security-check/references/artifact-inspection.md: sha256:9842555f4789e77e6cf3d22b000116497207ecf6fa5587f2b1fe0dc20e7dffda
