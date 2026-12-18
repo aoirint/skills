@@ -1,7 +1,5 @@
 # Docker Compose Cooldown Exceptions
 
-Follow the [shared cooldown exception rules](cooldown-exception-records.md).
-
 Use this comment for an image adopted before the applicable cooldown because of a
 security fix. Confirm that the current artifact is affected and the selected
 digest contains the fix. The comment records the exception; it does not authorize

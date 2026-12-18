@@ -1,7 +1,5 @@
 # pnpm Cooldown Exceptions
 
-Follow the [shared cooldown exception rules](cooldown-exception-records.md).
-
 When a project needs a persisted exception and its pinned pnpm supports
 version-qualified `minimumReleaseAgeExclude` entries, put the comment
 directly above the exact selector in `pnpm-workspace.yaml`. Match `Package`

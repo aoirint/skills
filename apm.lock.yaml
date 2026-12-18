@@ -2381,7 +2381,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:e6bf6590b30a17e3c9844c262170bde5f52d709d22fba5768c7d6204d4efb4a9
+  content_hash: sha256:579f9187cec26f025dcae50061fe8ea267215e277abed79f7c5bbd70a6940abd
 - kind: project-relative
   target: codex
   value: .agents/skills/security-check/references/cooldown-exception-records.md
@@ -2417,7 +2417,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:a05ccec433f2e8b9530f5c1be68760248ca47600a98cec37d802a931cd267ce7
+  content_hash: sha256:68a167c306e896e7aad0ab1c338675ee85088e7944c8ec849f11274f0d22be81
 - kind: project-relative
   target: codex
   value: .agents/skills/skill-quality-check
@@ -3170,11 +3170,11 @@ local_deployed_file_hashes:
   .agents/skills/security-check/agents/openai.yaml: sha256:6dc7863bcac5c5019b10945b3f4a7d0525f5611a12278b872d45954572ba2a13
   .agents/skills/security-check/references/advisory-review.md: sha256:bd01b017828ae75ca0baf126d20545669175dde84f8dd4d385cb701dbfc33dc9
   .agents/skills/security-check/references/artifact-inspection.md: sha256:9842555f4789e77e6cf3d22b000116497207ecf6fa5587f2b1fe0dc20e7dffda
-  .agents/skills/security-check/references/compose-cooldown-exceptions.md: sha256:e6bf6590b30a17e3c9844c262170bde5f52d709d22fba5768c7d6204d4efb4a9
+  .agents/skills/security-check/references/compose-cooldown-exceptions.md: sha256:579f9187cec26f025dcae50061fe8ea267215e277abed79f7c5bbd70a6940abd
   .agents/skills/security-check/references/cooldown-exception-records.md: sha256:5dbbe902725fe361d248b42a582a9b0f2f6bfb3768a772f6e6534d1e7749a52a
   .agents/skills/security-check/references/distributed-software-licensing.md: sha256:dce7c9fbfe665eb875388ab732b63b0226a5fd4592b12a62c42b6d1372c0d025
   .agents/skills/security-check/references/external-code-execution.md: sha256:03d666ef02095acc8b6d5e03d1bb8378f8b38ce01c6f006d2f7934fcfb6bfe4b
-  .agents/skills/security-check/references/pnpm-cooldown-exceptions.md: sha256:a05ccec433f2e8b9530f5c1be68760248ca47600a98cec37d802a931cd267ce7
+  .agents/skills/security-check/references/pnpm-cooldown-exceptions.md: sha256:68a167c306e896e7aad0ab1c338675ee85088e7944c8ec849f11274f0d22be81
   .agents/skills/skill-quality-check/README.md: sha256:f4ec14bdc1b75a3b13be6e1048ae803910e180e49bbcb1f8347630fc920212c9
   .agents/skills/skill-quality-check/SKILL.md: sha256:94c9b18f790568a1004c545acbde958f147b46ffa7f4513624668e850e90ca7b
   .agents/skills/skill-quality-check/agents/openai.yaml: sha256:dde624797ed750b9132f45378710cb6ea182a35705551b45d4b862bb6ce85805
