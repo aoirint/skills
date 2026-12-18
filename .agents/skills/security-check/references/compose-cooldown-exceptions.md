@@ -25,23 +25,5 @@ review evidence, and gaps in the pull request.
 image: <registry/image>:<tag>@sha256:<digest>
 ```
 
-- Use `Reason: Security advisory` as written. This template does not prescribe
-  a format for non-security exceptions.
-- Set `Expires` to the exact digest's verified publication time plus the
-  applicable cooldown. Use UTC with a `Z` suffix. If the publication time
-  cannot be verified, report the gap rather than inventing an expiry.
-- Write one `Advisory` line per issue. Cite the publisher's advisory and
-  include each assigned CVE or GHSA ID; omit any unassigned ID and its separator.
-- If there is no standalone advisory, put the title and URL of a primary
-  security notice or release note on the advisory line. Use it with publisher
-  or distributor evidence to verify applicability and the fixed image. A
-  generic mention of security fixes does not establish either.
-- If a public advisory URL cannot be opened but an accessible primary source
-  confirms the ID and URL, keep both on the advisory line. Use accessible
-  primary evidence to verify applicability and the fixed image. Record the
-  access failure and substitute evidence in the pull request, not in Compose.
-  Do not claim the advisory itself was reviewed or publish a private URL.
-- Remove the comment after expiry or when the pin changes, including a new
-  digest under the same tag. For a new exception, recheck the new pin, evidence,
-  and expiry. Removing an expired comment does not require a new image or a
-  redeploy.
+Apply the shared expiry and advisory rules. Removing an expired Compose
+comment does not change the image or require a restart.
