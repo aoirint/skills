@@ -172,8 +172,9 @@ description: >-
 - For an approved security-related cooldown exception, use the
   [recording rules](references/cooldown-exception-records.md) and the format for
   the affected configuration:
-  [Docker Compose](references/compose-cooldown-exceptions.md) or
-  [pnpm](references/pnpm-cooldown-exceptions.md).
+  [Docker Compose](references/compose-cooldown-exceptions.md),
+  [pnpm](references/pnpm-cooldown-exceptions.md), or
+  [NuGet](references/nuget-cooldown-exceptions.md).
 - Treat cooldown as a minimum gate, not as proof that an external artifact is
   trustworthy after the waiting period. Continue to evaluate provenance,
   pinning, runtime behavior, permissions, vulnerability signals, and stricter
