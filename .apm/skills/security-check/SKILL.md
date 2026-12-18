@@ -166,6 +166,11 @@ description: >-
   packages, downloaded binaries, CI actions, containers, or other external
   executable artifacts unless the user or maintainer explicitly approves an
   exception.
+- If the project does not define a cooldown, recommend documenting one before
+  relying on an exception. Apply the baseline above and any stricter
+  requirements in the meantime; an unspecified period is not a waiver.
+- For an approved security-related cooldown exception on a Docker Compose
+  image, use [the Compose comment template](references/compose-cooldown-exceptions.md).
 - Treat cooldown as a minimum gate, not as proof that an external artifact is
   trustworthy after the waiting period. Continue to evaluate provenance,
   pinning, runtime behavior, permissions, vulnerability signals, and stricter
