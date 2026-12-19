@@ -171,10 +171,11 @@ description: >-
   requirements in the meantime; an unspecified period is not a waiver.
 - For a security-related cooldown exception, read the common rules and only
   the template for the configuration you are editing:
-    - Common: [cooldown exception records](references/cooldown-exception-records.md).
-    - Docker Compose: [template for an `image:` entry](references/compose-cooldown-exceptions.md).
-    - pnpm: [template for an exact-version exclusion](references/pnpm-cooldown-exceptions.md).
-    - NuGet: [template for a selected package version](references/nuget-cooldown-exceptions.md).
+    - [Common cooldown exception rules](references/common-cooldown-exception-rules.md)
+    - [Docker Compose](references/compose-cooldown-exceptions.md)
+    - [pnpm](references/pnpm-cooldown-exceptions.md)
+    - [NuGet](references/nuget-cooldown-exceptions.md)
+    - [uv](references/uv-cooldown-exceptions.md)
 - Treat cooldown as a minimum gate, not as proof that an external artifact is
   trustworthy after the waiting period. Continue to evaluate provenance,
   pinning, runtime behavior, permissions, vulnerability signals, and stricter
