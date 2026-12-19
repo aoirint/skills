@@ -20,9 +20,8 @@ package's cutoff entry in `pyproject.toml`:
 example-library = "<UTC upload cutoff ending in Z>"
 ```
 
-- In `uv.toml`, use `[exclude-newer-package]`. Match the package name in the
-  comment to the key and the version to the exact selection. Leave unrelated
-  package entries unmarked.
+- Match the package name in the comment to the cutoff key and the version to
+  the exact selection.
 - Use the earliest absolute cutoff that admits the reviewed distribution
   files required by the target platforms. Do not use `false` to remove the
   cutoff for the whole package. Calculate `Expires` separately, from the

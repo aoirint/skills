@@ -1,4 +1,4 @@
-# Cooldown Exception Records
+# Common cooldown exception rules
 
 Use these rules after the existing adoption requirements allow a
 security-related exception. Identify the affected artifact and show that the

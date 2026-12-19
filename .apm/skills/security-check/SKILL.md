@@ -171,7 +171,7 @@ description: >-
   requirements in the meantime; an unspecified period is not a waiver.
 - For a security-related cooldown exception, read the common rules and only
   the template for the configuration you are editing:
-    - [Common cooldown exception rules](references/cooldown-exception-records.md)
+    - [Common cooldown exception rules](references/common-cooldown-exception-rules.md)
     - [Docker Compose](references/compose-cooldown-exceptions.md)
     - [pnpm](references/pnpm-cooldown-exceptions.md)
     - [NuGet](references/nuget-cooldown-exceptions.md)
