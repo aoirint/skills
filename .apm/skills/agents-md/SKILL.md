@@ -16,7 +16,8 @@ prioritizes them before changing their placement or scope.
 
 - Keep repository-specific rules agents need at the start: scope,
   prohibitions, approval boundaries, essential commands, and entry points.
-  Put each rule at the narrowest scope that covers its intended work.
+- Start with a root `AGENTS.md`. Add nested files when separate
+  subproject instructions make their scope clearer.
 - Move reusable procedures to their existing skill owner. Use
   `domain-architecture-docs-workflow` to decide where detailed repository
   guidance belongs. Keep mandatory triggers and restrictions in
