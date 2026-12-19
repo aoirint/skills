@@ -30,7 +30,11 @@ required prerequisite cannot be met, say that the procedure is blocked.
 - Make each executable block suitable for copying and running as a whole by
   default. If commands need to be run separately, identify the execution units.
   With the stated prerequisites met, commands should run in the specified
-  shell without edits. Define inputs, variables, and paths before use.
+  shell without edits.
+- Specify inputs and paths before use. For reader-supplied values in executable
+  blocks, name the shell variable and explain how to set it before the block.
+  Use placeholders like `<INPUT_FILE>` only in prose or non-executable syntax
+  examples, and say what each represents.
 - Avoid commands that change the caller's shell state, such as changes made
   with `set` or `umask`. Do not ask readers to make the same changes in prose.
   Scope any required settings to the task or script that needs them.
@@ -39,10 +43,10 @@ required prerequisite cannot be met, say that the procedure is blocked.
 - For alternatives, tell the reader to run only the applicable branch. Give
   each branch its condition and its own command block; use headings for branches
   with multiple steps. Do not present alternatives as one command sequence.
-- Put complex mechanical checks in a repository task or script, such as a Mise
-  task in a repository that already uses Mise. Write and run tests when adding
-  or changing it. Document the short invocation, not a long inline command
-  or a vague instruction to check.
+- Do not use subshells or shell functions in command blocks. Put complex
+  operations and mechanical checks in a repository task or script. Use a Mise
+  task if the repository already uses Mise. Write and run tests when adding or
+  changing the task or script, and show only the short invocation in the runbook.
 - If a failed attempt can leave partial changes, show how to undo or discard
   only that attempt's changes.
 - Keep commands on one line when readable. For longer commands, wrap within a
