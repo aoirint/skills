@@ -1,18 +1,19 @@
 # Long Command Examples
 
-For multiline POSIX shell commands, start with the command and subcommand.
-Indent continuing lines by two spaces and end each except the last with a
-backslash. Keep an option and its value on the same line. Leave command,
-subcommand, and option names unquoted. Use single quotes for literals and
-double quotes for shell expansions. Use the official long option name when
-an equivalent exists.
+For multiline POSIX shell commands:
+
+- Start with the command and any subcommand.
+- Indent continuation lines by two spaces. End each line except the last with a backslash.
+- Keep each option and its value on the same line.
+- Use the official long option name when an equivalent exists.
+- Leave command, subcommand, and option names unquoted. Use single quotes for literals
+  and double quotes for shell expansions.
 
 ## Docker
 
-Put the image on its own line,
-then show the arguments passed to the container. Use `--volume './:/work:rw'`
-when mounting the entire current directory read-write at `/work`. Preserve
-the intended source, destination, and access mode for other mounts.
+- Put the image on its own line, followed by the arguments passed to the container.
+- Use `--volume './:/work:rw'` to mount the entire current directory read-write at `/work`.
+- For other mounts, preserve the intended source, destination, and access mode.
 
 From a scratch directory containing `input.txt`, use the
 [BusyBox Docker Official Image](https://hub.docker.com/_/busybox) to copy
@@ -31,8 +32,8 @@ docker run \
 
 ## FFmpeg
 
-Keep input and output options in their original order, and put the output
-path on its own line.
+- Keep input and output options in their original order.
+- Put the output path on its own line.
 
 With [FFmpeg's `libopus` encoder](https://ffmpeg.org/ffmpeg-codecs.html#libopus),
 extract audio from `input.mp4` as Opus in an Ogg file:
