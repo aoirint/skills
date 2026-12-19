@@ -37,9 +37,10 @@ required prerequisite cannot be met, say that the procedure is blocked.
 - For alternatives, tell the reader to run only the applicable branch. Give
   each branch its condition and its own command block; use headings for branches
   with multiple steps. Do not present alternatives as one command sequence.
-- Put complex mechanical checks in a tested repository task or script, such as
-  a Mise task in a repository that already uses Mise. Document the short
-  invocation instead of a long inline command or a vague instruction to check.
+- Put complex mechanical checks in a repository task or script, such as a Mise
+  task in a repository that already uses Mise. Write and run tests when adding
+  or changing it. Document the short invocation, not a long inline command
+  or a vague instruction to check.
 - State how to recognize success. If a failed check would make the next step
   unsafe or invalid, say where to stop.
 - Keep commands on one line when readable. When a command needs wrapping, use
