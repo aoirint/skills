@@ -11,7 +11,8 @@
   master `SKILL.md`. Use the same convention for READMEs and references:
   `<name>.md` and `<name>.ja.md`. On substantial revisions, recommend adding
   missing counterparts or moving a Japanese master to the English edition.
-- Keep sections and instructions in one-to-one correspondence. Preserve
+- Use established terminology in the target language rather than literal
+  translations. Keep sections and instructions in one-to-one correspondence. Preserve
   triggers, scope, instruction strength, order, exceptions, verification,
   identifiers, commands, and external links. For internal links, prefer the
   counterpart in the same language when available; otherwise use the master.
