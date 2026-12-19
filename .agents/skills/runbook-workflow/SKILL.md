@@ -29,9 +29,8 @@ required prerequisite cannot be met, say that the procedure is blocked.
   sentence explaining what it does and when to run it.
 - Make each executable block suitable for copying and running as a whole by
   default. If commands need to be run separately, identify the execution units.
-  Keep all lines of one command together. With the stated prerequisites met,
-  commands should run in the specified shell without edits. Define inputs,
-  variables, and paths before use.
+  With the stated prerequisites met, commands should run in the specified
+  shell without edits. Define inputs, variables, and paths before use.
 - Avoid commands that change the caller's shell state, such as changes made
   with `set` or `umask`. Do not ask readers to make the same changes in prose.
   Scope any required settings to the task or script that needs them.
@@ -46,5 +45,5 @@ required prerequisite cannot be met, say that the procedure is blocked.
   or a vague instruction to check.
 - If a failed attempt can leave partial changes, show how to undo or discard
   only that attempt's changes.
-- Keep commands on one line when readable. When a command needs wrapping, use
-  [long command examples](references/long-command-examples.md).
+- Keep commands on one line when readable. For longer commands, wrap within a
+  single code block using [long command examples](references/long-command-examples.md).
