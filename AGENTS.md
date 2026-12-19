@@ -43,8 +43,9 @@ When adding or substantially changing a skill:
   Reuse an existing checker before writing another. Keep contextual judgment
   and interpretation in prose; do not require a retroactive conversion.
 - Use Python for new standalone check helpers by default; prefer the
-  standard library when sufficient. Every bundled Python check helper
-  must start with this PEP 723 header:
+  standard library when sufficient. New bundled Python check helpers must
+  start with this PEP 723 header and use the locked workflow below. Recommend
+  adopting both when revising existing helpers; do not require a bulk migration.
 
   ```python
   # /// script
