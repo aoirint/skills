@@ -16,12 +16,14 @@ prioritizes them before changing their placement or scope.
 
 - Keep repository-specific rules agents need at the start: scope,
   prohibitions, approval boundaries, essential commands, and entry points.
+  Keep mandatory triggers and restrictions in always-loaded instructions
+  with precise pointers to their procedures.
 - Start with a root `AGENTS.md`. Add nested files when separate
   subproject instructions make their scope clearer.
-- Move reusable procedures to a suitable existing or new skill. Use
-  `domain-architecture-docs-workflow` to place detailed repository guidance.
-  Keep mandatory triggers and restrictions in
-  always-loaded instructions with precise pointers to the procedures.
+- Move procedures that can be reused in other repositories into a suitable
+  existing or new skill.
+- Use `domain-architecture-docs-workflow` to place detailed guidance that
+  is specific to the repository.
 - Remove duplicates, inactive rules, and context that no longer affects
   work.
 
