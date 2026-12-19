@@ -31,12 +31,11 @@ expected result in a reference linked from the rule. Distinguish specification
 examples from measured behavior. Omit research history and evidence that
 does not help someone apply, explain, or verify the rule.
 
-Prefer a primary specification, official docs, or a standalone reproduction
-that establishes the behavior in the supported scope. Do not generalize
-from a one-off repository case: strip its project-specific details and
-check that the behavior still holds, or leave it out. Keep an edge case
-only if it occurs within the supported scope and changes the right action
-or expected result.
+For examples, judge the source by whether it demonstrates the exact behavior
+in the stated scope. Prefer a specification's conformance example or an
+official implementation test. An isolated repository case shows what happened
+there, not general behavior. If no authoritative example exists, verify a
+standalone reproduction on identified implementations and state its limits.
 
 ## Versioned guidance
 
