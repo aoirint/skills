@@ -25,5 +25,4 @@ review evidence, and gaps in the pull request.
 image: <registry/image>:<tag>@sha256:<digest>
 ```
 
-Apply the shared expiry and advisory rules. Removing an expired Compose
-comment does not change the image or require a restart.
+Removing an expired Compose comment does not change the image or require a restart.
