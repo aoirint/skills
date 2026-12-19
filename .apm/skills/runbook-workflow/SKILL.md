@@ -25,13 +25,13 @@ installation instructions for tools the audience is unlikely to have.
 - Put steps in execution order. Introduce each command block with a short
   sentence explaining what it does and when to run it.
 - Make commands copyable in the stated shell. Define any input, variable,
-  or path before it is used. Keep one-line commands on one line when readable.
-- If commands must run together and each depends on the previous command's
-  success, use the shell's success-only chaining (such as `&&` in POSIX sh).
-  If the reader must inspect a result or make a decision, split at that point.
+  or path before it is used.
+- If a command depends on the previous step succeeding, give it a separate
+  command block and say what to confirm before continuing.
 - For alternatives, tell the reader to run only the applicable branch. Give
   each branch its condition and its own command block; use headings for branches
   with multiple steps. Do not present alternatives as one command sequence.
 - State how to recognize success. If a failed check would make the next step
   unsafe or invalid, say where to stop.
-- For multiline formatting, use [long command examples](references/long-command-examples.md).
+- Keep commands on one line when readable. When a command needs wrapping, use
+  [long command examples](references/long-command-examples.md).
