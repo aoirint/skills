@@ -29,8 +29,11 @@ prioritizes them before changing their placement or scope.
 
 Compare each moved or removed rule before and after: paths, trigger,
 obligation, exceptions, and required references. Check that links resolve
-and commands still apply. In a review, state the affected path, consequence,
-and smallest useful fix.
+and commands still apply.
+
+When reviewing, assess the applicable instruction files together. Recommend
+changes to scope, organization, or ownership where they address the cause,
+not just the wording. Cite the affected paths and explain the impact.
 
 Use `prose-quality-check` for general wording and `skill-quality-check` for
 the design of the destination skill.
