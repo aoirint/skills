@@ -56,6 +56,7 @@ apm update --global
 | [python-quality-check](.apm/skills/python-quality-check/README.md) | Create and review strict, reproducible uv-managed Python projects. |
 | [release-note-workflow](.apm/skills/release-note-workflow/README.md) | Create, update, and review channel-specific release notes, and assess publication readiness. |
 | [rollout-workflow](.apm/skills/rollout-workflow/README.md) | Roll out a validated canonical change to compatible repositories. |
+| [runbook-workflow](.apm/skills/runbook-workflow/README.md) | Write and review runbooks with prerequisites and copyable commands. |
 | [security-check](.apm/skills/security-check/README.md) | Review repository changes for practical security and supply-chain risks. |
 | [skill-quality-check](.apm/skills/skill-quality-check/README.md) | Review Agent Skills for clear triggers, focused scope, and validation readiness. |
 | [domain-architecture-docs-workflow](.apm/skills/domain-architecture-docs-workflow/README.md) | Maintain coherent documentation and distinguish lasting guidance from one-time PR context. |
