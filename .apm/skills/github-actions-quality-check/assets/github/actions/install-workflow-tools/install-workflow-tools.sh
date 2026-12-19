@@ -29,11 +29,11 @@ main() {
   trap 'rm -rf -- "$workflow_tools_directory"' ERR
 
   install_archive \
-    shellcheck 0.11.0 \
-    shellcheck-v0.11.0.linux.x86_64.tar.gz \
-    https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.x86_64.tar.gz \
-    b7af85e41cc99489dcc21d66c6d5f3685138f06d34651e6d34b42ec6d54fe6f6 \
-    --strip-components=1 shellcheck-v0.11.0/shellcheck
+    shellcheck 0.12.0 \
+    shellcheck-v0.12.0.linux.x86_64.tar.gz \
+    https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.x86_64.tar.gz \
+    11b3672390576d2dc9d7172d52d51a90f917100b07e0f840a1a96bcc6bc9294e \
+    --strip-components=1 shellcheck-v0.12.0/shellcheck
   install_archive \
     actionlint 1.7.12 \
     actionlint_1.7.12_linux_amd64.tar.gz \

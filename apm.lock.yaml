@@ -320,7 +320,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:df38343988047ea87a5ee942509687c76da97eb14f379988f28052a5675660a2
+  content_hash: sha256:765d4bd7836b3f9d396bfb9c3d0819197c67d423dea9323e8a4169df8e46250f
 - kind: project-relative
   target: codex
   value: .agents/skills/bepinex-mono-mod-quality-check/assets/github/actions/deploy-bepinex-thunderstore/action.yml
@@ -896,7 +896,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:983ef785b2daf4b9f46fcf1416bbf39a12ae7d331f7347ceb33270e614a3eeb5
+  content_hash: sha256:23ef7751f59ea121de75a2237a309a2544f992373bdba75c79ae1a257a83102b
 - kind: project-relative
   target: codex
   value: .agents/skills/docker-quality-check/assets/github/workflows/main.yml
@@ -1121,7 +1121,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:f5afc74727c13806b484ee2b5c6b992ae40cd0538d2ef68fa89dd78226940039
+  content_hash: sha256:c82589a857a87eeea2ff90888583121b29572e93bca3b7910c4ed5340bd08f8c
 - kind: project-relative
   target: codex
   value: .agents/skills/flet-project-quality-check/assets/github/actions/test-python-flet-source/action.yml
@@ -1301,7 +1301,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:e0ea32ccdcd454ec21f368b4e874d2a027557c79447d5319f91b9c834cd8e2cc
+  content_hash: sha256:2ac71bae683da4d0db402a0eb679c598273bc4a03d47e977dc52c16776156615
 - kind: project-relative
   target: codex
   value: .agents/skills/github-actions-quality-check/assets/github/workflows/main.yml
@@ -1526,7 +1526,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:a38e44647c5a8a9ae3f7f018a97d021b89928eaf5a0bb77bd2f87610d813644b
+  content_hash: sha256:b82f5542bf076ab3cdb70752246a465199b2d68cc343260aa389e47a532b989c
 - kind: project-relative
   target: codex
   value: .agents/skills/hugo-quality-check/assets/markdownlint-cli2-content.yaml
@@ -2048,7 +2048,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:6a2736858dd950029c0682f164835f3fc81129bce5c4cd8dab5fb7a758e27d39
+  content_hash: sha256:e6703f4a71736c67f13c672e1c149afcfcabe7afb17a81b1c21f37b20fe77573
 - kind: project-relative
   target: codex
   value: .agents/skills/node-quality-check/assets/github/actions/setup-node-locked/action.yml
@@ -2246,7 +2246,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:909608e195549256e86bc041c48fa0de83e43107d80093bc0635c6006ec0c4c5
+  content_hash: sha256:35527906567cc9dcc0f3d1850645d67b0d3ef33bfa295c2638b9a2784f3a141e
 - kind: project-relative
   target: codex
   value: .agents/skills/python-quality-check/references/ci-and-distribution.md
@@ -3210,7 +3210,7 @@ local_deployed_file_hashes:
   .agents/skills/bepinex-mono-mod-quality-check/README.md: sha256:f1cedde8c48a1aa4ebe4a57decff164fd845ba82a64ddcbe66e9fc9f349286f5
   .agents/skills/bepinex-mono-mod-quality-check/SKILL.md: sha256:c01f56f319863dfb5f744dc11d4c9b69eb5870fe34abb8fe888ee4135d14b943
   .agents/skills/bepinex-mono-mod-quality-check/agents/openai.yaml: sha256:a4d486e33ec1ce652ec78ffbc6c783b8005bd30202716385aaf5b5b686451cf7
-  .agents/skills/bepinex-mono-mod-quality-check/assets/github/actions/check-dotnet-bepinex-source/action.yml.template: sha256:df38343988047ea87a5ee942509687c76da97eb14f379988f28052a5675660a2
+  .agents/skills/bepinex-mono-mod-quality-check/assets/github/actions/check-dotnet-bepinex-source/action.yml.template: sha256:765d4bd7836b3f9d396bfb9c3d0819197c67d423dea9323e8a4169df8e46250f
   .agents/skills/bepinex-mono-mod-quality-check/assets/github/actions/deploy-bepinex-thunderstore/action.yml: sha256:95eecbea6e59e7de9d3f36fc588938e08d8621fa8820e12ea6c8ea3828959a58
   .agents/skills/bepinex-mono-mod-quality-check/assets/github/actions/deploy-bepinex-thunderstore/publish-thunderstore.sh: sha256:1801d6c68370a3c0de36d3910f6e9cbc319654669974365f8f52df759ee16023
   .agents/skills/bepinex-mono-mod-quality-check/assets/github/actions/resolve-bepinex-version/action.yml: sha256:281bf9478a67321553b0387bd9a59c65504783ec04dfb517d6412a0695df8331
@@ -3267,7 +3267,7 @@ local_deployed_file_hashes:
   .agents/skills/docker-quality-check/README.md: sha256:912a73d3de06babc6eed1ecdaf275139ae465797083dc5427affb54d00c57bf0
   .agents/skills/docker-quality-check/SKILL.md: sha256:50e77fa4e1e39ce14911397e5cc30c7cae6a6c1591be58082cc0bf0490fb38b8
   .agents/skills/docker-quality-check/agents/openai.yaml: sha256:56a5f1b83f050b12555bbf85d1fd66c206016b8f939b79370e250b4e661cafd7
-  .agents/skills/docker-quality-check/assets/github/actions/check-docker-source/action.yml: sha256:983ef785b2daf4b9f46fcf1416bbf39a12ae7d331f7347ceb33270e614a3eeb5
+  .agents/skills/docker-quality-check/assets/github/actions/check-docker-source/action.yml: sha256:23ef7751f59ea121de75a2237a309a2544f992373bdba75c79ae1a257a83102b
   .agents/skills/docker-quality-check/assets/github/workflows/main.yml: sha256:d18b2a7f7162779fcba2af1e4fc662a58f4a30856d1934482dc9668931b3e409
   .agents/skills/docker-quality-check/assets/github/workflows/pull-request.yml: sha256:1adbb3ab5bcae8bb7e61ac9bf9cca70bf6a80311e088e7ceace7cd54b8e7c3e0
   .agents/skills/docker-quality-check/references/accelerator-runtime-validation.md: sha256:0a37c8eebe89a3d293603145708b6876a49ace3d856edf848ac74be07c596f45
@@ -3285,7 +3285,7 @@ local_deployed_file_hashes:
   .agents/skills/flet-project-quality-check/README.md: sha256:5fdc047f0235d83c9bb30a668f96f7a6b54c930bb997fc661dc209312e46e278
   .agents/skills/flet-project-quality-check/SKILL.md: sha256:35371318ce39569f3398005baf3a0b69aac8bf1024e9697b65cc2ef336e092a9
   .agents/skills/flet-project-quality-check/agents/openai.yaml: sha256:6b8a81074e807de9c50c9a510d47a9e658dd4bbda440aa9937c38ba140992e7d
-  .agents/skills/flet-project-quality-check/assets/github/actions/check-python-flet-source/action.yml: sha256:f5afc74727c13806b484ee2b5c6b992ae40cd0538d2ef68fa89dd78226940039
+  .agents/skills/flet-project-quality-check/assets/github/actions/check-python-flet-source/action.yml: sha256:c82589a857a87eeea2ff90888583121b29572e93bca3b7910c4ed5340bd08f8c
   .agents/skills/flet-project-quality-check/assets/github/actions/test-python-flet-source/action.yml: sha256:166d0c6e0024ff19aea9bbb882873f87fa0326bae16737b0b1a72f6eb01df9a4
   .agents/skills/flet-project-quality-check/assets/github/workflows/main.yml: sha256:20158d554a1b4990c33c8ee7d9a5b04fd4829b400a45f88441b3b3d664bb7066
   .agents/skills/flet-project-quality-check/assets/github/workflows/pull-request.yml: sha256:c00cb4cd115d9ab37d97024dd76ac9bf0e55e06d75800dd3783a870fe6d1cd20
@@ -3303,7 +3303,7 @@ local_deployed_file_hashes:
   .agents/skills/github-actions-quality-check/SKILL.md: sha256:86f67bcc0f811118b02c9c36aeae3594cefe8fdd45fc2a43d7fbf5a8df31b813
   .agents/skills/github-actions-quality-check/agents/openai.yaml: sha256:505565c70b7441db1d8c17b5522b7f777acd748be441c55fdcc1f2093e185a5d
   .agents/skills/github-actions-quality-check/assets/github/actions/install-workflow-tools/action.yml: sha256:9a46e0ebabe3d4d2302e75e252a11b4639e88884feb2066665a9bcc099c2b0dd
-  .agents/skills/github-actions-quality-check/assets/github/actions/install-workflow-tools/install-workflow-tools.sh: sha256:e0ea32ccdcd454ec21f368b4e874d2a027557c79447d5319f91b9c834cd8e2cc
+  .agents/skills/github-actions-quality-check/assets/github/actions/install-workflow-tools/install-workflow-tools.sh: sha256:2ac71bae683da4d0db402a0eb679c598273bc4a03d47e977dc52c16776156615
   .agents/skills/github-actions-quality-check/assets/github/workflows/main.yml: sha256:1670eec78c530bf26befc2a72bab8ebad301d6fb956383b6f786b6cb740d93a6
   .agents/skills/github-actions-quality-check/assets/github/workflows/pull-request.yml: sha256:f84e9eb530264c969a1303e539179b3997ce87a274d7c7af6c83b1b007194131
   .agents/skills/github-actions-quality-check/references/composite-actions.md: sha256:d914d0fe4495121c5fdf168681a6dac62b897c28771e67ffb30c04f8d7fe3298
@@ -3325,7 +3325,7 @@ local_deployed_file_hashes:
   .agents/skills/hugo-quality-check/README.md: sha256:23f5c71358d96a859ad1329c09aa505fcd2636c63dd0682c839d7676c510c837
   .agents/skills/hugo-quality-check/SKILL.md: sha256:6b36c61ba77b6b469e3ed52cedc162782816c875a035847de48e4f0ee61ea78f
   .agents/skills/hugo-quality-check/agents/openai.yaml: sha256:d2657904dab491e06f399aa01b1d23014082bb1cbeaa07a69b74b75b749efd91
-  .agents/skills/hugo-quality-check/assets/github/actions/check-hugo-site/action.yml: sha256:a38e44647c5a8a9ae3f7f018a97d021b89928eaf5a0bb77bd2f87610d813644b
+  .agents/skills/hugo-quality-check/assets/github/actions/check-hugo-site/action.yml: sha256:b82f5542bf076ab3cdb70752246a465199b2d68cc343260aa389e47a532b989c
   .agents/skills/hugo-quality-check/assets/markdownlint-cli2-content.yaml: sha256:6f08d9d37534c90303aaec67418e2b1764e892d45bf954897b73d099a247293a
   .agents/skills/hugo-quality-check/assets/markdownlint-cli2.yaml: sha256:27c1231af6e3b3bcbf3f67c0e19c8723a5f538b52af50c3c23433e81da650168
   .agents/skills/hugo-quality-check/references/hugo-build-contract.md: sha256:1ceb29b22d428be697d1be8d05c3ced4a22de96e5258253958d4f7adad3ef11e
@@ -3377,7 +3377,7 @@ local_deployed_file_hashes:
   .agents/skills/node-quality-check/README.md: sha256:f87def599866d3cf6d4102a1ca80f28dcb827b51be47803c448e041ae9a125da
   .agents/skills/node-quality-check/SKILL.md: sha256:ba21dbf359aaae421f0075b39e9fe5850109d5f23ff52bc328a6ba369c3385b2
   .agents/skills/node-quality-check/agents/openai.yaml: sha256:81c5bd6e1b0fcb3d228bb7cef8c913a28d0849a02001d71ffd2edbc1f120e9e0
-  .agents/skills/node-quality-check/assets/github/actions/check-node-source/action.yml: sha256:6a2736858dd950029c0682f164835f3fc81129bce5c4cd8dab5fb7a758e27d39
+  .agents/skills/node-quality-check/assets/github/actions/check-node-source/action.yml: sha256:e6703f4a71736c67f13c672e1c149afcfcabe7afb17a81b1c21f37b20fe77573
   .agents/skills/node-quality-check/assets/github/actions/setup-node-locked/action.yml: sha256:ee2b2734d0bee089eb570e416e2c02d9c958601a3065156b160b5ef830ef31b9
   .agents/skills/node-quality-check/assets/github/actions/setup-node-locked/resolve-node-contract.sh: sha256:f26633b24172eb3708143804badcf0537569c9db591755cbf0ac4419285f2d27
   .agents/skills/node-quality-check/assets/pnpm-workspace.yaml: sha256:c2e65b05e43b96b835f138ce1bd7a1cd0d3bb7205d103dc427d837d5d5a0224a
@@ -3397,7 +3397,7 @@ local_deployed_file_hashes:
   .agents/skills/python-quality-check/SKILL.md: sha256:f32a4b7f394e73c3d7ed56cd8c525cc679010573d8586776dbb54b1aff1c6491
   .agents/skills/python-quality-check/agents/openai.yaml: sha256:f0b4ad3807e177becec02271314fb32c1ec8d5a7682725ddd4a611a5381084d1
   .agents/skills/python-quality-check/assets/github/actions/setup-python-locked/action.yml: sha256:5722aa8c85e0c180c695778ddf1c199e109782ec054cee85494f90c7e9d4e774
-  .agents/skills/python-quality-check/assets/github/actions/setup-python-locked/resolve-python-contract.sh: sha256:909608e195549256e86bc041c48fa0de83e43107d80093bc0635c6006ec0c4c5
+  .agents/skills/python-quality-check/assets/github/actions/setup-python-locked/resolve-python-contract.sh: sha256:35527906567cc9dcc0f3d1850645d67b0d3ef33bfa295c2638b9a2784f3a141e
   .agents/skills/python-quality-check/references/ci-and-distribution.md: sha256:bfd313b057b0a93518f641bbc1b0f0fa8ada41f06fbb075c8315d00225684784
   .agents/skills/python-quality-check/references/tooling-and-testing.md: sha256:dd55defe261fd16e88e9ef4acf2487ec4c05cca160c153db1a0e6746b3e39b44
   .agents/skills/python-quality-check/scripts/check_project.py: sha256:8175b500198399a2ce8b79b4fc8d1902f791d163a0d6dfd35b5ce56b41c5ccc5
