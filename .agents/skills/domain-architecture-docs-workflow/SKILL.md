@@ -101,6 +101,10 @@ section. Add a top-level directory only if none of the defaults can own the
 material, and explain its boundary in `docs/README.md`. Add and index
 `guides/` when the repository has user guides.
 
+When applying this map to an existing repository, prefer moving legacy
+documents into their owning section. For example, move `docs/usage.md` to
+`docs/guides/` and update links and indexes.
+
 Start with a flat `docs/guides/`. Group guides by audience only when readers need
 different prerequisites or workflows; do not create empty categories. Name
 each guide file and title for the task it helps the reader complete. Split a
