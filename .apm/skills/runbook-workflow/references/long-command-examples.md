@@ -14,6 +14,9 @@ For multiline POSIX shell commands:
 - Put the image on its own line, followed by the arguments passed to the container.
 - Use `--volume './:/work:rw'` to mount the entire current directory read-write at `/work`.
 - For other mounts, preserve the intended source, destination, and access mode.
+- For published external images, use the fully qualified image name and pin it to a
+  digest verified from the publisher's registry. Do not invent digests for images
+  the current repository has not published yet.
 
 From a scratch directory containing `input.txt`, use the
 [BusyBox Docker Official Image](https://hub.docker.com/_/busybox) to copy
@@ -24,7 +27,7 @@ docker run \
   --rm \
   --volume './:/work:rw' \
   --workdir '/work' \
-  'docker.io/library/busybox:1.37.0-glibc' \
+  'docker.io/library/busybox:1.37.0-glibc@sha256:555de78fa64c3a15fd442992286d06d568b3a7d704fb8c9bf628b435d529d2a2' \
   cp \
   'input.txt' \
   'output.txt'

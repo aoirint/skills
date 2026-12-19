@@ -15,6 +15,8 @@ POSIX 互換シェルでコマンドを複数行にするときは、次のル�
 - カレントディレクトリ全体を読み書き可能な `/work` にマウントするときは、
   `--volume './:/work:rw'` を使う。
 - 他のマウントでは、意図したマウント元、マウント先、アクセスモードを保持する。
+- 公開済みの外部イメージは完全修飾名を使い、配布元のレジストリで確認した
+  ダイジェストに固定する。このリポジトリでまだ公開していないイメージのダイジェストは捏造しない。
 
 `input.txt` を置いた作業用ディレクトリで、
 [BusyBox の Docker 公式イメージ](https://hub.docker.com/_/busybox)を使って
@@ -25,7 +27,7 @@ docker run \
   --rm \
   --volume './:/work:rw' \
   --workdir '/work' \
-  'docker.io/library/busybox:1.37.0-glibc' \
+  'docker.io/library/busybox:1.37.0-glibc@sha256:555de78fa64c3a15fd442992286d06d568b3a7d704fb8c9bf628b435d529d2a2' \
   cp \
   'input.txt' \
   'output.txt'

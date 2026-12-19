@@ -2453,7 +2453,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:82e5659237241319b1a6a1e98e42343a6f9485967009208b4fc1b52078ad9055
+  content_hash: sha256:137436ba4341998d78783b4055307768b60850aac7c66fac56fc84b1b0b95e23
 - kind: project-relative
   target: codex
   value: .agents/skills/runbook-workflow/references/long-command-examples.md
@@ -2462,7 +2462,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:dc61bed9d12e729941e0dc09f3e82b6ed96e00c0538ec11ec644b610a54612bc
+  content_hash: sha256:9ac8307dee36d25345b530e1606c91173fe12a3d177fbdcb1217dc6e65dd69ab
 - kind: project-relative
   target: codex
   value: .agents/skills/security-check
@@ -3417,8 +3417,8 @@ local_deployed_file_hashes:
   .agents/skills/runbook-workflow/SKILL.ja.md: sha256:6887093ce75dab09b3918ccd32c40e8b98029b87a1444608fe369c152d7b1f57
   .agents/skills/runbook-workflow/SKILL.md: sha256:77b51d2198adec4301fd4af471581867379be8e4ca3e4038da484378f327215a
   .agents/skills/runbook-workflow/agents/openai.yaml: sha256:c55f30e59602ad9281563a89e0fe9341decb8a0b48e62b27019a58394f1699fb
-  .agents/skills/runbook-workflow/references/long-command-examples.ja.md: sha256:82e5659237241319b1a6a1e98e42343a6f9485967009208b4fc1b52078ad9055
-  .agents/skills/runbook-workflow/references/long-command-examples.md: sha256:dc61bed9d12e729941e0dc09f3e82b6ed96e00c0538ec11ec644b610a54612bc
+  .agents/skills/runbook-workflow/references/long-command-examples.ja.md: sha256:137436ba4341998d78783b4055307768b60850aac7c66fac56fc84b1b0b95e23
+  .agents/skills/runbook-workflow/references/long-command-examples.md: sha256:9ac8307dee36d25345b530e1606c91173fe12a3d177fbdcb1217dc6e65dd69ab
   .agents/skills/security-check/README.md: sha256:77d4bcc70596b8f4d215ab50ca009e6f325b322240bdd7c69348f4373cb1bc3d
   .agents/skills/security-check/SKILL.md: sha256:e002396c2d09249281d2999ba91b8cb9ac7fc6e6921d8c04f2ad5e4ac03bcdf7
   .agents/skills/security-check/agents/openai.yaml: sha256:6dc7863bcac5c5019b10945b3f4a7d0525f5611a12278b872d45954572ba2a13
