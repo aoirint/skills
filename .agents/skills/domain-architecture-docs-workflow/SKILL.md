@@ -157,9 +157,10 @@ concern document without a distinct question, but do retain each required sectio
 
 ### 3. Build indexes and concern documents
 
-Make indexes navigational rather than duplicative. State the section boundary and name the question
-answered by every child document. Ensure the root README exposes `docs/README.md`; do not rely on
-contributors discovering `docs/` by browsing the tree.
+Use `README.md` as the index in each directory under `docs/` that groups documents.
+Asset-only directories do not need one. State the section boundary and name the
+question each child document answers; keep the details in those documents.
+Link to `docs/README.md` from the root README.
 
 Split concern documents when they change independently. Good architecture concerns include models
 and invariants, workflows and lifecycles, component or integration boundaries, and consequential
