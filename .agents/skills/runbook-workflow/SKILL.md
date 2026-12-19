@@ -27,9 +27,11 @@ required prerequisite cannot be met, say that the procedure is blocked.
 
 - Put steps in execution order. Introduce each command block with a short
   sentence explaining what it does and when to run it.
-- Make each executable code block a single copy-and-paste unit. Once the stated
-  prerequisites are met, it must run in the stated shell without editing the
-  block. Define inputs, variables, and paths before using them.
+- Make each executable block suitable for copying and running as a whole by
+  default. If commands need to be run separately, identify the execution units.
+  Keep all lines of one command together. With the stated prerequisites met,
+  commands should run in the specified shell without edits. Define inputs,
+  variables, and paths before use.
 - Avoid commands that change the caller's shell state, such as changes made
   with `set` or `umask`. Do not ask readers to make the same changes in prose.
   Scope any required settings to the task or script that needs them.
