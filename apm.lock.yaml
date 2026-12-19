@@ -2447,6 +2447,15 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: codex
+  value: .agents/skills/skill-quality-check/README.ja.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:27cb7dfad8d7f8290b6a89b374d80cdb403c803efbb2f299e1ce7f4160bedbc5
+- kind: project-relative
+  target: codex
   value: .agents/skills/skill-quality-check/README.md
   runtime: null
   scope: project
@@ -2456,13 +2465,22 @@ deployments:
   content_hash: sha256:f4ec14bdc1b75a3b13be6e1048ae803910e180e49bbcb1f8347630fc920212c9
 - kind: project-relative
   target: codex
+  value: .agents/skills/skill-quality-check/SKILL.ja.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:8fd42d72032983bc7811748c7412b78b66d55b17d12a3325ff69dae23530114e
+- kind: project-relative
+  target: codex
   value: .agents/skills/skill-quality-check/SKILL.md
   runtime: null
   scope: project
   owners:
   - .
   active_owner: .
-  content_hash: sha256:94c9b18f790568a1004c545acbde958f147b46ffa7f4513624668e850e90ca7b
+  content_hash: sha256:e03c5260f04891173f9497a02af4c4eccde7153767a21b68adce350b487e7a2f
 - kind: project-relative
   target: codex
   value: .agents/skills/skill-quality-check/agents/openai.yaml
@@ -2471,7 +2489,16 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:dde624797ed750b9132f45378710cb6ea182a35705551b45d4b862bb6ce85805
+  content_hash: sha256:f1418ea75b0bdf6c612b69397b815e21f10e53f0c512dfc71ef60193c24694f6
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-quality-check/references/audit-checklist.ja.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:74c1a1fa2dae56c296e73defb1f8d5cba6d3f6392387926c9a217542dc765ca9
 - kind: project-relative
   target: codex
   value: .agents/skills/skill-quality-check/references/audit-checklist.md
@@ -2480,16 +2507,25 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:bbba7cd804e409ef314686c5966a914e013f4a603e92958e0a9ab6e259e4473a
+  content_hash: sha256:f23c07ed93180411ebd6c7e4f6bd142ebbd10945916cc04577308c8fe118e530
 - kind: project-relative
   target: codex
-  value: .agents/skills/skill-quality-check/references/authoring-best-practices.md
+  value: .agents/skills/skill-quality-check/references/skill-validation.ja.md
   runtime: null
   scope: project
   owners:
   - .
   active_owner: .
-  content_hash: sha256:965060d76e935331b59cad13880c990fe0f6fd37ae7f077c1ac87c6f88ed0aed
+  content_hash: sha256:04b0bcfe5f4492c2ca9baf9e743fb228f25f70c24652793c121995d37ffb0b74
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-quality-check/references/skill-validation.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:641b9f14b4fa5b5d5c38cad95c7bd51359cd1803545766b336144123043e0b97
 - kind: project-relative
   target: codex
   value: .agents/skills/test-quality-check
@@ -2936,11 +2972,15 @@ local_deployed_files:
 - .agents/skills/security-check/references/pnpm-cooldown-exceptions.md
 - .agents/skills/security-check/references/uv-cooldown-exceptions.md
 - .agents/skills/skill-quality-check
+- .agents/skills/skill-quality-check/README.ja.md
 - .agents/skills/skill-quality-check/README.md
+- .agents/skills/skill-quality-check/SKILL.ja.md
 - .agents/skills/skill-quality-check/SKILL.md
 - .agents/skills/skill-quality-check/agents/openai.yaml
+- .agents/skills/skill-quality-check/references/audit-checklist.ja.md
 - .agents/skills/skill-quality-check/references/audit-checklist.md
-- .agents/skills/skill-quality-check/references/authoring-best-practices.md
+- .agents/skills/skill-quality-check/references/skill-validation.ja.md
+- .agents/skills/skill-quality-check/references/skill-validation.md
 - .agents/skills/test-quality-check
 - .agents/skills/test-quality-check/README.md
 - .agents/skills/test-quality-check/SKILL.md
@@ -3197,11 +3237,15 @@ local_deployed_file_hashes:
   .agents/skills/security-check/references/nuget-cooldown-exceptions.md: sha256:a504b17c0231a26c0b79f0c011bcf8cc46b4f24d3e75fe6bd90b8b4610c466df
   .agents/skills/security-check/references/pnpm-cooldown-exceptions.md: sha256:68a167c306e896e7aad0ab1c338675ee85088e7944c8ec849f11274f0d22be81
   .agents/skills/security-check/references/uv-cooldown-exceptions.md: sha256:baae3e7c68077f1df29bc81c5f6580d0257fa0e2a8172da14a2359dce058fde4
+  .agents/skills/skill-quality-check/README.ja.md: sha256:27cb7dfad8d7f8290b6a89b374d80cdb403c803efbb2f299e1ce7f4160bedbc5
   .agents/skills/skill-quality-check/README.md: sha256:f4ec14bdc1b75a3b13be6e1048ae803910e180e49bbcb1f8347630fc920212c9
-  .agents/skills/skill-quality-check/SKILL.md: sha256:94c9b18f790568a1004c545acbde958f147b46ffa7f4513624668e850e90ca7b
-  .agents/skills/skill-quality-check/agents/openai.yaml: sha256:dde624797ed750b9132f45378710cb6ea182a35705551b45d4b862bb6ce85805
-  .agents/skills/skill-quality-check/references/audit-checklist.md: sha256:bbba7cd804e409ef314686c5966a914e013f4a603e92958e0a9ab6e259e4473a
-  .agents/skills/skill-quality-check/references/authoring-best-practices.md: sha256:965060d76e935331b59cad13880c990fe0f6fd37ae7f077c1ac87c6f88ed0aed
+  .agents/skills/skill-quality-check/SKILL.ja.md: sha256:8fd42d72032983bc7811748c7412b78b66d55b17d12a3325ff69dae23530114e
+  .agents/skills/skill-quality-check/SKILL.md: sha256:e03c5260f04891173f9497a02af4c4eccde7153767a21b68adce350b487e7a2f
+  .agents/skills/skill-quality-check/agents/openai.yaml: sha256:f1418ea75b0bdf6c612b69397b815e21f10e53f0c512dfc71ef60193c24694f6
+  .agents/skills/skill-quality-check/references/audit-checklist.ja.md: sha256:74c1a1fa2dae56c296e73defb1f8d5cba6d3f6392387926c9a217542dc765ca9
+  .agents/skills/skill-quality-check/references/audit-checklist.md: sha256:f23c07ed93180411ebd6c7e4f6bd142ebbd10945916cc04577308c8fe118e530
+  .agents/skills/skill-quality-check/references/skill-validation.ja.md: sha256:04b0bcfe5f4492c2ca9baf9e743fb228f25f70c24652793c121995d37ffb0b74
+  .agents/skills/skill-quality-check/references/skill-validation.md: sha256:641b9f14b4fa5b5d5c38cad95c7bd51359cd1803545766b336144123043e0b97
   .agents/skills/test-quality-check/README.md: sha256:69692f2b539dd7cbe6a88b84012aad0ed171a1cb7e606a58e3885a481e7f28f8
   .agents/skills/test-quality-check/SKILL.md: sha256:49ba8519f7402410e513dc9e2a67a3610f1430a7955f4c175ad4f24a09b1d9b8
   .agents/skills/test-quality-check/agents/openai.yaml: sha256:f95e08705c6d729bdcc9fd15cb6d61acd885fb253962cfc909f5e9022198a37f

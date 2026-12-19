@@ -21,7 +21,9 @@ When adding or substantially changing a skill:
    hyphen-case. When the target is identifiable, put it before the action or
    workflow (for example, `lethal-company-analyze` and `apm-workflow`).
 2. Make the frontmatter description state both the capability and its trigger
-   conditions. Keep `agents/openai.yaml` aligned with that description.
+   conditions. Require `agents/openai.yaml` unless the repository records an
+   explicit exception. Keep its display name, short description, and default
+   prompt aligned with the skill.
 3. Keep the default workflow in `SKILL.md`; move detailed variants and
    examples to files directly linked from `references/`.
 4. Add, update, or remove the corresponding README table row. It must link to
@@ -35,10 +37,26 @@ When adding or substantially changing a skill:
 
 ## Language Editions
 
-English `SKILL.md` is the primary instruction text. Where a `SKILL.ja.md`
-companion exists, keep its meaning aligned when changing the primary text;
-retain identifiers and shared reference links rather than creating a separate
-skill or duplicating supporting resources.
+- For each new skill, use English as the master language. Put `SKILL.ja.md`
+  next to `SKILL.md`; the Japanese document is not a separate skill.
+- Apply the same convention to Markdown documentation authored for the
+  skill, including its README and references: place `<name>.ja.md` next to
+  `<name>.md` with the same basename. Update existing pairs together.
+- When substantially revising an existing skill, recommend adding missing
+  Japanese counterparts for the revised Markdown. If Japanese is the current
+  master, recommend moving the canonical role to the English edition while
+  retaining the Japanese counterpart and preserving behavior. Do not require
+  backfill or a language-master migration for a narrow fix.
+- Keep sections and instructions in one-to-one correspondence. Use natural
+  Japanese without changing triggers, scope, requirements, order, exceptions,
+  or verification. Preserve identifiers, literal commands, and external links.
+  Link to the corresponding Japanese internal document if it exists; otherwise
+  keep the canonical target.
+- Do not add a translation-only label, preface, or translator's note. If a
+  clarification is needed, improve the English master first and reflect the
+  change in both editions in the same patch.
+- Write script and code comments in English. Do not create translated copies
+  of scripts, code, configuration, or non-documentation assets.
 
 ## APM and Third-Party Content
 
