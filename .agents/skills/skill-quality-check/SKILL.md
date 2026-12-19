@@ -64,8 +64,12 @@ description: >-
   longer serve separate needs; split content only when the reader has a
   reason to use it separately. Do not remove actual prerequisites,
   permissions, evidence, or compatibility constraints for brevity.
-- Use scripts for deterministic or fragile work and assets for reusable
-  outputs. Retain a template extension only when a documented process
+- Keep `SKILL.md` and its references concise. For new or revised skills,
+  prefer a tested helper for repeatable, fully mechanical checks when it
+  simplifies the workflow. Reuse existing checkers; keep judgment, safety
+  gates, and interpretation in the instructions. Follow the repository's
+  tooling and dependency policy.
+- Use assets for reusable outputs. Retain a template extension only when a documented process
   consumes it as a template. For rendered outputs, distinguish the editable
   source, required derivatives, and intended consumers; exclude transient
   render files from committed outputs.

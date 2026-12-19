@@ -35,6 +35,31 @@ When adding or substantially changing a skill:
    materially revised skill, also run scenario-based validation and test any
    changed scripts with a representative invocation.
 
+## Skill Prose and Check Scripts
+
+- Keep `SKILL.md` and supporting documents concise. In new skills and when
+  revising existing ones, recommend delegating rules with fully mechanical,
+  repeatable outcomes to a helper when that reduces overall complexity.
+  Reuse an existing checker before writing another. Keep contextual judgment
+  and interpretation in prose; do not require a retroactive conversion.
+- Use Python for new standalone check helpers by default; prefer the
+  standard library when sufficient. For a helper with dependencies, use
+  PEP 723 with uv, commit its adjacent `<script>.py.lock` from
+  `uv lock --script`, and invoke it with `uv run --locked --script`.
+  Follow `security-check` for dependency adoption. Pin the uv and Python
+  versions used for maintained test runs as repository tooling.
+- Write tests for new helpers and changed behavior. Run them with reviewed,
+  locked dependencies and a pinned runner. If using standard-library
+  `unittest`, the pinned Python runtime pins the runner; otherwise lock the
+  runner and its transitive dependencies with the test environment. Do not
+  add separate test tooling when the standard library suffices.
+- State when to run the helper and how to act on its results in the skill.
+  Put the invocation, inputs, outputs, and exit codes in CLI help or a
+  short adjacent contract. Keep concrete cases in tests; document design
+  rationale or invariants only when the code and tests do not explain them.
+  Keep such notes discoverable beside the helper for debugging or changes;
+  do not require reading them before routine use.
+
 ## Language Editions
 
 - For each new skill, use English as the master language. Put `SKILL.ja.md`

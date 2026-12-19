@@ -21,6 +21,18 @@
   as retired references. Follow the project packaging procedure for
   generated and installed copies.
 
+## Test mechanical helpers
+
+- Test new helpers and changed behavior: include passing, failing, and
+  invalid-input cases as applicable. Check the actual CLI and exit status
+  when callers depend on them.
+- Use the repository's pinned runtime and test runner, with locked direct
+  and transitive dependencies. Check that routine runs reject stale locks.
+- Keep the use condition and next action in the skill. Put the CLI contract
+  in help or a short adjacent document, and executable examples in tests.
+  Put any non-obvious design rationale or invariants beside the helper for
+  maintainers. Routine use should run the helper, not load its design notes.
+
 ## Test behavior
 
 1. Before execution, define two or three realistic scenarios for new or
