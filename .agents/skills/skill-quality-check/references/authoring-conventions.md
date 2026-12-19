@@ -4,7 +4,6 @@
 
 - Match the lowercase hyphenated skill name to its directory. When the title
   names a specific target, put that target before the action.
-
 - Keep always-needed repository-specific instructions and routing in a
   concise `AGENTS.md`. Move reusable procedures and checks to on-demand
   skills rather than duplicating instructions across both.

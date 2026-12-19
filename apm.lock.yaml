@@ -2516,7 +2516,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:fba4b593363d1ba577df7f8e78616f22305fa8a6dda417041362fb2b2688f779
+  content_hash: sha256:77e691e94372027d3fec3de883c3f68c024b87fdb7591aea2ca2d5343c0edd2d
 - kind: project-relative
   target: codex
   value: .agents/skills/skill-quality-check/references/authoring-conventions.md
@@ -2525,7 +2525,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:fc3036504d0c74601eb65f32ffd6d05a725137d8d0880493a2c699fcea56c9b2
+  content_hash: sha256:cae4c4a91f4a95c7e5fa23a55a3c6da0132ddda17267526299d60ba797c67019
 - kind: project-relative
   target: codex
   value: .agents/skills/skill-quality-check/references/skill-validation.ja.md
@@ -3264,8 +3264,8 @@ local_deployed_file_hashes:
   .agents/skills/skill-quality-check/agents/openai.yaml: sha256:f1418ea75b0bdf6c612b69397b815e21f10e53f0c512dfc71ef60193c24694f6
   .agents/skills/skill-quality-check/references/audit-checklist.ja.md: sha256:74c1a1fa2dae56c296e73defb1f8d5cba6d3f6392387926c9a217542dc765ca9
   .agents/skills/skill-quality-check/references/audit-checklist.md: sha256:f23c07ed93180411ebd6c7e4f6bd142ebbd10945916cc04577308c8fe118e530
-  .agents/skills/skill-quality-check/references/authoring-conventions.ja.md: sha256:fba4b593363d1ba577df7f8e78616f22305fa8a6dda417041362fb2b2688f779
-  .agents/skills/skill-quality-check/references/authoring-conventions.md: sha256:fc3036504d0c74601eb65f32ffd6d05a725137d8d0880493a2c699fcea56c9b2
+  .agents/skills/skill-quality-check/references/authoring-conventions.ja.md: sha256:77e691e94372027d3fec3de883c3f68c024b87fdb7591aea2ca2d5343c0edd2d
+  .agents/skills/skill-quality-check/references/authoring-conventions.md: sha256:cae4c4a91f4a95c7e5fa23a55a3c6da0132ddda17267526299d60ba797c67019
   .agents/skills/skill-quality-check/references/skill-validation.ja.md: sha256:e048ac5212a435fc3b7c408736cb492106719ef650050df204af9e3d0f194f97
   .agents/skills/skill-quality-check/references/skill-validation.md: sha256:85a14a407e8361d6932e9db1ee0a4bc26dbfb629d98a7320d7815c2082049395
   .agents/skills/test-quality-check/README.md: sha256:69692f2b539dd7cbe6a88b84012aad0ed171a1cb7e606a58e3885a481e7f28f8
