@@ -27,9 +27,12 @@ recheck its result. A specification or observed behavior is worth recording
 when it explains why an obvious alternative fails to produce the intended
 outcome. If a direct source link answers that question, stop there. Otherwise
 record the relevant version or environment and the smallest input with its
-expected result in a reference linked from the rule. Distinguish specification
-examples from measured behavior. Omit research history and evidence that
-does not help someone apply, explain, or verify the rule.
+expected result in a reference named for the rule. Link to it from the
+runtime instructions only if it is needed to apply the rule. Keep
+maintenance-only evidence and recheck inputs beside the skill, not in
+`SKILL.md`. Distinguish specification examples from measured behavior.
+Omit research history and evidence that does not help someone apply,
+explain, or verify the rule.
 
 Choose examples that directly show the intended point and are easy to check
 without unrelated project context. Judge a source by what it establishes,
