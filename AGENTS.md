@@ -43,11 +43,12 @@ When adding or substantially changing a skill:
   Reuse an existing checker before writing another. Keep contextual judgment
   and interpretation in prose; do not require a retroactive conversion.
 - Use Python for new standalone check helpers by default; prefer the
-  standard library when sufficient. For a helper with dependencies, use
-  PEP 723 with uv, commit its adjacent `<script>.py.lock` from
-  `uv lock --script`, and invoke it with `uv run --locked --script`.
-  Follow `security-check` for dependency adoption. Pin the uv and Python
-  versions used for maintained test runs as repository tooling.
+  standard library when sufficient. Every bundled Python check helper,
+  including standard-library-only helpers, uses PEP 723 with uv. Declare
+  `dependencies = []` when there are no external dependencies, commit the
+  adjacent `<script>.py.lock` from `uv lock --script`, and invoke the helper
+  with `uv run --locked --script`. Follow `security-check` for dependency
+  adoption. Pin the uv and Python versions used for maintained test runs.
 - Write tests for new helpers and changed behavior. Run them with reviewed,
   locked dependencies and a pinned runner. If using standard-library
   `unittest`, the pinned Python runtime pins the runner; otherwise lock the
