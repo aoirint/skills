@@ -1,29 +1,22 @@
 # Visual Documentation Assets
 
-Use this reference when a repository adds or reorganizes diagrams, icons, screenshots, or renderer-specific image
-fallbacks. Do not make `diagrams/` or `screenshots/` a top-level documentation concern merely because an asset has
-that format. Place it by the responsibility it serves and the lifecycle that changes it.
+Place visual assets by who maintains them and how they are used.
 
 ## Place content and procedures separately
 
-- **Domain or architecture content:** owns the game/platform facts or product-design facts a diagram explains. Link
-  to the release asset when it is user-facing; the drawing must not become a second source of those facts.
+- **Domain and architecture:** Document external facts in `docs/domain/` and
+  product design in `docs/architecture/`. Link to diagrams as illustrations,
+  not as a second source of truth.
 - **Assets:** Keep package-specific visuals and renderer fallbacks with the
   package files (for example, under `packaging/`). Keep shared visual sources
   in an asset directory (for example, `assets/`). Follow any layout required by
   the package host.
-- **Operations:** owns a shared procedure that applies across several assets, such as a renderer invocation, image
+- **Operations:** Put shared procedures in `docs/operations/`, such as renderer invocation, image
   conversion policy, capture environment, or validation matrix. An asset-specific guide may stay beside its
   source and link to this shared operation instead of duplicating it.
 
-A captured screenshot is release material or a user-facing example, not a domain or architecture fact and not an
-editable diagram. Do not give it an authoring guide unless capture conditions, redaction, transformation, or
-compatibility validation are recurring maintenance work.
-
-## Create directories only for an owned question
-
-Put shared diagram tooling and procedures under `docs/operations/`, not in a
-top-level `docs/diagrams/` directory.
+Document screenshot capture only when it requires recurring maintenance, such
+as redaction, conversion, or compatibility checks.
 
 ## Package-facing usage
 
