@@ -1,6 +1,6 @@
 interface:
   display_name: "Skill Quality Check"
-  short_description: "Review Agent Skill quality."
+  short_description: "Review Agent Skill design and validation."
   default_prompt: >-
-    Use $skill-quality-check to review this Agent Skill for trigger clarity, focused scope, metadata
-    alignment, progressive disclosure, and validation readiness.
+    Use $skill-quality-check to review this Agent Skill's selection, scope,
+    instruction structure, resources, and verification.

@@ -15,30 +15,10 @@
 
 ## Maintaining Skills
 
-When adding or substantially changing a skill:
-
-1. Keep the directory name and the `name` in `SKILL.md` in lowercase
-   hyphen-case. When the target is identifiable, put it before the action or
-   workflow (for example, `lethal-company-analyze` and `apm-workflow`).
-2. Make the frontmatter description state both the capability and its trigger
-   conditions. Keep `agents/openai.yaml` aligned with that description.
-3. Keep the default workflow in `SKILL.md`; move detailed variants and
-   examples to files directly linked from `references/`.
-4. Add, update, or remove the corresponding README table row. It must link to
-   `.apm/skills/<skill-name>/README.md`.
-5. Keep each skill's user-facing `README.md` limited to `Overview` and
-   `Install`. Use a local `apm install aoirint/skills/.apm/skills/<skill-name>`
-   command there. Put agent instructions only in `SKILL.md` and its resources.
-6. Run the applicable skill and documentation quality checks. For a new or
-   materially revised skill, also run scenario-based validation and test any
-   changed scripts with a representative invocation.
-
-## Language Editions
-
-English `SKILL.md` is the primary instruction text. Where a `SKILL.ja.md`
-companion exists, keep its meaning aligned when changing the primary text;
-retain identifiers and shared reference links rather than creating a separate
-skill or duplicating supporting resources.
+- Use [Skill Quality Check](.apm/skills/skill-quality-check/SKILL.md) when
+  creating, revising, or reviewing a skill.
+- Keep each skill's README to Overview and Install, with the local
+  `apm install aoirint/skills/.apm/skills/<skill-name>` command.
 
 ## APM and Third-Party Content
 
