@@ -1,10 +1,10 @@
 ---
-name: agents-md
+name: agents-md-workflow
 description: >-
   AGENTS.md の作成、短縮、再構成、レビューに使う。
 ---
 
-# AGENTS.md
+# AGENTS.md ワークフロー
 
 ## 適用範囲を確認する
 

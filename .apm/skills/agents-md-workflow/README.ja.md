@@ -1,4 +1,4 @@
-# agents-md
+# agents-md-workflow
 
 ## 概要
 
@@ -7,5 +7,5 @@
 ## インストール
 
 ```shell
-apm install aoirint/skills/.apm/skills/agents-md
+apm install aoirint/skills/.apm/skills/agents-md-workflow
 ```

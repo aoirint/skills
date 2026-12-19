@@ -1,10 +1,10 @@
 ---
-name: agents-md
+name: agents-md-workflow
 description: >-
   Use when creating, shortening, reorganizing, or reviewing AGENTS.md files.
 ---
 
-# AGENTS.md
+# AGENTS.md Workflow
 
 ## Map the scope
 

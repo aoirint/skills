@@ -1,0 +1,6 @@
+interface:
+  display_name: "AGENTS.md Workflow"
+  short_description: "Write, organize, and review AGENTS.md files."
+  default_prompt: >-
+    Use $agents-md-workflow to review this AGENTS.md for scope, safeguards,
+    and instructions that belong in on-demand skills or documentation.
