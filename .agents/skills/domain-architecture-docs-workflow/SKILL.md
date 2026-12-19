@@ -96,11 +96,16 @@ no entries and name the condition that would add one. This makes absence explici
 readers guess whether documentation is missing.
 
 Extend the base map when a distinct audience or change lifecycle justifies it. Examples include
-`docs/user/`, `docs/api/`, `docs/security/`, `docs/decisions/`, `docs/release/`, or nested concern directories. Add
+`docs/guides/`, `docs/api/`, `docs/security/`, `docs/decisions/`, `docs/release/`, or nested concern directories. Add
 each extension to `docs/README.md`, define its ownership against the three base sections, and avoid
 parallel categories that could canonically own the same fact. Existing repositories may retain
 clear equivalent names during a staged migration, but the final map must provide the required base
 paths unless repository instructions explicitly document an approved exception.
+
+Start with a flat `docs/guides/`. Group guides by audience only when readers need
+different prerequisites or workflows; do not create empty categories. Name
+each guide file and title for the task it helps the reader complete. Split a
+guide when readers need to find its tasks separately.
 
 For diagram, icon, screenshot, or renderer-fallback work, read
 [visual documentation assets](references/visual-documentation-assets.md) before creating a directory or moving an
