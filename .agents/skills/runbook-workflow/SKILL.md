@@ -55,5 +55,6 @@ required prerequisite cannot be met, say that the procedure is blocked.
   Scope any required settings to the task or script that needs them.
 - Do not use subshells or shell functions in command blocks. Put complex
   operations and mechanical checks in a repository task or script. Use a Mise
-  task if the repository already uses Mise. Write and run tests when adding or
-  changing the task or script, and show only the short invocation in the runbook.
+  task if the repository already uses Mise. Maintain tests alongside the task or
+  script in the repository and run them when adding or changing it. Show only
+  the short invocation in the runbook.
