@@ -88,6 +88,11 @@ Keep all four indexes even when a section has no detailed document yet. State th
 no entries and name the condition that would add one. This makes absence explicit instead of making
 readers guess whether documentation is missing.
 
+Keep materials included in release packages under repository-level `assets/`.
+Keep copies of bundled third-party license texts in `assets/licenses/`, separate
+from the project's root `LICENSE`. Follow any layout the package host requires
+inside the built package.
+
 Use `domain/`, `architecture/`, `operations/`, and `guides/` as the default
 directories directly under `docs/`. Prefer placing new topics in their owning
 section. Add a top-level directory only if none of the defaults can own the
