@@ -11,7 +11,7 @@ that format. Place it by the responsibility it serves and the lifecycle that cha
 - **Release material:** owns diagrams, icons, screenshots, package-renderer fallbacks, and other presentation assets
   when they are used by a release README, package page, or release process. A single editable icon still has this
   lifecycle when it produces a required package PNG. Keep the editable source and its focused authoring guide together
-  in `docs/release/` so an update does not separate the asset from the procedure that keeps its derivatives and
+  in `docs/operations/release/` so an update does not separate the asset from the procedure that keeps its derivatives and
   consumers correct. Runtime-package files still belong in the package layout required by the package host.
 - **Operations:** owns a shared procedure that applies across several assets, such as a renderer invocation, image
   conversion policy, capture environment, or validation matrix. A release-asset-specific guide may stay beside its
@@ -23,15 +23,14 @@ compatibility validation are recurring maintenance work.
 
 ## Create directories only for an owned question
 
-Create `docs/release/` when a release-facing asset has an editable source and focused maintenance guidance, including
+Create `docs/operations/release/` when a release-facing asset has an editable source and focused maintenance guidance, including
 a single package icon with a generated PNG. It is especially appropriate when an editable source needs a retained
 fallback for another renderer. Do not create an empty future category. If one static screenshot has no procedure, it
 may remain in a small asset subdirectory owned by the release-facing document or package source without becoming an
 indexed documentation section.
 
-Do not create `docs/diagrams/` just to collect files with a common format. It is appropriate only if the repository
-has an independent, cross-cutting diagram system whose maintainer question cannot be owned by domain, architecture,
-operations, or release. State that exceptional boundary explicitly in `docs/README.md`.
+Put shared diagram tooling and procedures under `docs/operations/`, not in a
+top-level `docs/diagrams/` directory.
 
 ## Package-facing usage
 

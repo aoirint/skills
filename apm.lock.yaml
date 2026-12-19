@@ -977,7 +977,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:05efa990f0c02019a9da9c57964343d602828d5d60080b26d6cbf3ee93dc638b
+  content_hash: sha256:a113c9940a72acd781bdb3e53f97e3f6aeec96340ec20b7708f7e53c1f75e155
 - kind: project-relative
   target: codex
   value: .agents/skills/domain-architecture-docs-workflow/agents/openai.yaml
@@ -995,7 +995,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:967e49ba1593e58753ff48c94394d0edcadfba55574151f91cf7679d6aa7b774
+  content_hash: sha256:59cecb914005d6a363da5c41591287a033571a537ad30c51fff99b4a894fd6f6
 - kind: project-relative
   target: codex
   value: .agents/skills/empirical-prompt-tuning
@@ -3275,9 +3275,9 @@ local_deployed_file_hashes:
   .agents/skills/docker-quality-check/references/registry-image-deletion.md: sha256:a02688f52be5fccef96a2f25a70451eb8c579a46aa21ce27ee57ebc3a3f71a7e
   .agents/skills/docker-quality-check/references/runtime-isolation-validation.md: sha256:7eaadd59b0db06e156e52013e1beafaef8eb04ea47954a8db6e577a224cd8e02
   .agents/skills/domain-architecture-docs-workflow/README.md: sha256:e1486f65a56133bd07b061d1d7d25988246956a15e4c03bc3b416d2f88a5f1b3
-  .agents/skills/domain-architecture-docs-workflow/SKILL.md: sha256:05efa990f0c02019a9da9c57964343d602828d5d60080b26d6cbf3ee93dc638b
+  .agents/skills/domain-architecture-docs-workflow/SKILL.md: sha256:a113c9940a72acd781bdb3e53f97e3f6aeec96340ec20b7708f7e53c1f75e155
   .agents/skills/domain-architecture-docs-workflow/agents/openai.yaml: sha256:92810bc64095da4048cb1dd60630a03ec4eec9397aa88dcfcb4bd50ccbd14ee9
-  .agents/skills/domain-architecture-docs-workflow/references/visual-documentation-assets.md: sha256:967e49ba1593e58753ff48c94394d0edcadfba55574151f91cf7679d6aa7b774
+  .agents/skills/domain-architecture-docs-workflow/references/visual-documentation-assets.md: sha256:59cecb914005d6a363da5c41591287a033571a537ad30c51fff99b4a894fd6f6
   .agents/skills/english-prose-quality-check/README.md: sha256:2e908b0e5929bba8880ef6677f1a0355015c4e6297b01c3db512a09bb59b4de9
   .agents/skills/english-prose-quality-check/SKILL.md: sha256:db9a3a784d2901c6adb809a1a9f16c1f902da4c8ee1d537c3d2ef38005dbaf84
   .agents/skills/english-prose-quality-check/agents/openai.yaml: sha256:7b8e82ae9273120a65040cb42260433fd42b909daf15a4ebbb0e9324a10ca97e

@@ -85,8 +85,8 @@ docs/
   incident, and artifact-generation procedures.
 
 Classify visual material by responsibility and lifecycle, not by its medium. `domain/` and `architecture/` own the
-facts a diagram explains. Use an indexed `docs/release/` extension when a diagram, icon, screenshot, or package-renderer
-fallback is a shared release-facing asset: keep its editable source and focused authoring guide together there, while
+facts a diagram explains. Use `docs/operations/release/` for shared release-facing assets:
+keep editable sources and their focused authoring guides together there, while
 linking back to the document that owns its facts. `operations/` owns shared rendering, conversion, capture, and
 verification procedures that apply across more than one release asset. Keep runtime-package files in their
 package-owned location.
@@ -95,12 +95,11 @@ Keep all four indexes even when a section has no detailed document yet. State th
 no entries and name the condition that would add one. This makes absence explicit instead of making
 readers guess whether documentation is missing.
 
-Extend the base map when a distinct audience or change lifecycle justifies it. Examples include
-`docs/guides/`, `docs/api/`, `docs/security/`, `docs/decisions/`, `docs/release/`, or nested concern directories. Add
-each extension to `docs/README.md`, define its ownership against the three base sections, and avoid
-parallel categories that could canonically own the same fact. Existing repositories may retain
-clear equivalent names during a staged migration, but the final map must provide the required base
-paths unless repository instructions explicitly document an approved exception.
+Use `domain/`, `architecture/`, `operations/`, and `guides/` as the default
+directories directly under `docs/`. Prefer placing new topics in their owning
+section. Add a top-level directory only if none of the defaults can own the
+material, and explain its boundary in `docs/README.md`. Add and index
+`guides/` when the repository has user guides.
 
 Start with a flat `docs/guides/`. Group guides by audience only when readers need
 different prerequisites or workflows; do not create empty categories. Name
@@ -138,7 +137,7 @@ Use the required map rather than a file's current name:
 - Put facts about this software's own design choices and behavior in `architecture/`.
 - Put repeatable maintainer actions in `operations/`.
 - Keep user contracts, installation, configuration, examples, troubleshooting, and compatibility in
-  the root README or an indexed user-facing extension; link to technical detail instead of copying it.
+  the root README or `docs/guides/`; link to technical detail instead of copying it.
 - When deriving user guidance from a domain mechanic, keep exact predicates, thresholds, and
   implementation terms in the domain document. In the user-facing summary, lead with the
   player-visible outcome, name each independently relevant condition, and give only bounded
@@ -231,7 +230,7 @@ requires an undocumented external fact, add or update the domain document first.
 defects and intended-but-unimplemented paths explicitly instead of presenting the desired design as
 current behavior.
 
-For `operations/` and any indexed concern directory that owns artifact generation, state
+For procedures in `operations/`, state
 prerequisites, inputs, exact commands or actions where precision matters, expected outputs,
 state-changing effects, rollback or recovery, verification, and the trigger for updating the
 procedure. For a derived visual asset, also identify the canonical editable source,
@@ -268,7 +267,7 @@ known external links or supported reader workflows depend on them.
 Run repository-configured Markdown, link, spelling, example, schema, build, or documentation-site
 checks. Inspect the documentation diff against implementation and configuration changes. Verify:
 
-- all required directories and indexes exist and their boundaries do not overlap;
+- required directories and indexes exist, ownership does not overlap, and any nondefault top-level directory has a documented boundary;
 - the root README links the developer documentation entry point;
 - every maintained document is reachable through an index and answers one named question;
 - every technical fact has one canonical owner and an identifiable evidence source;
@@ -283,5 +282,4 @@ checks. Inspect the documentation diff against implementation and configuration 
 
 When reviewing rather than editing, report each finding with its location, violated ownership or
 evidence rule, reader impact, and smallest corrective action. State explicitly when no issue is
-found. On handoff, report the resulting map, checks performed, evidence gaps, and any extension or
-approved exception with its reason.
+found. On handoff, report the resulting map, checks performed, and evidence gaps.
