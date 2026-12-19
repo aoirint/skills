@@ -12,11 +12,12 @@
   `<name>.md` and `<name>.ja.md`. On substantial revisions, recommend adding
   missing counterparts or moving a Japanese master to the English edition.
 - Use established terminology in the target language rather than literal
-  translations. Keep sections and instructions in one-to-one correspondence. Preserve
+  translations.
+- Keep sections and instructions in one-to-one correspondence. Preserve
   triggers, scope, instruction strength, order, exceptions, verification,
   identifiers, commands, and external links. For internal links, prefer the
   counterpart in the same language when available; otherwise use the master.
-  Do not add a translation-only preface or note. Clarify the master first
+- Do not add a translation-only preface or note. Clarify the master first
   and mirror the change in both editions.
 - Share scripts, code, configuration, and non-documentation assets. Write
   code comments in English.
