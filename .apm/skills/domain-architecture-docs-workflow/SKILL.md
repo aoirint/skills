@@ -84,13 +84,6 @@ docs/
 - `docs/operations/` owns repeatable development, test, migration, deployment, release, recovery,
   incident, and artifact-generation procedures.
 
-Classify visual material by responsibility and lifecycle, not by its medium. `domain/` and `architecture/` own the
-facts a diagram explains. Use `docs/operations/release/` for shared release-facing assets:
-keep editable sources and their focused authoring guides together there, while
-linking back to the document that owns its facts. `operations/` owns shared rendering, conversion, capture, and
-verification procedures that apply across more than one release asset. Keep runtime-package files in their
-package-owned location.
-
 Keep all four indexes even when a section has no detailed document yet. State that it currently has
 no entries and name the condition that would add one. This makes absence explicit instead of making
 readers guess whether documentation is missing.

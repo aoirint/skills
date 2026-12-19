@@ -8,13 +8,12 @@ that format. Place it by the responsibility it serves and the lifecycle that cha
 
 - **Domain or architecture content:** owns the game/platform facts or product-design facts a diagram explains. Link
   to the release asset when it is user-facing; the drawing must not become a second source of those facts.
-- **Release material:** owns diagrams, icons, screenshots, package-renderer fallbacks, and other presentation assets
-  when they are used by a release README, package page, or release process. A single editable icon still has this
-  lifecycle when it produces a required package PNG. Keep the editable source and its focused authoring guide together
-  in `docs/operations/release/` so an update does not separate the asset from the procedure that keeps its derivatives and
-  consumers correct. Runtime-package files still belong in the package layout required by the package host.
+- **Assets:** Keep package-specific visuals and renderer fallbacks with the
+  package files (for example, under `packaging/`). Keep shared visual sources
+  in an asset directory (for example, `assets/`). Follow any layout required by
+  the package host.
 - **Operations:** owns a shared procedure that applies across several assets, such as a renderer invocation, image
-  conversion policy, capture environment, or validation matrix. A release-asset-specific guide may stay beside its
+  conversion policy, capture environment, or validation matrix. An asset-specific guide may stay beside its
   source and link to this shared operation instead of duplicating it.
 
 A captured screenshot is release material or a user-facing example, not a domain or architecture fact and not an
@@ -22,12 +21,6 @@ editable diagram. Do not give it an authoring guide unless capture conditions, r
 compatibility validation are recurring maintenance work.
 
 ## Create directories only for an owned question
-
-Create `docs/operations/release/` when a release-facing asset has an editable source and focused maintenance guidance, including
-a single package icon with a generated PNG. It is especially appropriate when an editable source needs a retained
-fallback for another renderer. Do not create an empty future category. If one static screenshot has no procedure, it
-may remain in a small asset subdirectory owned by the release-facing document or package source without becoming an
-indexed documentation section.
 
 Put shared diagram tooling and procedures under `docs/operations/`, not in a
 top-level `docs/diagrams/` directory.
