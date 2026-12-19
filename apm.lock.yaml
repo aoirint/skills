@@ -2426,7 +2426,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:1c6993fb1fa598dbafa72990c3372b02502a3201ed8aa6ee84bb13dda70034cc
+  content_hash: sha256:08e64a97f51be6a9cc03c3fb88b2f0731722acf2e931fc97f4095b5d3044126f
 - kind: project-relative
   target: codex
   value: .agents/skills/runbook-workflow/SKILL.md
@@ -2435,7 +2435,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:79db2f67304e0ef3ed182a922bc37c5b93e96683e6c64a2d9633e9f7058b7ce9
+  content_hash: sha256:f8d313db134a50e15aa277871e86b7ec7cd46a1f91484c365a36c3b94779bcbc
 - kind: project-relative
   target: codex
   value: .agents/skills/runbook-workflow/agents/openai.yaml
@@ -3414,8 +3414,8 @@ local_deployed_file_hashes:
   .agents/skills/rollout-workflow/agents/openai.yaml: sha256:543a7befd986c51540ef35603fe63830f5032dc02b31f89e7f2179df3b3ca5dc
   .agents/skills/runbook-workflow/README.ja.md: sha256:67c232a1c4248d399da6c6af59da1f0b41ea93a143f228558a67e1d7d660df96
   .agents/skills/runbook-workflow/README.md: sha256:2157bfe3f339635b3c33dabbd173b42e93c8047d61ae720e009c4e2b1d07fe72
-  .agents/skills/runbook-workflow/SKILL.ja.md: sha256:1c6993fb1fa598dbafa72990c3372b02502a3201ed8aa6ee84bb13dda70034cc
-  .agents/skills/runbook-workflow/SKILL.md: sha256:79db2f67304e0ef3ed182a922bc37c5b93e96683e6c64a2d9633e9f7058b7ce9
+  .agents/skills/runbook-workflow/SKILL.ja.md: sha256:08e64a97f51be6a9cc03c3fb88b2f0731722acf2e931fc97f4095b5d3044126f
+  .agents/skills/runbook-workflow/SKILL.md: sha256:f8d313db134a50e15aa277871e86b7ec7cd46a1f91484c365a36c3b94779bcbc
   .agents/skills/runbook-workflow/agents/openai.yaml: sha256:c55f30e59602ad9281563a89e0fe9341decb8a0b48e62b27019a58394f1699fb
   .agents/skills/runbook-workflow/references/long-command-examples.ja.md: sha256:137436ba4341998d78783b4055307768b60850aac7c66fac56fc84b1b0b95e23
   .agents/skills/runbook-workflow/references/long-command-examples.md: sha256:9ac8307dee36d25345b530e1606c91173fe12a3d177fbdcb1217dc6e65dd69ab
