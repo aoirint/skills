@@ -29,6 +29,9 @@ required prerequisite cannot be met, say that the procedure is blocked.
   sentence explaining what it does and when to run it.
 - Make commands copyable in the stated shell. Define any input, variable,
   or path before it is used.
+- Avoid commands that change the caller's shell state, such as changes made
+  with `set` or `umask`. Do not ask readers to make the same changes in prose.
+  Scope any required settings to the task or script that needs them.
 - If a command depends on the previous step succeeding, give it a separate
   command block and say what to confirm before continuing.
 - For alternatives, tell the reader to run only the applicable branch. Give
