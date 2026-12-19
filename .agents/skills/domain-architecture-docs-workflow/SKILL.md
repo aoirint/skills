@@ -141,9 +141,9 @@ Use the required map rather than a file's current name:
   same change.
 - Keep contribution, review, security-reporting, and agent policy in their repository governance
   files; link to operations when a procedure is shared.
-- Keep `docs/` independent of `AGENTS.md`, Agent Skills, and other agent
-  instructions. Link to them only as clearly labeled, optional pointers about
-  agent tooling, not for information needed to use or maintain the project.
+- Do not put agent instructions in `docs/` or link from `docs/` to `AGENTS.md`,
+  Agent Skills, or other agent instructions. Link to them only when the document
+  explains how to configure or maintain those instructions.
 
 For a host-consent or authorization concern, keep the need to prevent unapproved client use,
 external protocol constraints, and credible technical options in `domain/`. Put the product's
