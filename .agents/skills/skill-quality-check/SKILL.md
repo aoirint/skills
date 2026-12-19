@@ -14,8 +14,13 @@ description: >-
   source. Inspect the relevant resources, neighboring skills, repository
   rules, and target runtime. A review does not authorize edits, publication,
   or execution that changes external state.
-- For a collection audit or historical usage review, use the
-  [skill audit checklist](references/audit-checklist.md).
+
+### References by task
+
+- Authoring or revising (versions, templates, and helpers):
+  [skill authoring conventions](references/authoring-conventions.md)
+- New or materially revised skill, or blocked checks: [skill validation](references/skill-validation.md)
+- Collection or historical usage review: [skill audit checklist](references/audit-checklist.md)
 
 ## Check selection and ownership
 
@@ -42,9 +47,6 @@ description: >-
   adoption. Resolve companion skills from the available catalog.
 
 ## Review structure and resources
-
-When creating or revising a skill, apply the
-[skill authoring conventions](references/authoring-conventions.md).
 
 - Keep the default workflow, critical guardrails, and routing in `SKILL.md`.
   Link directly to the focused reference for each supported variant and
@@ -86,9 +88,7 @@ When creating or revising a skill, apply the
 
 ## Verify and report
 
-- Run the checks justified by the change. For a new or materially revised
-  skill, or if checks are blocked, use
-  [skill validation](references/skill-validation.md).
+- Run the checks justified by the change.
 - Report actionable findings with their location, evidence, consequence, and
   smallest correction. State what was verified and what could not be checked.
   Keep target-skill findings, input gaps, ambiguity in this checker, and

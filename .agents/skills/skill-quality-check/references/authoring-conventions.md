@@ -23,8 +23,9 @@
 
 ## Versioned guidance
 
-When revising version-sensitive instructions, review the versions in their
-examples and templates against maintained upstream sources and the project's
+When revising a skill, review version information in its instructions,
+examples, and templates, even if the edit is not about versions. Check
+uncertain values against maintained upstream sources and the project's
 adoption policy. Refresh stale values in scope; keep intentional older pins
 when supported and needed. If a pin changes, update its lock, invocation,
 tests, and corresponding localized text together. Routine runs use the
