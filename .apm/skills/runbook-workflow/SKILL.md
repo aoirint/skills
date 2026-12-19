@@ -52,6 +52,8 @@ required prerequisite cannot be met, say that the procedure is blocked.
 - For CLI login, use the CLI's default credential storage and state that login
   persists. Do not redirect it to temporary files just to avoid changing local
   state.
+- For CLI configuration, state whether it applies to the user or the project.
+  Keep shared project settings in version control.
 - Do not use subshells or shell functions in command blocks. Put complex
   operations and mechanical checks in a repository task or script. Use a Mise
   task if the repository already uses Mise. When adding or changing a Mise task,
