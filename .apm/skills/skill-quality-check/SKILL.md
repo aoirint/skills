@@ -25,12 +25,10 @@ description: >-
 ## Check selection and ownership
 
 - Compare the frontmatter trigger with the actual workflow. Check whether
-  intended requests select the skill and similar but unrelated requests do
-  not. Keep the capability and trigger early in the description; leave
-  execution details in the body.
-- Keep the description concise and clear. Remove phrases whose omission
-  leaves the capability and intended requests just as clear. Retain
-  wording that distinguishes a matching request from a close nonmatch.
+  intended requests select the skill and similar but unrelated requests do not.
+- Keep the description concise and clear. Lead with what the skill does and
+  when to use it. Cut wording that does not clarify either; put execution
+  details in the body.
 - Give each skill one coherent job. Keep project-specific policy with the
   project and domain rules with the skill or reference that owns them. Check
   the applicable name, metadata, and packaging rules; align app metadata

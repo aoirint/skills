@@ -10,8 +10,7 @@ description: >-
 
 Read the instruction files applicable to the requested paths, including
 relevant nested files. Verify how each intended client discovers and
-prioritizes them before changing their placement or scope. If you cannot
-verify that behavior, preserve placement and report the gap.
+prioritizes them before changing their placement or scope.
 
 ## Decide what belongs
 
@@ -22,17 +21,15 @@ verify that behavior, preserve placement and report the gap.
   repository-specific guidance to its existing documentation owner. Add a
   new file only when no existing owner fits. Leave any mandatory trigger
   or restriction in the always-loaded instructions, with a precise pointer
-  to the procedure. A pointer does not enforce the rule it links to.
+  to the procedure.
 - Remove duplicates, inactive rules, and context that no longer affects
-  work. Do not shorten the file by dropping a safety gate or by assuming a
-  reader will follow an optional reference.
+  work.
 
 ## Check the result
 
 Compare each moved or removed rule before and after: paths, trigger,
 obligation, exceptions, and required references. Check that links resolve
-and commands still apply. Keep a safeguard in place if its new coverage
-cannot be verified. In a review, state the affected path, consequence,
+and commands still apply. In a review, state the affected path, consequence,
 and smallest useful fix.
 
 Use `prose-quality-check` for general wording and `skill-quality-check` for
