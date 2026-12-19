@@ -13,7 +13,7 @@ For multiline POSIX shell commands:
 
 - Put the image on its own line, followed by the arguments passed to the container.
 - Use `--volume './:/work:rw'` to mount the entire current directory read-write at `/work`.
-- For other mounts, preserve the intended source, destination, and access mode.
+- For other mounts, specify the source, destination, and access mode explicitly.
 - For published external images, use the fully qualified image name and pin it to a
   digest verified from the publisher's registry. Do not invent digests for images
   the current repository has not published yet.
