@@ -146,7 +146,9 @@ would obscure its meaning, and avoid fragmented prose or excessive nesting.
      categories, not arbitrary batches; keep a short coherent list flat.
    - Do not use blank lines alone to separate Markdown lists. Put a meaningful
      heading or paragraph between distinct groups; otherwise keep simple items
-     together without blank lines. Keep normal paragraph breaks.
+     together without blank lines. Keep normal paragraph breaks. For the
+     source and verification inputs, see
+     [Markdown list boundaries](references/markdown-list-boundaries.md).
    - Put shared context or conditions in a clear lead-in instead of repeating
      them in every item. Preserve their scope when splitting or moving items;
      keep item-specific exceptions attached. Use a table when readers need to

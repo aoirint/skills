@@ -20,6 +20,24 @@
 - Share scripts, code, configuration, and non-documentation assets. Write
   code comments in English.
 
+## Evidence for rules
+
+Keep evidence needed to explain why a rule exists, judge when it applies, or
+recheck its result. A specification or observed behavior is worth recording
+when it explains why an obvious alternative fails to produce the intended
+outcome. If a direct source link answers that question, stop there. Otherwise
+record the relevant version or environment and the smallest input with its
+expected result in a reference linked from the rule. Distinguish specification
+examples from measured behavior. Omit research history and evidence that
+does not help someone apply, explain, or verify the rule.
+
+Prefer a primary specification, official docs, or a standalone reproduction
+that establishes the behavior in the supported scope. Do not generalize
+from a one-off repository case: strip its project-specific details and
+check that the behavior still holds, or leave it out. Keep an edge case
+only if it occurs within the supported scope and changes the right action
+or expected result.
+
 ## Versioned guidance
 
 When revising a skill, review version information in its instructions,
