@@ -7,10 +7,11 @@ Place visual assets by who maintains them and how they are used.
 - **Domain and architecture:** Document external facts in `docs/domain/` and
   product design in `docs/architecture/`. Link to diagrams as illustrations,
   not as a second source of truth.
-- **Assets:** Keep package-specific visuals and renderer fallbacks with the
-  package files (for example, under `packaging/`). Keep shared visual sources
-  in an asset directory (for example, `assets/`). Follow any layout required by
-  the package host.
+- **Assets:** Keep documentation-only assets in the owning section's
+  `assets/` directory (for example, `docs/operations/assets/`). Keep
+  package-specific assets with the package files (for example, `packaging/`).
+  Use repository-level `assets/` for shared assets with no single owner.
+  Follow any layout required by the package host.
 - **Operations:** Put shared procedures in `docs/operations/`, such as renderer invocation, image
   conversion policy, capture environment, or validation matrix. An asset-specific guide may stay beside its
   source and link to this shared operation instead of duplicating it.

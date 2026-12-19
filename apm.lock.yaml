@@ -995,7 +995,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:f07593e74544c9694bbef596c8bcd111885b7cf9c65e7860da9ec3c16a53c52b
+  content_hash: sha256:5f855188f5ab24c89adc7d90c3c9de88e945341a5dad7f61f315d6a5d0ac445b
 - kind: project-relative
   target: codex
   value: .agents/skills/empirical-prompt-tuning
@@ -3277,7 +3277,7 @@ local_deployed_file_hashes:
   .agents/skills/domain-architecture-docs-workflow/README.md: sha256:e1486f65a56133bd07b061d1d7d25988246956a15e4c03bc3b416d2f88a5f1b3
   .agents/skills/domain-architecture-docs-workflow/SKILL.md: sha256:4891db4e4d3e7aea7861327f5747c871a4c41e974e0bd033a4dec3dd1c0f79a7
   .agents/skills/domain-architecture-docs-workflow/agents/openai.yaml: sha256:92810bc64095da4048cb1dd60630a03ec4eec9397aa88dcfcb4bd50ccbd14ee9
-  .agents/skills/domain-architecture-docs-workflow/references/visual-documentation-assets.md: sha256:f07593e74544c9694bbef596c8bcd111885b7cf9c65e7860da9ec3c16a53c52b
+  .agents/skills/domain-architecture-docs-workflow/references/visual-documentation-assets.md: sha256:5f855188f5ab24c89adc7d90c3c9de88e945341a5dad7f61f315d6a5d0ac445b
   .agents/skills/english-prose-quality-check/README.md: sha256:2e908b0e5929bba8880ef6677f1a0355015c4e6297b01c3db512a09bb59b4de9
   .agents/skills/english-prose-quality-check/SKILL.md: sha256:db9a3a784d2901c6adb809a1a9f16c1f902da4c8ee1d537c3d2ef38005dbaf84
   .agents/skills/english-prose-quality-check/agents/openai.yaml: sha256:7b8e82ae9273120a65040cb42260433fd42b909daf15a4ebbb0e9324a10ca97e
