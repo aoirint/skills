@@ -2,7 +2,7 @@
 
 ## Overview
 
-Write or review concise, scoped AGENTS.md instructions.
+Create, reorganize, or review concise, scoped AGENTS.md instructions.
 
 ## Install
 

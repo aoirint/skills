@@ -41,7 +41,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:c60f78fe571ffe8445972607c80511de2cb6548541efd3f756c21a374efcc8df
+  content_hash: sha256:f30f48f8c0ff403223ae387dd71bc38bf41b1ded6eb1bea64ae20f24ade0f0b1
 - kind: project-relative
   target: codex
   value: .agents/skills/agents-md-workflow/README.md
@@ -50,7 +50,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:c09e409ca037980b5a97e8cdfc27fcd0cf69969ddd14241567b54abc02f7ec3d
+  content_hash: sha256:dbd0da7893b33aef280984e1c5b6d2dd47cb38957227e1959a80b01fc1e713b1
 - kind: project-relative
   target: codex
   value: .agents/skills/agents-md-workflow/SKILL.ja.md
@@ -3102,8 +3102,8 @@ local_deployed_files:
 - .agents/skills/wsl-workflow/agents/openai.yaml
 - .agents/skills/wsl-workflow/references/bindfs-persistence.md
 local_deployed_file_hashes:
-  .agents/skills/agents-md-workflow/README.ja.md: sha256:c60f78fe571ffe8445972607c80511de2cb6548541efd3f756c21a374efcc8df
-  .agents/skills/agents-md-workflow/README.md: sha256:c09e409ca037980b5a97e8cdfc27fcd0cf69969ddd14241567b54abc02f7ec3d
+  .agents/skills/agents-md-workflow/README.ja.md: sha256:f30f48f8c0ff403223ae387dd71bc38bf41b1ded6eb1bea64ae20f24ade0f0b1
+  .agents/skills/agents-md-workflow/README.md: sha256:dbd0da7893b33aef280984e1c5b6d2dd47cb38957227e1959a80b01fc1e713b1
   .agents/skills/agents-md-workflow/SKILL.ja.md: sha256:5d34d7d78447457247283612e471461b4881080d4f8ff87bec7d348e2e91fcb8
   .agents/skills/agents-md-workflow/SKILL.md: sha256:ab71b822081cad05ccbee15f648e2138e567f2ac91a0d837bd7303454da05f38
   .agents/skills/agents-md-workflow/agents/openai.yaml: sha256:ff55871b7d0acd3f592c7a7755567c3ee9bdd454be9ea73e3962e92a9013e864
