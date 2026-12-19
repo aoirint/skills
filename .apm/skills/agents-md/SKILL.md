@@ -17,11 +17,10 @@ prioritizes them before changing their placement or scope.
 - Keep repository-specific rules agents need at the start: scope,
   prohibitions, approval boundaries, essential commands, and entry points.
   Put each rule at the narrowest scope that covers its intended work.
-- Move reusable procedures to their existing skill owner; move detailed
-  repository-specific guidance to its existing documentation owner. Add a
-  new file only when no existing owner fits. Leave any mandatory trigger
-  or restriction in the always-loaded instructions, with a precise pointer
-  to the procedure.
+- Move reusable procedures to their existing skill owner. Use
+  `domain-architecture-docs-workflow` to decide where detailed repository
+  guidance belongs. Keep mandatory triggers and restrictions in
+  always-loaded instructions with precise pointers to the procedures.
 - Remove duplicates, inactive rules, and context that no longer affects
   work.
 
