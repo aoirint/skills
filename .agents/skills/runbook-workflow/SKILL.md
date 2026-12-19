@@ -45,6 +45,6 @@ required prerequisite cannot be met, say that the procedure is blocked.
   or changing it. Document the short invocation, not a long inline command
   or a vague instruction to check.
 - If a failed attempt can leave partial changes, show how to undo or discard
-  only that attempt's changes and what to verify before resuming.
+  only that attempt's changes.
 - Keep commands on one line when readable. When a command needs wrapping, use
   [long command examples](references/long-command-examples.md).
