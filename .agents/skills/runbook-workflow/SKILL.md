@@ -31,6 +31,13 @@ required prerequisite cannot be met, say that the procedure is blocked.
   default. If commands need to be run separately, identify the execution units.
   With the stated prerequisites met, commands should run in the specified
   shell without edits.
+- State how to verify success. If a later command depends on that success,
+  put it in a separate block and say where to stop if the check fails.
+- If a failed attempt can leave partial changes, show how to undo or discard
+  only that attempt's changes.
+- For alternatives, tell the reader to run only the applicable branch. Give
+  each branch its condition and its own command block; use headings for branches
+  with multiple steps. Do not present alternatives as one command sequence.
 - Specify inputs and paths before use. For reader-supplied values in executable
   blocks, name the shell variable and explain how to set it before the block.
   Use placeholders like `<INPUT_FILE>` only in prose or non-executable syntax
@@ -41,19 +48,12 @@ required prerequisite cannot be met, say that the procedure is blocked.
   ```sh
   wc -c < "$INPUT_FILE"
   ```
+- Keep commands on one line when readable. For longer commands, wrap within a
+  single code block using [long command examples](references/long-command-examples.md).
 - Avoid commands that change the caller's shell state, such as changes made
   with `set` or `umask`. Do not ask readers to make the same changes in prose.
   Scope any required settings to the task or script that needs them.
-- State how to verify success. If a later command depends on that success,
-  put it in a separate block and say where to stop if the check fails.
-- For alternatives, tell the reader to run only the applicable branch. Give
-  each branch its condition and its own command block; use headings for branches
-  with multiple steps. Do not present alternatives as one command sequence.
 - Do not use subshells or shell functions in command blocks. Put complex
   operations and mechanical checks in a repository task or script. Use a Mise
   task if the repository already uses Mise. Write and run tests when adding or
   changing the task or script, and show only the short invocation in the runbook.
-- If a failed attempt can leave partial changes, show how to undo or discard
-  only that attempt's changes.
-- Keep commands on one line when readable. For longer commands, wrap within a
-  single code block using [long command examples](references/long-command-examples.md).
