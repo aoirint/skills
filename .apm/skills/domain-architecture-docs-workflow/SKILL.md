@@ -269,7 +269,8 @@ known external links or supported reader workflows depend on them.
 Run repository-configured Markdown, link, spelling, example, schema, build, or documentation-site
 checks. Inspect the documentation diff against implementation and configuration changes. Verify:
 
-- required directories and indexes exist, ownership does not overlap, and any nondefault top-level directory has a documented boundary;
+- required directories and indexes exist, ownership does not overlap, and any nondefault top-level
+  directory has a documented boundary;
 - the root README links the developer documentation entry point;
 - every maintained document is reachable through an index and answers one named question;
 - every technical fact has one canonical owner and an identifiable evidence source;

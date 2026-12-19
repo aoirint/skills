@@ -977,7 +977,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:a7ce7883a736b3d5dec4d91a43a02ee3781d0b192318da861ac41c030479ca65
+  content_hash: sha256:8ecc1aa2621d676adf020db340e953f83af8ede528f7645779e19b55eb8bf647
 - kind: project-relative
   target: codex
   value: .agents/skills/domain-architecture-docs-workflow/agents/openai.yaml
@@ -3275,7 +3275,7 @@ local_deployed_file_hashes:
   .agents/skills/docker-quality-check/references/registry-image-deletion.md: sha256:a02688f52be5fccef96a2f25a70451eb8c579a46aa21ce27ee57ebc3a3f71a7e
   .agents/skills/docker-quality-check/references/runtime-isolation-validation.md: sha256:7eaadd59b0db06e156e52013e1beafaef8eb04ea47954a8db6e577a224cd8e02
   .agents/skills/domain-architecture-docs-workflow/README.md: sha256:e1486f65a56133bd07b061d1d7d25988246956a15e4c03bc3b416d2f88a5f1b3
-  .agents/skills/domain-architecture-docs-workflow/SKILL.md: sha256:a7ce7883a736b3d5dec4d91a43a02ee3781d0b192318da861ac41c030479ca65
+  .agents/skills/domain-architecture-docs-workflow/SKILL.md: sha256:8ecc1aa2621d676adf020db340e953f83af8ede528f7645779e19b55eb8bf647
   .agents/skills/domain-architecture-docs-workflow/agents/openai.yaml: sha256:92810bc64095da4048cb1dd60630a03ec4eec9397aa88dcfcb4bd50ccbd14ee9
   .agents/skills/domain-architecture-docs-workflow/references/visual-documentation-assets.md: sha256:a0f1fc945671e8eaba8cb00906f6e4be2e68ec3df3c6aa555e8ca329ad32fdfb
   .agents/skills/english-prose-quality-check/README.md: sha256:2e908b0e5929bba8880ef6677f1a0355015c4e6297b01c3db512a09bb59b4de9
