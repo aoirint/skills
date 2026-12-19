@@ -34,12 +34,13 @@ docker run \
 Keep input and output options in their original order, and put the output
 path on its own line.
 
-Extract audio as FLAC from `input.mp4`:
+With [FFmpeg's `libopus` encoder](https://ffmpeg.org/ffmpeg-codecs.html#libopus),
+extract audio from `input.mp4` as Opus in an Ogg file:
 
 ```sh
 ffmpeg \
   -i 'input.mp4' \
   -vn \
-  -c:a 'flac' \
-  'output.flac'
+  -codec:a 'libopus' \
+  'output.ogg'
 ```

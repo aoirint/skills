@@ -32,12 +32,13 @@ docker run \
 
 入力と出力のオプションの順序を保持し、出力先のパスは別の行に置く。
 
-`input.mp4` から音声を FLAC で取り出す：
+[FFmpeg の `libopus` エンコーダー](https://ffmpeg.org/ffmpeg-codecs.html#libopus)を使い、
+`input.mp4` の音声を Opus に変換して Ogg ファイルに保存する：
 
 ```sh
 ffmpeg \
   -i 'input.mp4' \
   -vn \
-  -c:a 'flac' \
-  'output.flac'
+  -codec:a 'libopus' \
+  'output.ogg'
 ```
