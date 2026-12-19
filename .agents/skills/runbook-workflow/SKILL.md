@@ -35,8 +35,6 @@ required prerequisite cannot be met, say that the procedure is blocked.
   put it in a separate block and say where to stop if the check fails.
 - If a failed attempt can leave partial changes, show how to undo or discard
   only that attempt's changes.
-- If using `mktemp`, state when temporary files and directories are removed
-  and what remains if a step fails.
 - For alternatives, tell the reader to run only the applicable branch. Give
   each branch its condition and its own command block; use headings for branches
   with multiple steps. Do not present alternatives as one command sequence.
@@ -44,6 +42,8 @@ required prerequisite cannot be met, say that the procedure is blocked.
   blocks, name the shell variable and explain how to set it before the block.
   Use placeholders like `<INPUT_FILE>` only in prose or non-executable syntax
   examples, and say what each represents.
+  For an input file prepared by the reader, give an example path or ask the
+  reader to choose one instead of using `mktemp`.
 - Keep commands on one line when readable. For longer commands, wrap within a
   single code block using [long command examples](references/long-command-examples.md).
 - Avoid commands that change the caller's shell state, such as changes made
@@ -54,7 +54,8 @@ required prerequisite cannot be met, say that the procedure is blocked.
   task if the repository already uses Mise. When adding or changing a Mise task,
   use `mise-workflow` if available. Maintain tests alongside the task or script
   in the repository and run them when adding or changing it. Show only the short
-  invocation in the runbook.
+  invocation in the runbook. If the task or script needs temporary files, have
+  it manage when they are removed, including on failure.
 
 For example, in a POSIX shell, set `INPUT_FILE='./notes draft.txt'` to the
 path of your file. Then run this block without editing it to count its bytes:
