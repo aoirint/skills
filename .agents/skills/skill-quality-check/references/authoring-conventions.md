@@ -21,6 +21,15 @@
 - Share scripts, code, configuration, and non-documentation assets. Write
   code comments in English.
 
+## Versioned guidance
+
+When revising version-sensitive instructions, review the versions in their
+examples and templates against maintained upstream sources and the project's
+adoption policy. Refresh stale values in scope; keep intentional older pins
+when supported and needed. If a pin changes, update its lock, invocation,
+tests, and corresponding localized text together. Routine runs use the
+reviewed pins without checking for or installing newer releases.
+
 ## Check helpers
 
 Use Python for new standalone check helpers by default and prefer the
@@ -30,14 +39,17 @@ adopting both when revising existing helpers.
 
 ```python
 # /// script
-# requires-python = ">=3.11,<3.15"
+# requires-python = ">=3.15,<3.16"
 # dependencies = []
 # [tool.uv]
 # exclude-newer = "P7D"
 # ///
 ```
 
-Set the supported Python range and list reviewed external dependencies.
+Support only the latest stable Python minor by default. Check the
+[official Python releases](https://www.python.org/downloads/) when creating
+a helper or changing its target, not on routine runs. A single minor keeps
+compatibility branches and the test matrix small. List reviewed external dependencies.
 Keep `dependencies = []` and `exclude-newer = "P7D"` even without external
 dependencies. Commit the adjacent `<script>.py.lock` from `uv lock --script`
 and invoke the helper with `uv run --locked --script`. Follow `security-check`
