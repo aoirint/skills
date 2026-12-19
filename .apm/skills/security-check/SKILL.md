@@ -174,6 +174,7 @@ description: >-
     - Common: [cooldown exception records](references/cooldown-exception-records.md).
     - Docker Compose: [template for an `image:` entry](references/compose-cooldown-exceptions.md).
     - pnpm: [template for an exact-version exclusion](references/pnpm-cooldown-exceptions.md).
+    - NuGet: [template for a selected package version](references/nuget-cooldown-exceptions.md).
 - Treat cooldown as a minimum gate, not as proof that an external artifact is
   trustworthy after the waiting period. Continue to evaluate provenance,
   pinning, runtime behavior, permissions, vulnerability signals, and stricter
