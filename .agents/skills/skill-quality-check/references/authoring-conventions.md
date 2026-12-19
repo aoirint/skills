@@ -36,6 +36,8 @@ without unrelated project context. Judge a source by what it establishes,
 not by who owns it or how widely it is used. Prefer a spec example or an
 implementation test when it demonstrates the point directly. If existing
 examples require distracting context, use a minimal reproduction instead.
+When public evidence suffices, prefer it to private material to reduce the
+risk of accidentally disclosing nonpublic information.
 
 ## Versioned guidance
 
