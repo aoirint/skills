@@ -1,8 +1,7 @@
 ---
 name: agents-md
 description: >-
-  AGENTS.md を作成、改訂、レビューする。リポジトリの指示を簡潔に保ち、
-  対象パスを明確にする。必要時だけ読む手順は切り離す。
+  AGENTS.md の作成、短縮、再構成、レビューに使う。
 ---
 
 # AGENTS.md

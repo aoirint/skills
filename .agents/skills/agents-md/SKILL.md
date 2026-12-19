@@ -1,8 +1,7 @@
 ---
 name: agents-md
 description: >-
-  Write, revise, or review AGENTS.md. Keep repository instructions concise,
-  scoped to the paths they govern, and separate from on-demand procedures.
+  Use when creating, shortening, reorganizing, or reviewing AGENTS.md files.
 ---
 
 # AGENTS.md
