@@ -49,6 +49,9 @@ required prerequisite cannot be met, say that the procedure is blocked.
 - Avoid commands that change the caller's shell state, such as changes made
   with `set` or `umask`. Do not ask readers to make the same changes in prose.
   Scope any required settings to the task or script that needs them.
+- For CLI login, use the CLI's default credential storage and state that login
+  persists. Do not redirect it to temporary files just to avoid changing local
+  state.
 - Do not use subshells or shell functions in command blocks. Put complex
   operations and mechanical checks in a repository task or script. Use a Mise
   task if the repository already uses Mise. When adding or changing a Mise task,
