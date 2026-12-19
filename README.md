@@ -28,6 +28,7 @@ apm update --global
 
 | Skill | Purpose |
 | --- | --- |
+| [agents-md](.apm/skills/agents-md/README.md) | Write or review concise, scoped AGENTS.md instructions. |
 | [apm-workflow](.apm/skills/apm-workflow/README.md) | Safely set up, pin, deploy, audit, and update APM-managed agent dependencies. |
 | [aws-workflow](.apm/skills/aws-workflow/README.md) | Create CDK projects, migrate existing resources, and verify AWS changes safely. |
 | [bws-workflow](.apm/skills/bws-workflow/README.md) | Use the Bitwarden Secrets Manager CLI safely with OS-backed access-token storage. |
