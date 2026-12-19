@@ -169,8 +169,11 @@ description: >-
 - If the project does not define a cooldown, recommend documenting one before
   relying on an exception. Apply the baseline above and any stricter
   requirements in the meantime; an unspecified period is not a waiver.
-- For an approved security-related cooldown exception on a Docker Compose
-  image, use [the Compose comment template](references/compose-cooldown-exceptions.md).
+- For a security-related cooldown exception, read the common rules and only
+  the template for the configuration you are editing:
+    - Common: [cooldown exception records](references/cooldown-exception-records.md).
+    - Docker Compose: [template for an `image:` entry](references/compose-cooldown-exceptions.md).
+    - pnpm: [template for an exact-version exclusion](references/pnpm-cooldown-exceptions.md).
 - Treat cooldown as a minimum gate, not as proof that an external artifact is
   trustworthy after the waiting period. Continue to evaluate provenance,
   pinning, runtime behavior, permissions, vulnerability signals, and stricter
