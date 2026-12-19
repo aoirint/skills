@@ -8,10 +8,10 @@ runs:
       id: workflow-tools
       uses: ./.github/actions/install-workflow-tools
 
-    - name: Set up reviewed APM CLI
+    - name: Set up APM
       uses: microsoft/apm-action@d723bb64ed70c135bbaf87d126b721dd2dae0439 # v1.10.0
       with:
-        apm-version: "0.39.1"
+        apm-version: "0.40.1"
         setup-only: "true"
 
     - name: Audit APM deployment
