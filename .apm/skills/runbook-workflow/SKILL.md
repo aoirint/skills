@@ -35,6 +35,12 @@ required prerequisite cannot be met, say that the procedure is blocked.
   blocks, name the shell variable and explain how to set it before the block.
   Use placeholders like `<INPUT_FILE>` only in prose or non-executable syntax
   examples, and say what each represents.
+  For example, in a POSIX shell, set `INPUT_FILE='./notes draft.txt'` to the
+  path of your file. Then run this block without editing it to count its bytes:
+
+  ```sh
+  wc -c < "$INPUT_FILE"
+  ```
 - Avoid commands that change the caller's shell state, such as changes made
   with `set` or `umask`. Do not ask readers to make the same changes in prose.
   Scope any required settings to the task or script that needs them.
