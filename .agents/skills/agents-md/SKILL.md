@@ -18,9 +18,9 @@ prioritizes them before changing their placement or scope.
   prohibitions, approval boundaries, essential commands, and entry points.
 - Start with a root `AGENTS.md`. Add nested files when separate
   subproject instructions make their scope clearer.
-- Move reusable procedures to their existing skill owner. Use
-  `domain-architecture-docs-workflow` to decide where detailed repository
-  guidance belongs. Keep mandatory triggers and restrictions in
+- Move reusable procedures to a suitable existing or new skill. Use
+  `domain-architecture-docs-workflow` to place detailed repository guidance.
+  Keep mandatory triggers and restrictions in
   always-loaded instructions with precise pointers to the procedures.
 - Remove duplicates, inactive rules, and context that no longer affects
   work.
