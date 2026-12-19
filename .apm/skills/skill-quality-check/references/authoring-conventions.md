@@ -31,11 +31,11 @@ expected result in a reference linked from the rule. Distinguish specification
 examples from measured behavior. Omit research history and evidence that
 does not help someone apply, explain, or verify the rule.
 
-For examples, judge the source by whether it demonstrates the exact behavior
-in the stated scope. Prefer a specification's conformance example or an
-official implementation test. An isolated repository case shows what happened
-there, not general behavior. If no authoritative example exists, verify a
-standalone reproduction on identified implementations and state its limits.
+Choose examples that directly show the intended point and are easy to check
+without unrelated project context. Judge a source by what it establishes,
+not by who owns it or how widely it is used. Prefer a spec example or an
+implementation test when it demonstrates the point directly. If existing
+examples require distracting context, use a minimal reproduction instead.
 
 ## Versioned guidance
 
