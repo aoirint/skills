@@ -27,7 +27,10 @@
   invalid-input cases as applicable. Check the actual CLI and exit status
   when callers depend on them.
 - Use the repository's pinned runtime and test runner, with locked direct
-  and transitive dependencies. Check that routine runs reject stale locks.
+  and transitive dependencies. Pin uv and Python for maintained test runs.
+  The pinned Python version also pins standard-library `unittest`; lock an
+  external runner and its dependencies with the test environment. Check
+  that routine runs reject stale locks.
 - Keep the use condition and next action in the skill. Put the CLI contract
   in help or a short adjacent document, and executable examples in tests.
   Put any non-obvious design rationale or invariants beside the helper for

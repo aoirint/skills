@@ -15,87 +15,10 @@
 
 ## Maintaining Skills
 
-When adding or substantially changing a skill:
-
-1. Keep the directory name and the `name` in `SKILL.md` in lowercase
-   hyphen-case. When the target is identifiable, put it before the action or
-   workflow (for example, `lethal-company-analyze` and `apm-workflow`).
-2. Make the frontmatter description state both the capability and its trigger
-   conditions. Require `agents/openai.yaml` unless the repository records an
-   explicit exception. Keep its display name, short description, and default
-   prompt aligned with the skill.
-3. Keep the default workflow in `SKILL.md`; move detailed variants and
-   examples to files directly linked from `references/`.
-4. Add, update, or remove the corresponding README table row. It must link to
-   `.apm/skills/<skill-name>/README.md`.
-5. Keep each skill's user-facing `README.md` limited to `Overview` and
-   `Install`. Use a local `apm install aoirint/skills/.apm/skills/<skill-name>`
-   command there. Put agent instructions only in `SKILL.md` and its resources.
-6. Run the applicable skill and documentation quality checks. For a new or
-   materially revised skill, also run scenario-based validation and test any
-   changed scripts with a representative invocation.
-
-## Skill Prose and Check Scripts
-
-- Keep `SKILL.md` and supporting documents concise. In new skills and when
-  revising existing ones, recommend delegating rules with fully mechanical,
-  repeatable outcomes to a helper when that reduces overall complexity.
-  Reuse an existing checker before writing another. Keep contextual judgment
-  and interpretation in prose; do not require a retroactive conversion.
-- Use Python for new standalone check helpers by default; prefer the
-  standard library when sufficient. New bundled Python check helpers must
-  start with this PEP 723 header and use the locked workflow below. Recommend
-  adopting both when revising existing helpers.
-
-  ```python
-  # /// script
-  # requires-python = ">=3.11,<3.15"
-  # dependencies = []
-  # [tool.uv]
-  # exclude-newer = "P7D"
-  # ///
-  ```
-
-  Set `requires-python` to the supported range and list reviewed external
-  dependencies, if any. Keep `dependencies = []` when there are none and
-  retain `exclude-newer = "P7D"` even then. Commit the adjacent
-  `<script>.py.lock` from `uv lock --script` and invoke the helper with
-  `uv run --locked --script`. Follow `security-check` for dependency
-  adoption. Pin the uv and Python versions used for maintained test runs.
-- Write tests for new helpers and changed behavior. Run them with reviewed,
-  locked dependencies and a pinned runner. If using standard-library
-  `unittest`, the pinned Python runtime pins the runner; otherwise lock the
-  runner and its transitive dependencies with the test environment. Do not
-  add separate test tooling when the standard library suffices.
-- State when to run the helper and how to act on its results in the skill.
-  Put the invocation, inputs, outputs, and exit codes in CLI help or a
-  short adjacent contract. Keep concrete cases in tests; document design
-  rationale or invariants only when the code and tests do not explain them.
-  Keep such notes discoverable beside the helper for debugging or changes;
-  do not require reading them before routine use.
-
-## Language Editions
-
-- For each new skill, use English as the master language. Put `SKILL.ja.md`
-  next to `SKILL.md`; the Japanese document is not a separate skill.
-- Apply the same convention to Markdown documentation authored for the
-  skill, including its README and references: place `<name>.ja.md` next to
-  `<name>.md` with the same basename. Update existing pairs together.
-- When substantially revising an existing skill, recommend adding missing
-  Japanese counterparts for the revised Markdown. If Japanese is the current
-  master, recommend moving the canonical role to the English edition while
-  retaining the Japanese counterpart and preserving behavior. Do not require
-  backfill or a language-master migration for a narrow fix.
-- Keep sections and instructions in one-to-one correspondence. Use natural
-  Japanese without changing triggers, scope, requirements, order, exceptions,
-  or verification. Preserve identifiers, literal commands, and external links.
-  Link to the corresponding Japanese internal document if it exists; otherwise
-  keep the canonical target.
-- Do not add a translation-only label, preface, or translator's note. If a
-  clarification is needed, improve the English master first and reflect the
-  change in both editions in the same patch.
-- Write script and code comments in English. Do not create translated copies
-  of scripts, code, configuration, or non-documentation assets.
+- Use [Skill Quality Check](.apm/skills/skill-quality-check/SKILL.md) when
+  creating, revising, or reviewing a skill.
+- Keep each skill's README to Overview and Install, with the local
+  `apm install aoirint/skills/.apm/skills/<skill-name>` command.
 
 ## APM and Third-Party Content
 

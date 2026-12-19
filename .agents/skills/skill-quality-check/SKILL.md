@@ -26,7 +26,9 @@ description: >-
 - Give each skill one coherent job. Keep project-specific policy with the
   project and domain rules with the skill or reference that owns them. Check
   the applicable name, metadata, and packaging rules; align app metadata
-  with the actual trigger, scope, and expected output.
+  with the actual trigger, scope, and expected output. This collection
+  requires `agents/openai.yaml` unless a repository exception is recorded;
+  include `display_name`, `short_description`, and `default_prompt`.
 - Follow the repository's language policy. Use `SKILL.md` as the canonical
   entrypoint, not a separate skill per language. Check companion filenames
   and compare both editions for omitted or added conditions, changed
@@ -40,6 +42,9 @@ description: >-
   adoption. Resolve companion skills from the available catalog.
 
 ## Review structure and resources
+
+When creating or revising a skill, apply the
+[skill authoring conventions](references/authoring-conventions.md).
 
 - Keep the default workflow, critical guardrails, and routing in `SKILL.md`.
   Link directly to the focused reference for each supported variant and

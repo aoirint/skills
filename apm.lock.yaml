@@ -2471,7 +2471,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:5971842816fd79779654db1d30f2738c8f9cf5491841630abc1d1476389f2e11
+  content_hash: sha256:edf42ac1c43c5778b4b49959d81699a5fa8d70396115b97152f3b12a2f42a23d
 - kind: project-relative
   target: codex
   value: .agents/skills/skill-quality-check/SKILL.md
@@ -2480,7 +2480,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:066b7ebd0ee62edc25605629de759c3f0da6db876343a16818cfe539cf37a64d
+  content_hash: sha256:238b92b4afb4fa2b36c5d7a7cba68a2cef2e73f929b796f3f4bc201de120835e
 - kind: project-relative
   target: codex
   value: .agents/skills/skill-quality-check/agents/openai.yaml
@@ -2510,13 +2510,31 @@ deployments:
   content_hash: sha256:f23c07ed93180411ebd6c7e4f6bd142ebbd10945916cc04577308c8fe118e530
 - kind: project-relative
   target: codex
+  value: .agents/skills/skill-quality-check/references/authoring-conventions.ja.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:9925704efe588843bc8307f5644af150c310fd77f9181186d6b402a8ceb944cc
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-quality-check/references/authoring-conventions.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:63e83a04633bdd1c74601c713ce0ecbec46049ce2265977ea6dbe4c9c83709be
+- kind: project-relative
+  target: codex
   value: .agents/skills/skill-quality-check/references/skill-validation.ja.md
   runtime: null
   scope: project
   owners:
   - .
   active_owner: .
-  content_hash: sha256:87c3ec42a62e786d431492d455b5e5ae7477fe1e2d76c0d3f1978a21551cb2a5
+  content_hash: sha256:e048ac5212a435fc3b7c408736cb492106719ef650050df204af9e3d0f194f97
 - kind: project-relative
   target: codex
   value: .agents/skills/skill-quality-check/references/skill-validation.md
@@ -2525,7 +2543,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:51393091cbeb3d66347025b2db066aeaa24211b84f562f66290b0bac348b27f4
+  content_hash: sha256:85a14a407e8361d6932e9db1ee0a4bc26dbfb629d98a7320d7815c2082049395
 - kind: project-relative
   target: codex
   value: .agents/skills/test-quality-check
@@ -2979,6 +2997,8 @@ local_deployed_files:
 - .agents/skills/skill-quality-check/agents/openai.yaml
 - .agents/skills/skill-quality-check/references/audit-checklist.ja.md
 - .agents/skills/skill-quality-check/references/audit-checklist.md
+- .agents/skills/skill-quality-check/references/authoring-conventions.ja.md
+- .agents/skills/skill-quality-check/references/authoring-conventions.md
 - .agents/skills/skill-quality-check/references/skill-validation.ja.md
 - .agents/skills/skill-quality-check/references/skill-validation.md
 - .agents/skills/test-quality-check
@@ -3239,13 +3259,15 @@ local_deployed_file_hashes:
   .agents/skills/security-check/references/uv-cooldown-exceptions.md: sha256:baae3e7c68077f1df29bc81c5f6580d0257fa0e2a8172da14a2359dce058fde4
   .agents/skills/skill-quality-check/README.ja.md: sha256:27cb7dfad8d7f8290b6a89b374d80cdb403c803efbb2f299e1ce7f4160bedbc5
   .agents/skills/skill-quality-check/README.md: sha256:f4ec14bdc1b75a3b13be6e1048ae803910e180e49bbcb1f8347630fc920212c9
-  .agents/skills/skill-quality-check/SKILL.ja.md: sha256:5971842816fd79779654db1d30f2738c8f9cf5491841630abc1d1476389f2e11
-  .agents/skills/skill-quality-check/SKILL.md: sha256:066b7ebd0ee62edc25605629de759c3f0da6db876343a16818cfe539cf37a64d
+  .agents/skills/skill-quality-check/SKILL.ja.md: sha256:edf42ac1c43c5778b4b49959d81699a5fa8d70396115b97152f3b12a2f42a23d
+  .agents/skills/skill-quality-check/SKILL.md: sha256:238b92b4afb4fa2b36c5d7a7cba68a2cef2e73f929b796f3f4bc201de120835e
   .agents/skills/skill-quality-check/agents/openai.yaml: sha256:f1418ea75b0bdf6c612b69397b815e21f10e53f0c512dfc71ef60193c24694f6
   .agents/skills/skill-quality-check/references/audit-checklist.ja.md: sha256:74c1a1fa2dae56c296e73defb1f8d5cba6d3f6392387926c9a217542dc765ca9
   .agents/skills/skill-quality-check/references/audit-checklist.md: sha256:f23c07ed93180411ebd6c7e4f6bd142ebbd10945916cc04577308c8fe118e530
-  .agents/skills/skill-quality-check/references/skill-validation.ja.md: sha256:87c3ec42a62e786d431492d455b5e5ae7477fe1e2d76c0d3f1978a21551cb2a5
-  .agents/skills/skill-quality-check/references/skill-validation.md: sha256:51393091cbeb3d66347025b2db066aeaa24211b84f562f66290b0bac348b27f4
+  .agents/skills/skill-quality-check/references/authoring-conventions.ja.md: sha256:9925704efe588843bc8307f5644af150c310fd77f9181186d6b402a8ceb944cc
+  .agents/skills/skill-quality-check/references/authoring-conventions.md: sha256:63e83a04633bdd1c74601c713ce0ecbec46049ce2265977ea6dbe4c9c83709be
+  .agents/skills/skill-quality-check/references/skill-validation.ja.md: sha256:e048ac5212a435fc3b7c408736cb492106719ef650050df204af9e3d0f194f97
+  .agents/skills/skill-quality-check/references/skill-validation.md: sha256:85a14a407e8361d6932e9db1ee0a4bc26dbfb629d98a7320d7815c2082049395
   .agents/skills/test-quality-check/README.md: sha256:69692f2b539dd7cbe6a88b84012aad0ed171a1cb7e606a58e3885a481e7f28f8
   .agents/skills/test-quality-check/SKILL.md: sha256:49ba8519f7402410e513dc9e2a67a3610f1430a7955f4c175ad4f24a09b1d9b8
   .agents/skills/test-quality-check/agents/openai.yaml: sha256:f95e08705c6d729bdcc9fd15cb6d61acd885fb253962cfc909f5e9022198a37f
