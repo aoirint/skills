@@ -176,7 +176,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:bdd80adca211cda0ddf62659d8424eca96106d236af9e831eeb04e6c1bcd9f59
+  content_hash: sha256:bd7e058b06117fc7542b6bb9ba61a2e2fa7bfa6025e38831c58407a84fe791a7
 - kind: project-relative
   target: codex
   value: .agents/skills/apm-workflow/references/dependency-updates.md
@@ -3196,7 +3196,7 @@ local_deployed_file_hashes:
   .agents/skills/apm-workflow/references/cli-selection.md: sha256:e592e5db5cd61c19b038038687fc333d0b712e4f87279718c55236dd694613e9
   .agents/skills/apm-workflow/references/collection-maintenance.md: sha256:e859dd72ea48ea0cad3108e3ca6ac6a4f6b15bb8af93b0e7f86b40c6a24fcb72
   .agents/skills/apm-workflow/references/completion.md: sha256:9be00c33d344270a5dfd08ae7ed6dbabf0718ceae8aafa6bd35906a84658d9d9
-  .agents/skills/apm-workflow/references/dependency-deployment.md: sha256:bdd80adca211cda0ddf62659d8424eca96106d236af9e831eeb04e6c1bcd9f59
+  .agents/skills/apm-workflow/references/dependency-deployment.md: sha256:bd7e058b06117fc7542b6bb9ba61a2e2fa7bfa6025e38831c58407a84fe791a7
   .agents/skills/apm-workflow/references/dependency-updates.md: sha256:1fbed28f1c6199da029394e26704e0f812b74ffc9a33e2acbf5b227ee1d2d3c9
   .agents/skills/apm-workflow/references/upstream-sources.md: sha256:7507a8ce63d30c2749d1c4f5ba96c6b7d5be829df7d5f542455426499f84e1fd
   .agents/skills/apm-workflow/scripts/propose_bootstrap_update.py: sha256:878feade115442de0c9c0f23856b1fca0b79cad117a1c1de75467cfd5ac9013c
