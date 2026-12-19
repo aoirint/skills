@@ -20,6 +20,9 @@ the OS or runtime, shell, working directory, tools, and access needed for
 the procedure. Include only what affects execution. Link to the official
 installation instructions for tools the audience is unlikely to have.
 
+Give the reader a concrete way to meet any non-obvious prerequisite. If a
+required prerequisite cannot be met, say that the procedure is blocked.
+
 ## Write the steps
 
 - Put steps in execution order. Introduce each command block with a short
@@ -31,6 +34,9 @@ installation instructions for tools the audience is unlikely to have.
 - For alternatives, tell the reader to run only the applicable branch. Give
   each branch its condition and its own command block; use headings for branches
   with multiple steps. Do not present alternatives as one command sequence.
+- Put complex mechanical checks in a tested repository task or script, such as
+  a Mise task in a repository that already uses Mise. Document the short
+  invocation instead of a long inline command or a vague instruction to check.
 - State how to recognize success. If a failed check would make the next step
   unsafe or invalid, say where to stop.
 - Keep commands on one line when readable. When a command needs wrapping, use
