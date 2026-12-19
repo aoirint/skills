@@ -1,40 +1,40 @@
 {
-  "version": "v0.39.1",
-  "published_at": "2026-11-26T16:41:14Z",
+  "version": "v0.40.1",
+  "published_at": "2026-12-10T15:44:42Z",
   "cooldown_days": 7,
-  "eligible_on": "2026-12-03T16:41:14Z",
-  "release_url": "https://github.com/microsoft/apm/releases/tag/v0.39.1",
+  "eligible_on": "2026-12-17T15:44:42Z",
+  "release_url": "https://github.com/microsoft/apm/releases/tag/v0.40.1",
   "download_url_template": "https://github.com/microsoft/apm/releases/download/{version}/{asset}",
   "assets": [
     {
       "platform": "macos-arm64",
       "archive": "apm-darwin-arm64.tar.gz",
       "extracted_directory": "apm-darwin-arm64",
-      "sha256": "d220db9fc7331cd7ac7fdcc2fced12a8f2482640b3863e343e332d7fbb4bd7c2"
+      "sha256": "bd0e49c80de5753f036526f0a49a414ee93d8b9edb58f116c8c15494ec80e61d"
     },
     {
       "platform": "macos-x86_64",
       "archive": "apm-darwin-x86_64.tar.gz",
       "extracted_directory": "apm-darwin-x86_64",
-      "sha256": "f69163c25c848504e661b1656b6e50218b45a9922932a376d6eaeb2ffc0615ee"
+      "sha256": "d6efe0d84fab8c175a25aac7f2b578abea64768143c755b45281f865ca536938"
     },
     {
       "platform": "linux-arm64",
       "archive": "apm-linux-arm64.tar.gz",
       "extracted_directory": "apm-linux-arm64",
-      "sha256": "06e142d76368aa4d8b1e933979b8260b16eaa41abbccbb6173d34be51754f429"
+      "sha256": "e093056b23af145e2145fb61dee8175f2ef7fd03ab5532eef9bb082efefb612b"
     },
     {
       "platform": "linux-x86_64",
       "archive": "apm-linux-x86_64.tar.gz",
       "extracted_directory": "apm-linux-x86_64",
-      "sha256": "e6ee846e6625d2ed6e29a73273550e65b8482e6598d2ab3c24a9a68dc6678c17"
+      "sha256": "f5b5004087630ac5be6b038c53cf701861c51312c0c39f478840f439c683a9a7"
     },
     {
       "platform": "windows-x86_64",
       "archive": "apm-windows-x86_64.zip",
       "extracted_directory": "apm-windows-x86_64",
-      "sha256": "b1376a71f1e31499feaf2ce850fb0b511d7fcea20842204588d742b9020c460f"
+      "sha256": "9b9fee4b559f7814ef9050c7b14c766e27e3b9a581f1678c28b1730ac764ca4a"
     }
   ]
 }

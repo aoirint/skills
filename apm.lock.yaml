@@ -1,5 +1,5 @@
 lockfile_version: '4'
-apm_version: 0.39.1
+apm_version: 0.40.1
 manifest_targets:
 - codex
 dependencies:
@@ -122,7 +122,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:4da9bfa17c484f13438c122311442cb004cdf97b87bbec1bfc5868e72e84576f
+  content_hash: sha256:5d33ac7960cc18bc28de624f0f125996109cd572161aa1097d196ee3af407d05
 - kind: project-relative
   target: codex
   value: .agents/skills/apm-workflow/references/bootstrap-refresh.md
@@ -3190,7 +3190,7 @@ local_deployed_file_hashes:
   .agents/skills/apm-workflow/README.md: sha256:e346edab06f5ec792cdb77edcaa8042f523af67753dc4fe72498ae1899b87c89
   .agents/skills/apm-workflow/SKILL.md: sha256:6c6e57d8bd3a630194d8b3c46c1a459dec6fff4a87fc81fa584f4df63083fbb1
   .agents/skills/apm-workflow/agents/openai.yaml: sha256:f3c083196472ec9253886b369202ddeb8eb2534fd2da9799798bae2eb33b2e55
-  .agents/skills/apm-workflow/references/apm-bootstrap.json: sha256:4da9bfa17c484f13438c122311442cb004cdf97b87bbec1bfc5868e72e84576f
+  .agents/skills/apm-workflow/references/apm-bootstrap.json: sha256:5d33ac7960cc18bc28de624f0f125996109cd572161aa1097d196ee3af407d05
   .agents/skills/apm-workflow/references/bootstrap-refresh.md: sha256:9f6817c0d9cfff674afc918a249959c216193f035cce5ad91928d46a171e09bc
   .agents/skills/apm-workflow/references/cli-acquisition.md: sha256:996f339a598826261d85ad8beba37c2f1501ed4a91e136ff5b4b26f8133a0798
   .agents/skills/apm-workflow/references/cli-selection.md: sha256:e592e5db5cd61c19b038038687fc333d0b712e4f87279718c55236dd694613e9
