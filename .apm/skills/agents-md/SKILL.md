@@ -22,8 +22,10 @@ prioritizes them before changing their placement or scope.
   subproject instructions make their scope clearer.
 - Move procedures that can be reused in other repositories into a suitable
   existing or new skill.
-- Use `domain-architecture-docs-workflow` to place detailed guidance that
-  is specific to the repository.
+- Move repository-specific material that readers need only for particular
+  tasks, such as design rationale and detailed procedures, from `AGENTS.md`
+  to project documentation. Use `domain-architecture-docs-workflow` to
+  choose the destination.
 - Remove duplicates, inactive rules, and context that no longer affects
   work.
 
