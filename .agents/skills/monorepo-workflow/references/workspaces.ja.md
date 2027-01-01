@@ -19,6 +19,29 @@
 決める。主アプリでも、単独の操作にはパッケージ名を付ける。パッケージ名の重複を解消する方法と
 サフィックスの位置は `mise-workflow` に従う。
 
+## ビルド済みアプリのプレビュー
+
+ローカルで実行できるアプリの成果物には、ビルド済みの動作を確認する既定の入口として `preview` を使う。
+既存の成果物を対応するランタイムで起動し、成果物がなければビルドコマンドを示して失敗させる。
+再ビルドは `build`、公開は `deploy` またはリリースワークフローで行う。たとえば通常のサーバー出力を使う
+Next.js アプリは、本番用のビルド後に [`next start --hostname 127.0.0.1`][next-start] で起動できる。
+
+ワークスペースの製品全体や、明示的に定めた一括ローカル確認には `preview` を使う。
+単独で確認するパッケージには `<package>:preview` を使う。
+
+1. タスクでプレビュー専用の接続設定を読み、ビルド済みアプリに渡す。外部 API クライアントはローカルの
+   スタブかフィクスチャ用の接続先に向ける。接続先が未設定または無効ならアプリ起動前に失敗させる。
+   接続先がビルド時に埋め込まれる場合は、明示的なプレビュー用ビルドで設定する。
+   プレビュー専用の設定を含む成果物はリリース対象から外す。
+2. DB が必要なら、Compose の DB サービスなど、必要なエンジンの使い捨てローカル環境を起動する。
+   準備完了を待ち、マイグレーションを適用して合成データを入れる。プレビュー専用のストレージと
+   資格情報を使い、リセット対象はプレビューが所有するストレージに絞る。
+3. ビルド済みアプリをループバックまたはプレビュー専用のネットワークで起動する。ローカルの準備確認用
+   ルートが正常応答してから確認用 URL を表示し、起動や応答の確認に失敗したら異常終了する。
+   手動確認中はアプリを動かし、終了時にプレビュー自身が起動したプロセスだけを停止する。
+4. 実サービスが必要な確認は `preview:integration` または `<package>:preview:integration` に分ける。
+   指定された非本番環境に接続し、資格情報の適用範囲は `mise-workflow` で制御する。
+
 ## パッケージと設定を選ぶ
 
 - **pnpm。** ルートの `pnpm-lock.yaml` を使う。パッケージ選択には
@@ -54,6 +77,7 @@
 [uv]: https://docs.astral.sh/uv/concepts/projects/workspaces/
 [node]: https://nodejs.org/api/typescript.html
 [next]: https://nextjs.org/docs/app/api-reference/cli/next#next-typegen-options
+[next-start]: https://nextjs.org/docs/app/api-reference/cli/next#next-start-options
 [biome]: https://biomejs.dev/reference/configuration/
 [domains]: https://biomejs.dev/linter/domains/
 [ruff]: https://docs.astral.sh/ruff/configuration/

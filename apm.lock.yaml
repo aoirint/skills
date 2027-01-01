@@ -2165,7 +2165,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:03003eb5a7820bcf3c71a12fa0e406d1cb6a35c3f5aaafbba80de32e0c86ec40
+  content_hash: sha256:fb126ba7c5395946347da3e818e12d67745985e9ab322d8c6f5230c51cbb9936
 - kind: project-relative
   target: codex
   value: .agents/skills/monorepo-workflow/references/workspaces.md
@@ -2174,7 +2174,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:0cbc0a54533e7bb02581bddd398c8fae3b5840e1dd0466c1aea7fd9a4ba66e7a
+  content_hash: sha256:8cceca08938aa1a56aa8988e591698425d477e06c8fdb6b60a1c955beeab5f42
 - kind: project-relative
   target: codex
   value: .agents/skills/node-quality-check
@@ -3660,8 +3660,8 @@ local_deployed_file_hashes:
   .agents/skills/monorepo-workflow/agents/openai.yaml: sha256:9ab23e6e63409b5241da8145f3cda88c8abb0769d9cf76033731ff197833265a
   .agents/skills/monorepo-workflow/references/delivery.ja.md: sha256:d064591aae213791a942bf6d7ebdd7c4ffb264298c0a5cc2c8dc7f2915cf48dd
   .agents/skills/monorepo-workflow/references/delivery.md: sha256:578ab25fa56a9050ad3527ecf6567c32265b0d2056109233c5f8d2756379744b
-  .agents/skills/monorepo-workflow/references/workspaces.ja.md: sha256:03003eb5a7820bcf3c71a12fa0e406d1cb6a35c3f5aaafbba80de32e0c86ec40
-  .agents/skills/monorepo-workflow/references/workspaces.md: sha256:0cbc0a54533e7bb02581bddd398c8fae3b5840e1dd0466c1aea7fd9a4ba66e7a
+  .agents/skills/monorepo-workflow/references/workspaces.ja.md: sha256:fb126ba7c5395946347da3e818e12d67745985e9ab322d8c6f5230c51cbb9936
+  .agents/skills/monorepo-workflow/references/workspaces.md: sha256:8cceca08938aa1a56aa8988e591698425d477e06c8fdb6b60a1c955beeab5f42
   .agents/skills/node-quality-check/README.md: sha256:f87def599866d3cf6d4102a1ca80f28dcb827b51be47803c448e041ae9a125da
   .agents/skills/node-quality-check/SKILL.md: sha256:e77f19c47032e15f00286665ac7cceb4f334683aa9bd24735404eca48c6c8d16
   .agents/skills/node-quality-check/agents/openai.yaml: sha256:81c5bd6e1b0fcb3d228bb7cef8c913a28d0849a02001d71ffd2edbc1f120e9e0
