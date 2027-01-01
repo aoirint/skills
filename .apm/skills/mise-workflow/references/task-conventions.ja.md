@@ -99,17 +99,19 @@ experimental = true
 //MISE secrets=["API_TOKEN"]
 ```
 
-CI で同じタスクを使う場合は、`mise.ci.toml` でファイルタスクの `secrets` を空にする。
-必要な値を CI のシークレットからワークフローの実行ステップに渡し、`mise --env ci run publish` を実行する。
-ローカルと CI の環境変数名を揃える。必須の値が未設定か空なら、操作を始める前に失敗させる。
+CI では `FNOX_PROFILE=ci` で [CI 用の fnox 設定][fnox-profiles] を選ぶ。
+`fnox.ci.toml` には同じキーを `if_missing = "error"` で宣言し、fnox が環境変数から取得するようにする。
+CI の実行ステップで `FNOX_PROFILE` とシークレットの `API_TOKEN` を渡し、`mise run publish` を実行する。
+ローカルと CI で同じファイルタスクの宣言を使う。空の値は操作を始める前にタスクで検出して失敗させる。
 
 ```toml
-[tasks.publish]
-secrets = []
+[secrets]
+API_TOKEN = { if_missing = "error" }
 ```
 
 [mise-fnox]: https://github.com/jdx/mise/blob/28b789153d9376cae51787e5f281d86d24bcfe8a/docs/environments/secrets/fnox.md
 [fnox-keychain]: https://github.com/jdx/fnox/blob/62e51a47c0febc8a2df721f3d3ae140930b931cc/docs/providers/keychain.md
+[fnox-profiles]: https://github.com/jdx/fnox/blob/62e51a47c0febc8a2df721f3d3ae140930b931cc/docs/guide/config-files.md
 
 ## タスク内での秘密情報の分離
 

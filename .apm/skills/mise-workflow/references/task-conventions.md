@@ -111,19 +111,21 @@ In `.mise/tasks/publish.mts`, declare the required keys in the file header.
 //MISE secrets=["API_TOKEN"]
 ```
 
-To use the CI secret store with the same task, clear the file task's grant
-in `mise.ci.toml`. Pass the required values through the workflow step's
-environment and use `mise --env ci run publish`.
-Use the same variable names in both paths. Fail before the operation starts
-if any required value is missing or empty.
+In CI, select the [fnox configuration for the CI profile][fnox-profiles]
+with `FNOX_PROFILE=ci`. In `fnox.ci.toml`, declare the same key with
+`if_missing = "error"` so fnox reads it from the environment. Pass
+`FNOX_PROFILE` and `API_TOKEN` from the CI step, then run `mise run publish`.
+Both paths use the file task's grant. Check for an empty value before the
+task begins the operation.
 
 ```toml
-[tasks.publish]
-secrets = []
+[secrets]
+API_TOKEN = { if_missing = "error" }
 ```
 
 [mise-fnox]: https://github.com/jdx/mise/blob/28b789153d9376cae51787e5f281d86d24bcfe8a/docs/environments/secrets/fnox.md
 [fnox-keychain]: https://github.com/jdx/fnox/blob/62e51a47c0febc8a2df721f3d3ae140930b931cc/docs/providers/keychain.md
+[fnox-profiles]: https://github.com/jdx/fnox/blob/62e51a47c0febc8a2df721f3d3ae140930b931cc/docs/guide/config-files.md
 
 ## Secret isolation within a task
 
