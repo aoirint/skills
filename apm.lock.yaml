@@ -962,6 +962,15 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: codex
+  value: .agents/skills/domain-architecture-docs-workflow/README.ja.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:223db74494d10c889618aa121901ab4eff95dfa677e1519647a369897ff5e044
+- kind: project-relative
+  target: codex
   value: .agents/skills/domain-architecture-docs-workflow/README.md
   runtime: null
   scope: project
@@ -971,13 +980,22 @@ deployments:
   content_hash: sha256:e1486f65a56133bd07b061d1d7d25988246956a15e4c03bc3b416d2f88a5f1b3
 - kind: project-relative
   target: codex
+  value: .agents/skills/domain-architecture-docs-workflow/SKILL.ja.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:b12dfd08dc3c194161ae2e56d34e8747f3f33574cfbbf87510fd6db6675fd7d3
+- kind: project-relative
+  target: codex
   value: .agents/skills/domain-architecture-docs-workflow/SKILL.md
   runtime: null
   scope: project
   owners:
   - .
   active_owner: .
-  content_hash: sha256:8ecc1aa2621d676adf020db340e953f83af8ede528f7645779e19b55eb8bf647
+  content_hash: sha256:9013705b6d7a64ec0182a0c4a97823c87dee37facdb971ece97cc7c4757cd74e
 - kind: project-relative
   target: codex
   value: .agents/skills/domain-architecture-docs-workflow/agents/openai.yaml
@@ -987,6 +1005,15 @@ deployments:
   - .
   active_owner: .
   content_hash: sha256:92810bc64095da4048cb1dd60630a03ec4eec9397aa88dcfcb4bd50ccbd14ee9
+- kind: project-relative
+  target: codex
+  value: .agents/skills/domain-architecture-docs-workflow/references/visual-documentation-assets.ja.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:a27e398a0ca80312f05f61a577531e61c264e62b08145f46ddee8b0ddc75543c
 - kind: project-relative
   target: codex
   value: .agents/skills/domain-architecture-docs-workflow/references/visual-documentation-assets.md
@@ -2973,9 +3000,12 @@ local_deployed_files:
 - .agents/skills/docker-quality-check/references/registry-image-deletion.md
 - .agents/skills/docker-quality-check/references/runtime-isolation-validation.md
 - .agents/skills/domain-architecture-docs-workflow
+- .agents/skills/domain-architecture-docs-workflow/README.ja.md
 - .agents/skills/domain-architecture-docs-workflow/README.md
+- .agents/skills/domain-architecture-docs-workflow/SKILL.ja.md
 - .agents/skills/domain-architecture-docs-workflow/SKILL.md
 - .agents/skills/domain-architecture-docs-workflow/agents/openai.yaml
+- .agents/skills/domain-architecture-docs-workflow/references/visual-documentation-assets.ja.md
 - .agents/skills/domain-architecture-docs-workflow/references/visual-documentation-assets.md
 - .agents/skills/english-prose-quality-check
 - .agents/skills/english-prose-quality-check/README.md
@@ -3274,9 +3304,12 @@ local_deployed_file_hashes:
   .agents/skills/docker-quality-check/references/ci-template-contract.md: sha256:e9d1a4f0c2e472dbe18f062a968f79e10daf10a87fa54091edfaead7222749b9
   .agents/skills/docker-quality-check/references/registry-image-deletion.md: sha256:a02688f52be5fccef96a2f25a70451eb8c579a46aa21ce27ee57ebc3a3f71a7e
   .agents/skills/docker-quality-check/references/runtime-isolation-validation.md: sha256:7eaadd59b0db06e156e52013e1beafaef8eb04ea47954a8db6e577a224cd8e02
+  .agents/skills/domain-architecture-docs-workflow/README.ja.md: sha256:223db74494d10c889618aa121901ab4eff95dfa677e1519647a369897ff5e044
   .agents/skills/domain-architecture-docs-workflow/README.md: sha256:e1486f65a56133bd07b061d1d7d25988246956a15e4c03bc3b416d2f88a5f1b3
-  .agents/skills/domain-architecture-docs-workflow/SKILL.md: sha256:8ecc1aa2621d676adf020db340e953f83af8ede528f7645779e19b55eb8bf647
+  .agents/skills/domain-architecture-docs-workflow/SKILL.ja.md: sha256:b12dfd08dc3c194161ae2e56d34e8747f3f33574cfbbf87510fd6db6675fd7d3
+  .agents/skills/domain-architecture-docs-workflow/SKILL.md: sha256:9013705b6d7a64ec0182a0c4a97823c87dee37facdb971ece97cc7c4757cd74e
   .agents/skills/domain-architecture-docs-workflow/agents/openai.yaml: sha256:92810bc64095da4048cb1dd60630a03ec4eec9397aa88dcfcb4bd50ccbd14ee9
+  .agents/skills/domain-architecture-docs-workflow/references/visual-documentation-assets.ja.md: sha256:a27e398a0ca80312f05f61a577531e61c264e62b08145f46ddee8b0ddc75543c
   .agents/skills/domain-architecture-docs-workflow/references/visual-documentation-assets.md: sha256:a0f1fc945671e8eaba8cb00906f6e4be2e68ec3df3c6aa555e8ca329ad32fdfb
   .agents/skills/english-prose-quality-check/README.md: sha256:2e908b0e5929bba8880ef6677f1a0355015c4e6297b01c3db512a09bb59b4de9
   .agents/skills/english-prose-quality-check/SKILL.md: sha256:db9a3a784d2901c6adb809a1a9f16c1f902da4c8ee1d537c3d2ef38005dbaf84

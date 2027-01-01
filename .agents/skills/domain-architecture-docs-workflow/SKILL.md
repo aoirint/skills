@@ -168,10 +168,23 @@ Asset-only directories do not need one. State the section boundary and name the
 question each child document answers; keep the details in those documents.
 Link to `docs/README.md` from the root README.
 
-Split concern documents when they change independently. Good architecture concerns include models
-and invariants, workflows and lifecycles, component or integration boundaries, and consequential
-decisions. Good domain concerns follow an independently versioned external dependency. Good
-operations concerns follow a repeatable procedure with one trigger and verification contract.
+Split concern documents when readers need to find them separately or their facts change
+independently. Start with these file boundaries.
+
+- In `docs/domain/`, start with one Markdown file per external service, tool, API, or protocol
+  that the project needs to explain. Use its official name in the title and derive the filename
+  from it, such as Amazon S3 in `amazon-s3.md`. Keep related operations together. Split them
+  when their contracts, versions, or update triggers diverge. Put the applicable version in the
+  document's scope. Include evidenced facts about candidates whose capabilities or constraints
+  influenced a decision. If only an assumption about a candidate influenced the choice, record
+  it as an assumption in the architecture decision. Create a domain document when there are
+  external facts to record.
+- In `docs/architecture/`, name the file for the project's concept, workflow, component, or
+  design decision, such as `asset-storage.md`. Use the official external name when the
+  integration itself is the concern, such as `amazon-s3-adapter.md` for authentication,
+  retries, and supported operations in that adapter. Link to the domain facts that support the
+  design and record why the project chose or declined the relevant alternatives.
+- In `docs/operations/`, group each repeatable procedure by its trigger and verification contract.
 
 Before adding a lasting migration or upgrade guide, identify the affected
 users/operators, supported old state, and actions they must perform later.
