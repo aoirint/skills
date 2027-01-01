@@ -37,16 +37,31 @@ task, then update the operating instructions and CI to use it.
 
 Use a short operation name for tasks that act on the workspace. Workspace
 tasks can inspect package boundaries, use a shared lockfile, or operate on
-a group of packages. Document their actual scope.
+a group of packages. Document their actual scope. Add a suffix for a distinct
+variant of an operation, such as `test:e2e`.
 
 For a task that starts from one package, use
 `<package-name>:<operation>`, such as `web:check`. Use the package manifest name
 as the source for the prefix. Shorten a scoped name only when the result is
 unique in the workspace. Use an unambiguous prefix when scopes collide.
 A workspace `build` can build several packages, and `web:build` can build
-dependencies needed by the web package. Reserve `:` for the package and
-operation boundary in these task names. Preserve compatible entry points
-when migrating established names.
+dependencies needed by the web package. Put any variant after the operation,
+as in `web:test:e2e`. Choose distinct names where workspace and package
+tasks would collide. Preserve compatible entry points when migrating
+established names.
+
+## Test entry points
+
+Use `test` for the default test suite. Expose a task such as `test:unit`,
+`test:integration`, `test:db`, or `test:e2e` when contributors run that suite
+independently. Use the same operation and suffix for a package-specific
+suite, such as `web:test:e2e`.
+
+Choose which suites `test` includes based on the environment the repository
+can reproduce. If a suite needs a running application, a database, or
+credentials, document its prerequisites and run it independently where
+those prerequisites are available. When suites share cases, select CI
+tasks so each case runs once per required environment.
 
 ## File tasks
 
