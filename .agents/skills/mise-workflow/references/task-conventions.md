@@ -6,13 +6,13 @@ Use these names when the repository has the corresponding operation.
 
 | Task | Contract |
 | --- | --- |
-| `sync` | Install project dependencies from committed package-manager locks. It may update local environments and caches, but not maintained source, configuration, or locks. |
-| `format` | Rewrite maintained source using configured formatters. It must not lint, test, resolve, or update dependencies. |
-| `lint` | Run static checks, including type checks where applicable. Leave source and locks unchanged. |
-| `test` | Run deterministic behavioral tests and the repository coverage gate. |
-| `dev` | Start the development process for its declared target. |
-| `build` | Produce the ordinary build output from reviewed source and locks. |
-| `check` | Run `lint` and `test` through one entry point. Use the tasks that apply to the repository. |
+| `sync` | Install project dependencies from committed package-manager locks. |
+| `format` | Format source files. |
+| `lint` | Run static checks, including type checks where applicable. |
+| `test` | Run tests and check coverage. |
+| `dev` | Start the development process. |
+| `build` | Produce build output. |
+| `check` | Run `lint` and `test`. |
 
 `format` and `check` may depend on `sync` when environment
 reproduction is an accepted prerequisite. After that prerequisite, use the
