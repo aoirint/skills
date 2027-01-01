@@ -52,8 +52,10 @@ description: >-
      deployment/build environment and runtime dependency. Keep another supported
      LTS major only for a documented compatibility requirement; do not move an
      existing project without reviewing its migration impact.
-   - Keep `engines.node`, the local version file (such as `.node-version`), CI
-     `setup-node`, and the hosted builder's configured runtime aligned. Keep
+   - Treat `engines.node` as the compatibility range. Check that the exact
+     development and CI runtime is in that range and supported by the hosted
+     build environment. Read [execution versions](references/execution-versions.md)
+     to select one authoritative pin per tool and verify its consumers. Keep
      `@types/node` on the matching runtime major unless the project documents a
      deliberate reason not to.
    - For Next.js, read its release notes and peer/runtime requirements, then update
@@ -63,7 +65,8 @@ description: >-
      rather than accepting a lockfile-only change.
 3. Select the newest stable, compatible pnpm release that has completed the
    seven-day cooldown. Review a major upgrade as a migration and commit the exact
-   selection in `packageManager`. Keep pnpm's supply-chain policy in
+   selection in the workspace root's `packageManager`, or the standalone
+   project's `packageManager`. Keep pnpm's supply-chain policy in
    `pnpm-workspace.yaml`. Start from the bundled template, preserve stricter
    existing project settings, and retain a seven-day
    gate (`minimumReleaseAge: 10080`), strict handling of missing publication times,
@@ -98,16 +101,18 @@ description: >-
 7. For package, runtime, pnpm, or workflow changes, use `security-check` to assess
    provenance, release age, lockfile integrity, lifecycle scripts, permissions, and
    execution behavior. Apply `github-actions-quality-check` and its event-owned
-   workflow template contract, then install this Skill's composite action at
+   workflow template contract. For projects that use the bundled Node setup,
+   install this Skill's composite action at
    `.github/actions/check-node-source/action.yml` and install the internal
    setup action at `.github/actions/setup-node-locked/action.yml`. Retire a
    superseded lint workflow only
    after confirming its complete event and lifecycle responsibility is duplicated.
    Use this source gate only
-   when the repository has a `.node-version` file and a `lint` script; otherwise make
-   the smallest explicit substitution for its documented runtime source and validation
-   command. Preserve frozen installation and replace the template's `main` only
-   after confirming the repository's default branch.
+   when the repository has a `.node-version` file and a `lint` script, or adapt
+   its documented runtime source and validation command for the project. In
+   mise-managed projects, follow `mise-workflow` for tool setup and the shared
+   validation entry point. Preserve frozen installation and replace the
+   template's `main` only after confirming the repository's default branch.
 
    `node-quality-check` is the sole owner of the shared Node setup action and
    resolver. Other ecosystem Skills compose the installed local action instead
@@ -124,7 +129,9 @@ description: >-
    job per package and pass each job's `package-directory` and, when needed,
    `lockfile-path`; do not try to switch runtimes within one job.
 8. Run the repository's documented type checking, linting, tests, and build commands
-   with pnpm. Start with checks closest to the changed code, then run a production build
+   with pnpm. When configuring or reviewing a Vitest coverage gate, use
+   [Vitest coverage](references/vitest-coverage.md) with `test-quality-check`.
+   Start with checks closest to the changed code, then run a production build
    for routing, bundling, rendering, deployment configuration, framework, UI-library,
    or other cross-cutting changes. If a check fails, isolate the narrow cause and rerun
    it before widening validation. Record blockers instead of claiming skipped checks
