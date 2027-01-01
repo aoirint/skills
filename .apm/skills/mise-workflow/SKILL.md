@@ -52,26 +52,22 @@ child-process exposure boundary.
      blocker, not permission to run an installer.
    - Distinguish the mise bootstrap version, managed tool versions, package
      dependencies, and task behavior. Do not collapse them into one update.
-2. **Select and pin mise.**
+2. **Set the mise baseline.**
    - Read [tool and lock management](references/tool-and-lock-management.md).
-   - Select the newest compatible mise release that passed the repository's
-     cooldown and provenance review. Record the exact version; do not use
-     `latest`, an unbounded installer, or `mise self-update` as repository
-     policy.
-   - Use `min_version` for parser compatibility and an exact preflight or
-     exact CI installer input when the repository requires one reviewed mise
-     implementation. Make every public task depend on that preflight. A minimum
-     alone is not an immutable execution pin.
-3. **Manage tools through mise.**
-   - Put supported developer and runtime tools in `[tools]` with exact reviewed
-     versions. Keep required ecosystem version files aligned when another tool
-     consumes them; do not create competing selectors.
-   - Generate `mise.lock` for every supported platform, enable locked behavior,
-     inspect its complete URLs, checksums, provenance, and backend identities,
-     then install with `mise install --locked`.
-   - Review the final downloadable artifact's own publication time. A mature
-     language release can still resolve to a newly produced runtime bundle that
-     has not completed cooldown.
+   - Set `min_version` to the stable mise release adopted for the project.
+     Test that release in CI and allow newer releases locally. Choose a current
+     baseline that supports the project configuration and tasks.
+   - If the installed mise is older than the baseline, set up a supported
+     version before changing or running project tasks.
+3. **Select and lock project tools.**
+   - Prefer `core`, then Aqua, then direct official releases. Use Git source
+     when the project needs a source revision. Verify the publisher, supported
+     platforms, and artifact before choosing a backend.
+   - Keep one version source per tool. Enable the ecosystem version files
+     that mise should read with `idiomatic_version_file_enable_tools`.
+   - Set `lockfile = true`, `locked = true`, and
+     `minimum_release_age = "7d"` in `[settings]`. Generate and commit
+     `mise.lock` for every supported platform, then install from that lock.
 4. **Define the task interface.**
    - Read [task conventions](references/task-conventions.md).
    - Preserve established compatible names. For a new baseline, use `sync`,
