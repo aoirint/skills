@@ -9,11 +9,21 @@ coverage for maintained first-party executable code as the default. Agree on
 scope and any justified exceptions rather than retrofitting a suite-wide gate
 as an incidental part of a bug fix.
 
-Measure the intended source roots, combine subprocess or parallel data when
-needed, and make the command fail below the required threshold. Report metrics
-that the ecosystem cannot measure as unsupported, not as 100%. Generated,
-vendored, and declarative files belong to their owning generators or validators
-rather than an executable-code percentage.
+Configure measurement for the full source scope, including files the tests
+never load. Collect coverage from the suites needed to cover that scope in
+one instrumented run when possible. For separate runs, jobs, or processes,
+merge compatible execution data for the same source revision before checking
+the thresholds. Calculate coverage over the union of executed statements
+and branches for that scope. The 100% default applies to this combined result.
+
+For example, a unit test can verify input rejection and a database test can
+verify that a constraint violation rolls back a write. Count both suites
+toward the same source scope. Keep the rollback assertion in the database
+test when it establishes the behavior there.
+
+Make the coverage command fail below the required threshold. Report unsupported
+metrics as such. Generated, vendored, and declarative files belong to their
+owning generators or validators rather than an executable-code percentage.
 
 An exclusion must identify the exact lines or branch, why execution is not a
 supported or reachable contract, and what alternative evidence exists. Revisit

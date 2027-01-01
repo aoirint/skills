@@ -2750,7 +2750,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:bb912c26739662d72a5f16a4bff5dd0d8201833da7d3eb5cf6f818157190b64d
+  content_hash: sha256:2ac95b325b47693f7428d5264169d4c0440c9a27846df50cf60928be6ed7d2e5
 - kind: project-relative
   target: codex
   value: .agents/skills/test-quality-check/SKILL.md
@@ -2759,7 +2759,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:4d06fd1995abcfb39a2b460fc6891de238908074021cadedfa1e8881037b72e4
+  content_hash: sha256:dcbf27eadfc51ee2dd8b2a1a9e3a42a4386edbb40aaf02432ffa551d1878bd8b
 - kind: project-relative
   target: codex
   value: .agents/skills/test-quality-check/agents/openai.yaml
@@ -2795,7 +2795,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:a4c8f7bce98fbe1026be87f6ad41c11ad6a44f863678fbe10b0a3e45015d2354
+  content_hash: sha256:6b5b55bbe0785b527157496f5b0738d6868de1299dbd5556097dd3dbfb4a2f4d
 - kind: project-relative
   target: codex
   value: .agents/skills/test-quality-check/references/coverage-and-suite-audit.md
@@ -2804,7 +2804,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:f780e5087e3a03167b452eb0a00833c1685f9343cc7da1956b368d9ddaa7f79e
+  content_hash: sha256:cc28af14f3b0b6e275f0f216b93b53bd20c6db3dca98b108556ffd4e62e7c44e
 - kind: project-relative
   target: codex
   value: .agents/skills/test-quality-check/references/external-dependencies.ja.md
@@ -3537,13 +3537,13 @@ local_deployed_file_hashes:
   .agents/skills/skill-quality-check/references/skill-validation.md: sha256:85a14a407e8361d6932e9db1ee0a4bc26dbfb629d98a7320d7815c2082049395
   .agents/skills/test-quality-check/README.ja.md: sha256:4b3c1f75ad3f5759bd4b7ae2719e634b4bf574110261e3f967f8609d2cebacbf
   .agents/skills/test-quality-check/README.md: sha256:69692f2b539dd7cbe6a88b84012aad0ed171a1cb7e606a58e3885a481e7f28f8
-  .agents/skills/test-quality-check/SKILL.ja.md: sha256:bb912c26739662d72a5f16a4bff5dd0d8201833da7d3eb5cf6f818157190b64d
-  .agents/skills/test-quality-check/SKILL.md: sha256:4d06fd1995abcfb39a2b460fc6891de238908074021cadedfa1e8881037b72e4
+  .agents/skills/test-quality-check/SKILL.ja.md: sha256:2ac95b325b47693f7428d5264169d4c0440c9a27846df50cf60928be6ed7d2e5
+  .agents/skills/test-quality-check/SKILL.md: sha256:dcbf27eadfc51ee2dd8b2a1a9e3a42a4386edbb40aaf02432ffa551d1878bd8b
   .agents/skills/test-quality-check/agents/openai.yaml: sha256:f95e08705c6d729bdcc9fd15cb6d61acd885fb253962cfc909f5e9022198a37f
   .agents/skills/test-quality-check/references/classification-and-placement.ja.md: sha256:4ccb6728090472e3c67196a6500891670d5fdef8efa20a765d0ec749cb5ea45d
   .agents/skills/test-quality-check/references/classification-and-placement.md: sha256:6a4f589ef76da2d8bb6402cc08d1ca643f98926e21a221805c5aa6ddb96e248a
-  .agents/skills/test-quality-check/references/coverage-and-suite-audit.ja.md: sha256:a4c8f7bce98fbe1026be87f6ad41c11ad6a44f863678fbe10b0a3e45015d2354
-  .agents/skills/test-quality-check/references/coverage-and-suite-audit.md: sha256:f780e5087e3a03167b452eb0a00833c1685f9343cc7da1956b368d9ddaa7f79e
+  .agents/skills/test-quality-check/references/coverage-and-suite-audit.ja.md: sha256:6b5b55bbe0785b527157496f5b0738d6868de1299dbd5556097dd3dbfb4a2f4d
+  .agents/skills/test-quality-check/references/coverage-and-suite-audit.md: sha256:cc28af14f3b0b6e275f0f216b93b53bd20c6db3dca98b108556ffd4e62e7c44e
   .agents/skills/test-quality-check/references/external-dependencies.ja.md: sha256:5aee70cecd58e2f7926cebf85844568653fc2b2a861c44c84472a074aab123ab
   .agents/skills/test-quality-check/references/external-dependencies.md: sha256:dfbef48545d09a9983ad130e0da5b71f90a37f0cfc0a7937043af2e319f3f895
   .agents/skills/unity-game-analyze/README.md: sha256:844d7294c5867870315e0a2d521d59654e9b0f4ee14885902ceca84ba7c70ec7
