@@ -25,7 +25,9 @@ instructions and CI.
 Use an unqualified operation name for the workspace, including tasks spanning
 packages or checking package boundaries. For an operation that starts from
 one package, use `<package-name>:<operation>`, such as `web:check`. Take the
-package name from its manifest. Shorten scoped names only when the result is unique.
+package name from its manifest. Use the short name of a scoped package if
+it is unique. If short names collide, use a unique, file-compatible prefix
+that includes the scope, such as `staff-web:check` for `@staff/web`.
 Preserve compatibility when migrating established names.
 
 Name operational tasks with a verb that describes the action. When people
@@ -114,11 +116,12 @@ In `.mise/tasks/publish.mts`, declare the required keys in the file header.
 
 In CI, select the [fnox configuration for the CI profile][fnox-profiles]
 with `FNOX_PROFILE=ci`. Each key in `fnox.ci.toml` replaces the entire
-definition of the matching key in `fnox.toml`. Declare the key with
-`if_missing = "error"` so fnox reads it from the environment. Pass
+definition of the matching key in `fnox.toml`. With no provider or value
+declared for the key, fnox reads it from the environment.
+`if_missing = "error"` makes fnox fail if the key is absent. Pass
 `FNOX_PROFILE` and `API_TOKEN` to the CI step that runs only `mise run publish`.
-Both paths use the file task's grant. Check for an empty value before the
-task begins the operation.
+Both paths use the file task's grant. Have the task fail before the
+operation if the value is empty.
 
 ```toml
 [secrets]
