@@ -1,0 +1,4 @@
+interface:
+  display_name: "Monorepo Workflow"
+  short_description: "Organize workspace boundaries and shared tasks."
+  default_prompt: "Use $monorepo-workflow to design or review workspace boundaries, mise entry points, and coordinated releases."

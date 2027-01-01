@@ -2087,6 +2087,96 @@ deployments:
   content_hash: sha256:02d34e00883518159585efb1b9193f7f99bfeea049a1f00d3626317b3c8500af
 - kind: project-relative
   target: codex
+  value: .agents/skills/monorepo-workflow
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/monorepo-workflow/README.ja.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:a07a9e651137c50a675abf6c81965f79ae656e1ef728ed1d993b33c20d2c2f1e
+- kind: project-relative
+  target: codex
+  value: .agents/skills/monorepo-workflow/README.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:39ae344ee48bf23a59b7d88ae82fc32a8e519506eed7d331bd927c0bba2c3e8f
+- kind: project-relative
+  target: codex
+  value: .agents/skills/monorepo-workflow/SKILL.ja.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:a6b194f555f3ed24f96bc9fa906b91809d417498085cc6c2242af06a7d5aaaaa
+- kind: project-relative
+  target: codex
+  value: .agents/skills/monorepo-workflow/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:c181b67e14166a8af6f62bef5ec3fa557b4ed1570e9c5b1dda7b73b1a55d3fe3
+- kind: project-relative
+  target: codex
+  value: .agents/skills/monorepo-workflow/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:9ab23e6e63409b5241da8145f3cda88c8abb0769d9cf76033731ff197833265a
+- kind: project-relative
+  target: codex
+  value: .agents/skills/monorepo-workflow/references/delivery.ja.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:d064591aae213791a942bf6d7ebdd7c4ffb264298c0a5cc2c8dc7f2915cf48dd
+- kind: project-relative
+  target: codex
+  value: .agents/skills/monorepo-workflow/references/delivery.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:578ab25fa56a9050ad3527ecf6567c32265b0d2056109233c5f8d2756379744b
+- kind: project-relative
+  target: codex
+  value: .agents/skills/monorepo-workflow/references/workspaces.ja.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:03003eb5a7820bcf3c71a12fa0e406d1cb6a35c3f5aaafbba80de32e0c86ec40
+- kind: project-relative
+  target: codex
+  value: .agents/skills/monorepo-workflow/references/workspaces.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:0cbc0a54533e7bb02581bddd398c8fae3b5840e1dd0466c1aea7fd9a4ba66e7a
+- kind: project-relative
+  target: codex
   value: .agents/skills/node-quality-check
   runtime: null
   scope: project
@@ -3247,6 +3337,16 @@ local_deployed_files:
 - .agents/skills/mise-workflow/references/task-conventions.md
 - .agents/skills/mise-workflow/references/tool-and-lock-management.ja.md
 - .agents/skills/mise-workflow/references/tool-and-lock-management.md
+- .agents/skills/monorepo-workflow
+- .agents/skills/monorepo-workflow/README.ja.md
+- .agents/skills/monorepo-workflow/README.md
+- .agents/skills/monorepo-workflow/SKILL.ja.md
+- .agents/skills/monorepo-workflow/SKILL.md
+- .agents/skills/monorepo-workflow/agents/openai.yaml
+- .agents/skills/monorepo-workflow/references/delivery.ja.md
+- .agents/skills/monorepo-workflow/references/delivery.md
+- .agents/skills/monorepo-workflow/references/workspaces.ja.md
+- .agents/skills/monorepo-workflow/references/workspaces.md
 - .agents/skills/node-quality-check
 - .agents/skills/node-quality-check/README.md
 - .agents/skills/node-quality-check/SKILL.md
@@ -3553,6 +3653,15 @@ local_deployed_file_hashes:
   .agents/skills/mise-workflow/references/task-conventions.md: sha256:3df1ff96af790c977812ea2ef3ef6dcdd87a7213f1564f7c546395b3ca5eae73
   .agents/skills/mise-workflow/references/tool-and-lock-management.ja.md: sha256:3966f7c1ef1c5150d11ed7378c930fa70daed9b1da1f9d44a98372c1888c6b7a
   .agents/skills/mise-workflow/references/tool-and-lock-management.md: sha256:02d34e00883518159585efb1b9193f7f99bfeea049a1f00d3626317b3c8500af
+  .agents/skills/monorepo-workflow/README.ja.md: sha256:a07a9e651137c50a675abf6c81965f79ae656e1ef728ed1d993b33c20d2c2f1e
+  .agents/skills/monorepo-workflow/README.md: sha256:39ae344ee48bf23a59b7d88ae82fc32a8e519506eed7d331bd927c0bba2c3e8f
+  .agents/skills/monorepo-workflow/SKILL.ja.md: sha256:a6b194f555f3ed24f96bc9fa906b91809d417498085cc6c2242af06a7d5aaaaa
+  .agents/skills/monorepo-workflow/SKILL.md: sha256:c181b67e14166a8af6f62bef5ec3fa557b4ed1570e9c5b1dda7b73b1a55d3fe3
+  .agents/skills/monorepo-workflow/agents/openai.yaml: sha256:9ab23e6e63409b5241da8145f3cda88c8abb0769d9cf76033731ff197833265a
+  .agents/skills/monorepo-workflow/references/delivery.ja.md: sha256:d064591aae213791a942bf6d7ebdd7c4ffb264298c0a5cc2c8dc7f2915cf48dd
+  .agents/skills/monorepo-workflow/references/delivery.md: sha256:578ab25fa56a9050ad3527ecf6567c32265b0d2056109233c5f8d2756379744b
+  .agents/skills/monorepo-workflow/references/workspaces.ja.md: sha256:03003eb5a7820bcf3c71a12fa0e406d1cb6a35c3f5aaafbba80de32e0c86ec40
+  .agents/skills/monorepo-workflow/references/workspaces.md: sha256:0cbc0a54533e7bb02581bddd398c8fae3b5840e1dd0466c1aea7fd9a4ba66e7a
   .agents/skills/node-quality-check/README.md: sha256:f87def599866d3cf6d4102a1ca80f28dcb827b51be47803c448e041ae9a125da
   .agents/skills/node-quality-check/SKILL.md: sha256:e77f19c47032e15f00286665ac7cceb4f334683aa9bd24735404eca48c6c8d16
   .agents/skills/node-quality-check/agents/openai.yaml: sha256:81c5bd6e1b0fcb3d228bb7cef8c913a28d0849a02001d71ffd2edbc1f120e9e0
