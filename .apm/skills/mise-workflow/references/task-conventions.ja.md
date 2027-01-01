@@ -67,8 +67,9 @@ mise が管理する Node.js を使う。Node.js を使わない Python プロ�
 `mise.lock` で固定する。`fnox.toml` には固定の `service` とキーリングの項目名を書く。
 `env = "exec"` を使うと、fnox のシェル連携では自動注入せず、mise のタスクには渡せる。
 
-Linux では D-Bus 経由の Secret Service、Windows では資格情報マネージャー、macOS ではキーチェーンを使う。
-利用できない場合は、ローカルでの実行に必要な準備を示す。
+Linux では、Ubuntu Desktop 24.04／26.04 の GNOME Keyring など、D-Bus で利用できる Secret Service を使う。
+Windows では資格情報マネージャー、macOS ではキーチェーンを使う。
+ログインセッションでストアがロック解除され、参照できることが前提。利用できない場合は必要な準備を示す。
 
 ```toml
 env = "exec"
@@ -102,7 +103,7 @@ experimental = true
 CI では `FNOX_PROFILE=ci` で [CI 用の fnox 設定][fnox-profiles] を選ぶ。
 `fnox.ci.toml` は、そこに書いたキーと同名の `fnox.toml` の定義だけを丸ごと置き換える。
 そのキーを `if_missing = "error"` で宣言し、fnox が環境変数から取得するようにする。
-CI の実行ステップで `FNOX_PROFILE` とシークレットの `API_TOKEN` を渡し、`mise run publish` を実行する。
+`FNOX_PROFILE` とシークレットの `API_TOKEN` は、`mise run publish` だけを実行する CI ステップに渡す。
 ローカルと CI で同じファイルタスクの宣言を使う。空の値は操作を始める前にタスクで検出して失敗させる。
 
 ```toml
@@ -116,10 +117,10 @@ API_TOKEN = { if_missing = "error" }
 
 ## タスク内での秘密情報の分離
 
-秘密値を渡す CI ステップでは対象タスクだけを実行する。ステップの環境変数は依存タスクや
-子プロセスにも継承されるため、それぞれに渡す値を必要なものだけに絞る。
-
 タスクが複数のプロセスを起動する場合は、各プロセスに必要な値を決める。
+ローカルでは、mise はシークレットを宣言したタスクに値を渡す。その値は子プロセスにも継承される。
+CI では、ステップの環境変数は依存タスクにも継承される。
+
 アプリケーションに渡す環境をさらに絞る場合は、資格情報の準備とアプリケーションの実行を別のタスクにする。
 
 1. mise でサンドボックスを使える場合は、資格情報を扱うタスクに必要な環境変数だけを継承する。

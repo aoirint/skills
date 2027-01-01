@@ -77,9 +77,10 @@ Default to fnox's [OS keychain provider][fnox-keychain] locally. Pin fnox in
 `env = "exec"` keeps these values out of fnox shell integration and makes
 them available for a mise task grant.
 
-Use Secret Service over D-Bus on Linux, Credential Manager on Windows, or
-Keychain on macOS. If the store is unavailable, report the setup needed
-to run the local task.
+On Linux, use a Secret Service over D-Bus, such as GNOME Keyring in an
+Ubuntu Desktop 24.04 or 26.04 session. Use Credential Manager on Windows
+and Keychain on macOS. The login session needs access to the unlocked
+store. Report the setup needed if the store is unavailable.
 
 ```toml
 env = "exec"
@@ -115,7 +116,7 @@ In CI, select the [fnox configuration for the CI profile][fnox-profiles]
 with `FNOX_PROFILE=ci`. Each key in `fnox.ci.toml` replaces the entire
 definition of the matching key in `fnox.toml`. Declare the key with
 `if_missing = "error"` so fnox reads it from the environment. Pass
-`FNOX_PROFILE` and `API_TOKEN` from the CI step, then run `mise run publish`.
+`FNOX_PROFILE` and `API_TOKEN` to the CI step that runs only `mise run publish`.
 Both paths use the file task's grant. Check for an empty value before the
 task begins the operation.
 
@@ -130,11 +131,11 @@ API_TOKEN = { if_missing = "error" }
 
 ## Secret isolation within a task
 
-Keep a secret-bearing CI step dedicated to the named task. Values from the
-step environment can also reach task dependencies and other child processes,
-so restrict their environment to the values they need.
-
 When a task runs multiple processes, define which process needs each value.
+Locally, mise supplies secrets to the task that declares them, and its child
+processes can inherit them. In CI, task dependencies can also inherit
+variables from the workflow step.
+
 Use an outer credential task and a separate application task when the
 application must receive a narrower environment.
 
