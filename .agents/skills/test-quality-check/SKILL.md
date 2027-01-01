@@ -58,8 +58,13 @@ with `github-actions-quality-check` for workflow security and structure.
      when together they establish that one outcome.
    - Parameterize genuinely equivalent cases; keep distinct behaviors separate.
 4. Enforce the coverage contract without gaming it.
-   - Apply the required thresholds and source scope locally and in CI when the
-     ecosystem supports them; report unsupported metrics explicitly.
+   - Preserve explicit coverage requirements. By default, apply thresholds to
+     the combined coverage of each source scope. Use test classifications to
+     select what to run. Follow the
+     [coverage contract](references/coverage-and-suite-audit.md#coverage-contract)
+     to collect and combine results.
+   - Use equivalent coverage gates locally and in CI. Report unsupported
+     metrics explicitly.
    - Keep a focused fix within scope. Do not raise thresholds or repair unrelated
      suite gaps unless the task includes that work. Report any unmet required
      gate without silently weakening it.
