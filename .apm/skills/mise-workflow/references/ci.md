@@ -1,8 +1,7 @@
 # CI with mise
 
-Use the tasks documented for local development as CI entry points. In a
-standard GitHub Actions validation job, set up mise and its tools, install
-project dependencies with `mise run sync`, then run `mise run check`.
+Use the local mise tasks in CI. This example installs tools, installs project
+dependencies, and validates in separate steps.
 
 ```yaml
 steps:
@@ -26,17 +25,15 @@ steps:
 Set the action's `version` input to the repository's `min_version`. Give
 validation jobs read-only repository access.
 
-Setup mise installs the repository's standard tool set from `mise.toml` and
-`mise.lock`. The action uses locked installation when it finds the
-repository's lockfile. Use its default installed-tool cache and keep the tool
-list in repository configuration. If a specialized operation needs extra
-tools, declare them with that operation and adjust only the job that needs
-them.
+Let Setup mise install the tools declared in `mise.toml` from `mise.lock`.
+The action enables locked installation when it finds the lockfile. Use the
+default installed-tool cache for validation workflows. Declare specialized tools
+with the tasks that use them.
 
-Install Dependencies restores project dependencies from their package-manager
-lockfiles. Use a package-manager cache if those downloads warrant caching.
-For jobs that publish artifacts, follow the action's release guidance and
-disable its installed-tool cache.
+Install Dependencies uses the package-manager lockfiles. For validation
+workflows, cache package downloads through the package manager. Run
+artifact-publishing workflows with fresh installs and no cache restores.
+Set `cache: false` on Setup mise in those workflows.
 
-See the [mise-action documentation](https://github.com/jdx/mise-action/tree/v5.7.0)
+See the [mise-action documentation](https://github.com/jdx/mise-action/tree/c722c743dbd892aaee8cd40b27c07c71f159aa28)
 for its inputs and cache behavior.

@@ -62,9 +62,7 @@ Apply `security-check` before resolution or execution.
    platform delta; a backend change is a new distribution path.
 5. Use floating selectors for discovery and commit exact versions.
 
-Do not use `mise up`, `mise upgrade`, `mise use ...@latest`, or
-`mise self-update` as an ordinary reproduction command. They are update
-operations and require an explicit scope.
+Run version-changing commands as explicit, scoped updates.
 
 ## Lock and install
 
@@ -99,17 +97,14 @@ Use a targeted `mise lock <tool>` only for an authorized update. Reject:
 - newly published repackaged artifacts still inside cooldown; or
 - a frozen install that rewrites configuration or locks.
 
-For a foreign platform, inspect the lock metadata against the publisher's
-release API, checksums, and provenance, then require a native CI or maintainer
-run before claiming install/runtime compatibility. Resolving a foreign URL on
-one host is not execution evidence for that target.
+For other platforms, compare lock entries with the publisher's artifacts,
+checksums, and provenance. Verify installation and execution on the target
+platform through CI or a maintainer's run.
 
-Locked auto-install may populate the tool directory before a task. Permit that
-only from the committed `mise.lock`; otherwise disable task auto-install and run
-the explicit locked install first. Never describe a validation task as free of
-all filesystem effects when its prerequisite intentionally synchronizes a tool
-or package environment. Its non-mutating contract applies to maintained source,
-configuration, and lockfiles.
+Use the committed `mise.lock` for task auto-install. If auto-install cannot
+use it, disable auto-install and run `mise install --locked` first. Tool and
+dependency setup may populate local environments and caches. Preserve
+maintained source, configuration, and lockfiles during setup and validation.
 
 Archive checksums do not make extraction safe by themselves. Apply
 `security-check` artifact inspection before directly extracting or distributing
@@ -123,7 +118,6 @@ Keep a compatibility declaration when an external consumer needs it and
 validate that it agrees with the canonical version. Remove installers, shims,
 or update jobs after their replacements work locally and in CI.
 
-Do not silently modify a user's global mise configuration, trust store, PATH,
-or active installation. Repository work may document the required bootstrap or
-use a task-scoped executable; persistent user-environment changes need
-explicit authorization.
+Use repository setup instructions or a task-scoped executable. Obtain
+explicit authorization for persistent changes to mise configuration, trust,
+PATH, or the user's active installation.
