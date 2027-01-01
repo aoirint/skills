@@ -80,7 +80,9 @@ description: >-
    major-fixed ranges) and let the lockfile record the exact reviewed resolution.
    Update manifests and the lockfile together with pnpm, review the resolved graph and
    lifecycle scripts, then replay the result using `pnpm install --frozen-lockfile`.
-5. Apply a cooldown exception only for an explicitly authorized, exact vulnerability
+5. Keep the example key and list item for `minimumReleaseAgeExclude`
+   commented out in the pnpm workspace template. Apply a cooldown exception
+   only for an explicitly authorized, exact vulnerability
    remediation that cannot wait. Limit it to an exact `package@version` selector in
    `minimumReleaseAgeExclude`, record the advisory, affected path, patched version,
    release date, and removal condition in the change record, and retain all other
