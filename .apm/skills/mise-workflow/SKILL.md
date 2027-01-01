@@ -92,11 +92,12 @@ child-process exposure boundary.
      keys, generated lockfiles, or diagnostic output.
      Disable shell tracing and verbose output on secret-bearing paths.
 6. **Align local and CI use.**
-   - Make CI install the exact reviewed mise version and execute the same
-     repository tasks as local development. Keep workflow-side trust controls
-     with `github-actions-quality-check`.
-   - Prefer `mise install --locked` followed by `mise run check`; do not let CI
-     resolve a newer tool or use hidden validation flags.
+   - Recommend the same `mise run` entry points in the README, operating
+     instructions, and CI. Keep any package-manager compatibility commands
+     pointed at the same task implementation.
+   - For GitHub Actions, use [the CI example](references/ci.md) to install the
+     standard tools, restore project dependencies, and run the checks. Keep
+     workflow events and permissions with `github-actions-quality-check`.
 7. **Verify and report.**
    - Run `mise tasks validate`, inspect `mise tasks info` for changed tasks,
      replay `mise install --locked`, and exercise every changed task with safe
