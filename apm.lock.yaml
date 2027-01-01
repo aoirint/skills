@@ -1988,6 +1988,15 @@ deployments:
   content_hash: null
 - kind: project-relative
   target: codex
+  value: .agents/skills/mise-workflow/README.ja.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:850d71b38b93f7e70ddb8a5210574bf04ad24e35feda620154f8b3c871586cd0
+- kind: project-relative
+  target: codex
   value: .agents/skills/mise-workflow/README.md
   runtime: null
   scope: project
@@ -1997,13 +2006,22 @@ deployments:
   content_hash: sha256:e6d011fab3843ac986761ce88a2fb268790c00b29cd10f67712b32b50ee86070
 - kind: project-relative
   target: codex
+  value: .agents/skills/mise-workflow/SKILL.ja.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:2fdf01c6e2e9ceb1804e587c03b81d39c9fb95d7566484fa6e07d9e045e695b5
+- kind: project-relative
+  target: codex
   value: .agents/skills/mise-workflow/SKILL.md
   runtime: null
   scope: project
   owners:
   - .
   active_owner: .
-  content_hash: sha256:5f6af9495c035fde6a8c609faedb2ca1f3ad046f80fe5f23320d589c0c53c0ee
+  content_hash: sha256:ea913071a505a2df2517d36064e0d8c49bb5c1acec29db4a24fe0b42712f0fd5
 - kind: project-relative
   target: codex
   value: .agents/skills/mise-workflow/agents/openai.yaml
@@ -2015,13 +2033,49 @@ deployments:
   content_hash: sha256:f34cdf7e923b83842d6833bac07e64def1bf30271a3d8c428ae4df6d42012d4f
 - kind: project-relative
   target: codex
+  value: .agents/skills/mise-workflow/references/ci.ja.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:3a7c6d7c70e2bac48180eaa725baf2fadfc3df5f63478b6aafa92aa251e2f521
+- kind: project-relative
+  target: codex
+  value: .agents/skills/mise-workflow/references/ci.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:0c3aa69e5933fa4030d49daf66dc27c16b45f57beb77652adb06fd840650f66e
+- kind: project-relative
+  target: codex
+  value: .agents/skills/mise-workflow/references/task-conventions.ja.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:068821742d486227acb2d4ed6f2abd55a89899fb327c3417d8de02ca80029f37
+- kind: project-relative
+  target: codex
   value: .agents/skills/mise-workflow/references/task-conventions.md
   runtime: null
   scope: project
   owners:
   - .
   active_owner: .
-  content_hash: sha256:8da7deeb67bcd922a34c9a6b395028bcec07cb68318b6f738b6e95515672d4c9
+  content_hash: sha256:577c7eac6c07fce7e2afb3bb5a01d29ff551d5e62251b2da4df411ec1e7fc149
+- kind: project-relative
+  target: codex
+  value: .agents/skills/mise-workflow/references/tool-and-lock-management.ja.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:3966f7c1ef1c5150d11ed7378c930fa70daed9b1da1f9d44a98372c1888c6b7a
 - kind: project-relative
   target: codex
   value: .agents/skills/mise-workflow/references/tool-and-lock-management.md
@@ -2030,7 +2084,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:6e5526ee636a4ec06ae2e0df04f7b9d0997e815742b6bd3cdf2d917546ad7aa0
+  content_hash: sha256:02d34e00883518159585efb1b9193f7f99bfeea049a1f00d3626317b3c8500af
 - kind: project-relative
   target: codex
   value: .agents/skills/node-quality-check
@@ -3164,10 +3218,16 @@ local_deployed_files:
 - .agents/skills/local-llm-workflow/scripts/run_reference_inference.py.lock
 - .agents/skills/local-llm-workflow/scripts/test_helpers.py
 - .agents/skills/mise-workflow
+- .agents/skills/mise-workflow/README.ja.md
 - .agents/skills/mise-workflow/README.md
+- .agents/skills/mise-workflow/SKILL.ja.md
 - .agents/skills/mise-workflow/SKILL.md
 - .agents/skills/mise-workflow/agents/openai.yaml
+- .agents/skills/mise-workflow/references/ci.ja.md
+- .agents/skills/mise-workflow/references/ci.md
+- .agents/skills/mise-workflow/references/task-conventions.ja.md
 - .agents/skills/mise-workflow/references/task-conventions.md
+- .agents/skills/mise-workflow/references/tool-and-lock-management.ja.md
 - .agents/skills/mise-workflow/references/tool-and-lock-management.md
 - .agents/skills/node-quality-check
 - .agents/skills/node-quality-check/README.md
@@ -3462,11 +3522,17 @@ local_deployed_file_hashes:
   .agents/skills/local-llm-workflow/scripts/run_reference_inference.py: sha256:d579217143d54743a62888d686f56db600813bbb06ec5e5720f68621fafcef2b
   .agents/skills/local-llm-workflow/scripts/run_reference_inference.py.lock: sha256:5dc1fbbf9770153d4c0cd8748869a0157291a839847c6a67b79f7a35a0064d78
   .agents/skills/local-llm-workflow/scripts/test_helpers.py: sha256:184d39fe71eabc66c261294041b2593b62d89e650e625b8e4caaa8eb36be2486
+  .agents/skills/mise-workflow/README.ja.md: sha256:850d71b38b93f7e70ddb8a5210574bf04ad24e35feda620154f8b3c871586cd0
   .agents/skills/mise-workflow/README.md: sha256:e6d011fab3843ac986761ce88a2fb268790c00b29cd10f67712b32b50ee86070
-  .agents/skills/mise-workflow/SKILL.md: sha256:5f6af9495c035fde6a8c609faedb2ca1f3ad046f80fe5f23320d589c0c53c0ee
+  .agents/skills/mise-workflow/SKILL.ja.md: sha256:2fdf01c6e2e9ceb1804e587c03b81d39c9fb95d7566484fa6e07d9e045e695b5
+  .agents/skills/mise-workflow/SKILL.md: sha256:ea913071a505a2df2517d36064e0d8c49bb5c1acec29db4a24fe0b42712f0fd5
   .agents/skills/mise-workflow/agents/openai.yaml: sha256:f34cdf7e923b83842d6833bac07e64def1bf30271a3d8c428ae4df6d42012d4f
-  .agents/skills/mise-workflow/references/task-conventions.md: sha256:8da7deeb67bcd922a34c9a6b395028bcec07cb68318b6f738b6e95515672d4c9
-  .agents/skills/mise-workflow/references/tool-and-lock-management.md: sha256:6e5526ee636a4ec06ae2e0df04f7b9d0997e815742b6bd3cdf2d917546ad7aa0
+  .agents/skills/mise-workflow/references/ci.ja.md: sha256:3a7c6d7c70e2bac48180eaa725baf2fadfc3df5f63478b6aafa92aa251e2f521
+  .agents/skills/mise-workflow/references/ci.md: sha256:0c3aa69e5933fa4030d49daf66dc27c16b45f57beb77652adb06fd840650f66e
+  .agents/skills/mise-workflow/references/task-conventions.ja.md: sha256:068821742d486227acb2d4ed6f2abd55a89899fb327c3417d8de02ca80029f37
+  .agents/skills/mise-workflow/references/task-conventions.md: sha256:577c7eac6c07fce7e2afb3bb5a01d29ff551d5e62251b2da4df411ec1e7fc149
+  .agents/skills/mise-workflow/references/tool-and-lock-management.ja.md: sha256:3966f7c1ef1c5150d11ed7378c930fa70daed9b1da1f9d44a98372c1888c6b7a
+  .agents/skills/mise-workflow/references/tool-and-lock-management.md: sha256:02d34e00883518159585efb1b9193f7f99bfeea049a1f00d3626317b3c8500af
   .agents/skills/node-quality-check/README.md: sha256:f87def599866d3cf6d4102a1ca80f28dcb827b51be47803c448e041ae9a125da
   .agents/skills/node-quality-check/SKILL.md: sha256:ba21dbf359aaae421f0075b39e9fe5850109d5f23ff52bc328a6ba369c3385b2
   .agents/skills/node-quality-check/agents/openai.yaml: sha256:81c5bd6e1b0fcb3d228bb7cef8c913a28d0849a02001d71ffd2edbc1f120e9e0
