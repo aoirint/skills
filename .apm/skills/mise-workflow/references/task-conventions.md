@@ -13,6 +13,19 @@ Use these names when the repository has the corresponding operation.
 | `dev` | Start the development process. |
 | `build` | Produce build output. |
 | `check` | Run `lint` and `test`. |
+| `update` | Update tools or project dependencies. |
+| `clean` | Remove generated or temporary files. |
+
+When people update tools and
+project dependencies separately, use `update:tools` for tools such as the
+package manager itself and `update:deps` for dependencies it manages. Use
+`web:update:deps` for a dependency update that starts from the `web` package.
+Run updates separately from routine tasks. Confirm the scope and expected
+versions before running an update, then show the configuration and lock
+diffs. Scope the update command to that request.
+
+Keep `clean` separate from validation. Limit it to documented repository
+paths and use the tool's cleanup command or a recoverable operation.
 
 After installing dependencies, use the ecosystem's no-sync option when available.
 In CI, install dependencies and run validation in separate steps.
@@ -51,16 +64,6 @@ script lock for a standalone uv script. Run with uv's locked mode.
 Put shared implementation in `.mise/lib/` and task tests in `.mise/tests/`.
 Check that file tasks are discovered and can run directly on the supported
 platforms. Keep the entry points small and forward arguments as an array.
-
-## Updates and cleanup
-
-Name update tasks after what they change, such as `update-tools`.
-Run updates separately from routine tasks. Confirm the scope and expected
-versions before running an update, then show the configuration and lock
-diffs. Scope the update command to that request.
-
-Keep `clean` separate from validation. Limit it to documented repository
-paths and use the tool's cleanup command or a recoverable operation.
 
 ## Composition
 
