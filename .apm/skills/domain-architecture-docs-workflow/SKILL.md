@@ -175,8 +175,10 @@ independently. Start with these file boundaries.
   that the project needs to explain. Use its official name in the title and derive the filename
   from it, such as Amazon S3 in `amazon-s3.md`. Keep related operations together. Split them
   when their contracts, versions, or update triggers diverge. Put the applicable version in the
-  document's scope. Include facts about candidates whose capabilities or constraints influenced
-  a decision, including candidates the project declined.
+  document's scope. Include evidenced facts about candidates whose capabilities or constraints
+  influenced a decision. If only an assumption about a candidate influenced the choice, record
+  it as an assumption in the architecture decision. Create a domain document when there are
+  external facts to record.
 - In `docs/architecture/`, name the file for the project's concept, workflow, component, or
   design decision, such as `asset-storage.md`. Use the official external name when the
   integration itself is the concern, such as `amazon-s3-adapter.md` for authentication,
