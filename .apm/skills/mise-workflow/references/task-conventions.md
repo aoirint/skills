@@ -7,32 +7,16 @@ Use these names when the repository has the corresponding operation.
 | Task | Action |
 | --- | --- |
 | `sync` | Install project dependencies from package-manager locks. |
+| `dev` | Start the development process. |
 | `format` | Format source files. |
 | `lint` | Run static checks such as linters, formatting checks, and type checks. |
 | `test` | Run tests and check coverage. |
-| `dev` | Start the development process. |
-| `build` | Produce build output. |
 | `check` | Run `lint` and `test`. |
+| `build` | Produce build output. |
 | `update` | Update tools or project dependencies. |
 | `clean` | Remove generated or temporary files. |
 
-When people update tools and
-project dependencies separately, use `update:tools` for tools such as the
-package manager itself and `update:deps` for dependencies it manages. Use
-`web:update:deps` for a dependency update that starts from the `web` package.
-Run updates separately from routine tasks. Confirm the scope and expected
-versions before running an update, then show the configuration and lock
-diffs. Scope the update command to that request.
-
-Keep `clean` separate from validation. Limit it to documented repository
-paths and use the tool's cleanup command or a recoverable operation.
-
-After installing dependencies, use the ecosystem's no-sync option when available.
-In CI, install dependencies and run validation in separate steps.
-
-Use a verb that describes the action to name an operational task.
-
-## Public task boundaries
+## Public task names and scope
 
 Name operations that people run independently. Put repeatable pass/fail
 checks from operating instructions into tasks and use those tasks in the
@@ -44,14 +28,10 @@ one package, use `<package-name>:<operation>`, such as `web:check`. Take the
 package name from its manifest. Shorten scoped names only when the result is unique.
 Preserve compatibility when migrating established names.
 
-## Test entry points
-
-Use `test` for the default suite. Add a suffix when people run a suite
-independently, as in `test:unit` or `web:test:e2e`.
-Use a reproducible environment for the default suite. Give suites that need a
-running application, a database, or credentials their own task. Document the
-prerequisites and run the task in an environment that provides them.
-Run shared test cases once per required CI environment.
+Name operational tasks with a verb that describes the action. When people
+update tools and project dependencies separately, use `update:tools` for tools
+such as the package manager itself and `update:deps` for dependencies it manages.
+For a dependency update that starts from the `web` package, use `web:update:deps`.
 
 ## File tasks
 
@@ -65,14 +45,29 @@ Put shared implementation in `.mise/lib/` and task tests in `.mise/tests/`.
 Check that file tasks are discovered and can run directly on the supported
 platforms. Keep the entry points small and forward arguments as an array.
 
-## Composition
+## Task execution and dependencies
 
 - Put reusable internal steps in hidden tasks.
 - Declare actual prerequisites as task dependencies.
 - Put platform-specific branches in a tested script or declare and verify
   the supported platforms for the public task.
 - Use the package manager's locked mode, such as `uv run --locked` or
-  `pnpm install --frozen-lockfile`.
+  `pnpm install --frozen-lockfile`. After installing dependencies, use the
+  package manager's no-sync option when available.
+- Run updates separately from routine tasks. Confirm the target and expected
+  versions, scope the command accordingly, and show the configuration and
+  lockfile changes.
+- Run `clean` separately from validation. Limit it to documented repository
+  paths and use the tool's cleanup command or a recoverable operation.
+
+## Test entry points
+
+Use `test` for the default suite. Add a suffix when people run a suite
+independently, as in `test:unit` or `web:test:e2e`.
+Use a reproducible environment for the default suite. Give suites that need a
+running application, a database, or credentials their own task. Document the
+prerequisites and run the task in an environment that provides them.
+Run shared test cases once per required CI environment.
 
 ## Secret-bearing tasks
 
