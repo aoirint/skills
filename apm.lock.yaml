@@ -2012,7 +2012,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:deb166d42258c3acef2c4290791e2198e447241912b8b7829675fec86d69c330
+  content_hash: sha256:2fdf01c6e2e9ceb1804e587c03b81d39c9fb95d7566484fa6e07d9e045e695b5
 - kind: project-relative
   target: codex
   value: .agents/skills/mise-workflow/SKILL.md
@@ -2021,7 +2021,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:22403fe3e2cbc7da1f5fc48df9c38f8e839b5e87e24fd77316231bdc408ce222
+  content_hash: sha256:ea913071a505a2df2517d36064e0d8c49bb5c1acec29db4a24fe0b42712f0fd5
 - kind: project-relative
   target: codex
   value: .agents/skills/mise-workflow/agents/openai.yaml
@@ -3524,8 +3524,8 @@ local_deployed_file_hashes:
   .agents/skills/local-llm-workflow/scripts/test_helpers.py: sha256:184d39fe71eabc66c261294041b2593b62d89e650e625b8e4caaa8eb36be2486
   .agents/skills/mise-workflow/README.ja.md: sha256:850d71b38b93f7e70ddb8a5210574bf04ad24e35feda620154f8b3c871586cd0
   .agents/skills/mise-workflow/README.md: sha256:e6d011fab3843ac986761ce88a2fb268790c00b29cd10f67712b32b50ee86070
-  .agents/skills/mise-workflow/SKILL.ja.md: sha256:deb166d42258c3acef2c4290791e2198e447241912b8b7829675fec86d69c330
-  .agents/skills/mise-workflow/SKILL.md: sha256:22403fe3e2cbc7da1f5fc48df9c38f8e839b5e87e24fd77316231bdc408ce222
+  .agents/skills/mise-workflow/SKILL.ja.md: sha256:2fdf01c6e2e9ceb1804e587c03b81d39c9fb95d7566484fa6e07d9e045e695b5
+  .agents/skills/mise-workflow/SKILL.md: sha256:ea913071a505a2df2517d36064e0d8c49bb5c1acec29db4a24fe0b42712f0fd5
   .agents/skills/mise-workflow/agents/openai.yaml: sha256:f34cdf7e923b83842d6833bac07e64def1bf30271a3d8c428ae4df6d42012d4f
   .agents/skills/mise-workflow/references/ci.ja.md: sha256:41759c87677aa67a574f46ed0d6e473f0b6a6b840438f1c5714a29ba5e6234c0
   .agents/skills/mise-workflow/references/ci.md: sha256:0d64373a364a82940f5f76af7eed7f82cd3657e6f3a5d8bfe86948887caf36b5

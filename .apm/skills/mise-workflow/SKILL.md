@@ -27,7 +27,6 @@ skill for retrieval and credential management.
      Use `mise --version`, `mise config ls`, `mise tasks ls`, and command help
      to inspect the project. Set up a supported executable if needed within
      the authorized scope.
-
 2. **Set the mise baseline.**
    - Read [tool and lock management](references/tool-and-lock-management.md).
    - Use the project's `min_version` in CI. Allow newer releases locally.
@@ -59,7 +58,6 @@ skill for retrieval and credential management.
      the final process after all configuration layers load. For secrets,
      see [secrets supplied to tasks](references/task-conventions.md#secrets-supplied-to-tasks)
      and [isolation within a task](references/task-conventions.md#secret-isolation-within-a-task).
-
 6. **Align local and CI use.**
    - Use the same `mise run` entry points in the README, operating instructions,
      and CI. Route retained compatibility commands to the same implementation.

@@ -24,7 +24,6 @@ CI のイベント、権限、ランナー、アクションの固定には `git
    - mise の実行前に提供元と正確なバージョンを確認する。`mise --version`、`mise config ls`、
      `mise tasks ls` とコマンドのヘルプで構成を調べる。
      対応版が手元にない場合は、許可された範囲で用意する。
-
 2. mise の基準バージョンを決める。
    - [ツールとロックの管理](references/tool-and-lock-management.ja.md) を読む。
    - CI はプロジェクトの `min_version` を使う。ローカルではより新しい版も使えるようにする。
@@ -49,7 +48,6 @@ CI のイベント、権限、ランナー、アクションの固定には `git
      すべての設定を読み込んだ後に最終プロセスが継承する環境を検証する。
      秘密情報を扱う場合は [タスクへの受け渡し](references/task-conventions.ja.md#タスクへの秘密情報の受け渡し) と
      [タスク内での分離](references/task-conventions.ja.md#タスク内での秘密情報の分離) に従う。
-
 6. ローカルと CI で揃える。
    - README、運用手順、CI で同じ `mise run` の入口を使う。互換のために残すコマンドも同じ実装を呼ぶ。
    - GitHub Actions では、[CI の例](references/ci.ja.md) を使って標準ツールをインストールし、
