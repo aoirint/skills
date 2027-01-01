@@ -72,8 +72,8 @@ Run shared test cases once per required CI environment.
 ## Secrets supplied to tasks
 
 Default to fnox's [OS keychain provider][fnox-keychain] locally. Pin fnox in
-`mise.toml` and lock it with `mise.lock`. In `fnox.toml`, use a
-repository-specific `service` and record references by key name.
+`mise.toml` and lock it with `mise.lock`. In `fnox.toml`, set a stable
+`service` and record references by key name.
 `env = "exec"` keeps these values out of fnox shell integration and makes
 them available for a mise task grant.
 
@@ -86,7 +86,7 @@ env = "exec"
 
 [providers.keychain]
 type = "keychain"
-service = "example.project"
+service = "com.example.myapp"
 
 [secrets]
 API_TOKEN = { provider = "keychain", value = "API_TOKEN" }

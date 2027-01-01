@@ -64,7 +64,7 @@ mise が管理する Node.js を使う。Node.js を使わない Python プロ�
 ## タスクへの秘密情報の受け渡し
 
 ローカルでは fnox の [OS キーリング][fnox-keychain] を既定にする。fnox の版を `mise.toml` に指定し、
-`mise.lock` で固定する。`fnox.toml` にはリポジトリ固有の `service` とキーリングの項目名を書く。
+`mise.lock` で固定する。`fnox.toml` には固定の `service` とキーリングの項目名を書く。
 `env = "exec"` を使うと、fnox のシェル連携では自動注入せず、mise のタスクには渡せる。
 
 Linux では D-Bus 経由の Secret Service、Windows では資格情報マネージャー、macOS ではキーチェーンを使う。
@@ -75,7 +75,7 @@ env = "exec"
 
 [providers.keychain]
 type = "keychain"
-service = "example.project"
+service = "com.example.myapp"
 
 [secrets]
 API_TOKEN = { provider = "keychain", value = "API_TOKEN" }
