@@ -39,13 +39,54 @@ For a dependency update that starts from the `web` package, use `web:update:deps
 
 Put file tasks in `.mise/tasks/`. Use executable `.mts` entry points and a
 mise-managed Node.js runtime, including for tasks that invoke one external
-command. In Python projects that do not use Node.js, use `.py` entry points
-with dependencies locked by uv. Use the project lock or commit an adjacent
-script lock for a standalone uv script. Run with uv's locked mode.
+command. In Python projects that do not use Node.js, use executable `.py`
+entry points with the uv workspace layout below.
 
 Put shared implementation in `.mise/lib/` and task tests in `.mise/tests/`.
 Check that file tasks are discovered and can run directly on the supported
 platforms. Keep the entry points small and forward arguments as an array.
+
+### pnpm workspace for TypeScript tasks
+
+When using pnpm for TypeScript mise tasks, default to using the existing
+pnpm workspace or creating one at the repository root. Keep `.mise` as a
+workspace member. Create `.mise/package.json` with `"private": true` even
+when the tasks have no npm dependencies. Declare any npm dependencies
+used by the tasks in this manifest and use the workspace root's
+`pnpm-lock.yaml`.
+
+Use the `node-quality-check` template for the root `pnpm-workspace.yaml`,
+including its comments. Preserve existing member patterns and any stricter
+policy settings. Add `.mise` to `packages` if the existing patterns do not
+already include it.
+
+```yaml
+packages:
+  # Manage mise task dependencies with the workspace lockfile.
+  - '.mise'
+```
+
+### uv workspace for Python tasks
+
+For Python mise tasks, use the existing uv workspace or create one at the
+repository root. Create `.mise/pyproject.toml` even when the tasks have no
+third-party dependencies. Give the member a unique project name such as
+`mise-tasks`, set `package = false` under `[tool.uv]`, and declare task
+dependencies in `[project]`. Follow `python-quality-check` for Python
+compatibility and uv dependency policy.
+
+Include `.mise` in `[tool.uv.workspace].members` in the workspace root's
+`pyproject.toml`. Preserve existing member patterns and policy settings. Use
+the workspace root's `uv.lock`. From the workspace root, run the script with
+the member's locked environment.
+
+```shell
+uv run --locked --package mise-tasks .mise/tasks/check-inputs.py
+```
+
+Keep dependency declarations in the member manifest and omit inline script
+metadata so uv uses the workspace environment. If dependency installation is
+a separate step, sync the task member before running tasks with `--no-sync`.
 
 ## Task execution and dependencies
 

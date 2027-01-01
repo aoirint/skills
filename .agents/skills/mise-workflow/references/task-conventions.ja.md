@@ -35,12 +35,46 @@
 ## ファイルタスク
 
 ファイルタスクは `.mise/tasks/` に置く。外部コマンドを一つ呼ぶだけの場合も、実行可能な `.mts` と
-mise が管理する Node.js を使う。Node.js を使わない Python プロジェクトでは、uv で依存をロックした
-`.py` を使う。プロジェクトのロックを使うか、独立した uv スクリプトなら隣接するスクリプトロックを
-コミットし、uv のロックを変更しない実行モードを使う。
+mise が管理する Node.js を使う。Node.js を使わない Python プロジェクトでは、実行可能な `.py` と
+後述の uv ワークスペース構成を使う。
 
 共通コードは `.mise/lib/`、タスクのテストは `.mise/tests/` に置く。対応プラットフォームでタスクを
 検出し、そのまま実行できることを確認する。入口を小さく保ち、引数は配列で渡す。
+
+### TypeScript タスク用の pnpm ワークスペース
+
+TypeScript の mise タスクを pnpm で管理する場合は、原則として既存の pnpm ワークスペースを使い、
+なければリポジトリルートに作る。`.mise` はワークスペースのメンバーにする。
+npm 依存がない場合も `.mise/package.json` を作り、`"private": true` を指定する。
+タスクが使う npm 依存はこのマニフェストに宣言し、ワークスペースルートの `pnpm-lock.yaml` を使う。
+
+ルートの `pnpm-workspace.yaml` には `node-quality-check` のテンプレートをコメントごと使う。
+既存のメンバー指定と、テンプレートより厳しいポリシー設定は維持する。
+既存のパターンが `.mise` を含まない場合は、`packages` に追加する。
+
+```yaml
+packages:
+  # Manage mise task dependencies with the workspace lockfile.
+  - '.mise'
+```
+
+### Python タスク用の uv ワークスペース
+
+Python の mise タスクでは既存の uv ワークスペースを使い、なければリポジトリルートに作る。
+サードパーティ依存がない場合も `.mise/pyproject.toml` を作る。メンバーに `mise-tasks` のような一意の
+プロジェクト名を付け、`[tool.uv]` に `package = false` を指定し、タスクの依存は `[project]` で宣言する。
+Python の互換性と uv の依存管理ポリシーは `python-quality-check` に従う。
+
+ワークスペースルートの `pyproject.toml` で `[tool.uv.workspace]` の `members` に `.mise` を含める。
+既存のメンバー指定とポリシー設定を維持する。ロックはワークスペースルートの `uv.lock` を使う。
+ワークスペースルートから、対象メンバーのロック済み環境でスクリプトを実行する。
+
+```shell
+uv run --locked --package mise-tasks .mise/tasks/check-inputs.py
+```
+
+依存宣言はメンバーのマニフェストに置く。uv がワークスペースの環境を使うよう、インラインスクリプト
+メタデータは省く。インストールを別ステップにする場合は、`--no-sync` でタスクを実行する前にタスク用メンバーを同期する。
 
 ## タスクの実行と依存関係
 
