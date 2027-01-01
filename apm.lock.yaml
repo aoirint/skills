@@ -2003,7 +2003,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:37b0cbf0e4031ef1b9eeadad9beb3c8506ae35413bd498b3180d64a999bc0897
+  content_hash: sha256:2a22463b2454285b865a61f41614a19c1fe64a1245d3e508b1dc96348a16f4e4
 - kind: project-relative
   target: codex
   value: .agents/skills/mise-workflow/agents/openai.yaml
@@ -2021,7 +2021,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:8da7deeb67bcd922a34c9a6b395028bcec07cb68318b6f738b6e95515672d4c9
+  content_hash: sha256:c2a03859f1b20686ac7f346e1094d3eb220bf9cd91c86168775316efb0a15dc0
 - kind: project-relative
   target: codex
   value: .agents/skills/mise-workflow/references/tool-and-lock-management.md
@@ -3463,9 +3463,9 @@ local_deployed_file_hashes:
   .agents/skills/local-llm-workflow/scripts/run_reference_inference.py.lock: sha256:5dc1fbbf9770153d4c0cd8748869a0157291a839847c6a67b79f7a35a0064d78
   .agents/skills/local-llm-workflow/scripts/test_helpers.py: sha256:184d39fe71eabc66c261294041b2593b62d89e650e625b8e4caaa8eb36be2486
   .agents/skills/mise-workflow/README.md: sha256:e6d011fab3843ac986761ce88a2fb268790c00b29cd10f67712b32b50ee86070
-  .agents/skills/mise-workflow/SKILL.md: sha256:37b0cbf0e4031ef1b9eeadad9beb3c8506ae35413bd498b3180d64a999bc0897
+  .agents/skills/mise-workflow/SKILL.md: sha256:2a22463b2454285b865a61f41614a19c1fe64a1245d3e508b1dc96348a16f4e4
   .agents/skills/mise-workflow/agents/openai.yaml: sha256:f34cdf7e923b83842d6833bac07e64def1bf30271a3d8c428ae4df6d42012d4f
-  .agents/skills/mise-workflow/references/task-conventions.md: sha256:8da7deeb67bcd922a34c9a6b395028bcec07cb68318b6f738b6e95515672d4c9
+  .agents/skills/mise-workflow/references/task-conventions.md: sha256:c2a03859f1b20686ac7f346e1094d3eb220bf9cd91c86168775316efb0a15dc0
   .agents/skills/mise-workflow/references/tool-and-lock-management.md: sha256:b0de56c1f9c428f6730b7547317ac26a1e25cc4c887848d111dcad8ea57715c8
   .agents/skills/node-quality-check/README.md: sha256:f87def599866d3cf6d4102a1ca80f28dcb827b51be47803c448e041ae9a125da
   .agents/skills/node-quality-check/SKILL.md: sha256:ba21dbf359aaae421f0075b39e9fe5850109d5f23ff52bc328a6ba369c3385b2

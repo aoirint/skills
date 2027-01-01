@@ -69,14 +69,15 @@ child-process exposure boundary.
      `minimum_release_age = "7d"` in `[settings]`. Generate and commit
      `mise.lock` for every supported platform, then install from that lock.
 4. **Define the task interface.**
-   - Read [task conventions](references/task-conventions.md).
-   - Preserve established compatible names. For a new baseline, use `sync`,
-     `format`, and `check` with the semantics in that reference.
+   - Read [task conventions](references/task-conventions.md). Use file tasks
+     under `.mise/tasks/` and give each public task a distinct use.
+   - Put deterministic checks from operating instructions into the relevant
+     task. Update the instructions and CI when the task takes over a check.
    - Keep update tasks explicit and separate from reproduction and validation.
      A routine task must fail rather than rewrite a tool or package lockfile.
 5. **Contain execution.**
-   - Prefer short declarative tasks. Move substantial branching or parsing to
-     a portable tested repository-owned script. A security boundary may stay in
+   - Keep task entry points small. Put reusable behavior in tested repository
+     code. A security boundary may stay in
      a task only while its complete behavior remains short enough to exercise
      through fake executables without source-text assertions.
    - Use mise environment denial and explicit allowlists for commands that must

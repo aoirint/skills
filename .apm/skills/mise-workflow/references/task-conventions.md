@@ -6,12 +6,13 @@ Use these names when the repository has the corresponding operation.
 
 | Task | Contract |
 | --- | --- |
-| `sync` | Reproduce reviewed managed tools and project dependencies from committed locks. It may update local tool/package environments and caches, but not maintained source, configuration, or locks. |
+| `sync` | Install project dependencies from committed package-manager locks. It may update local environments and caches, but not maintained source, configuration, or locks. |
 | `format` | Rewrite maintained source using configured formatters. It must not lint, test, resolve, or update dependencies. |
 | `format-check` | Verify formatting without rewriting files. It may be composed into `check`. |
 | `lint` | Run static style and correctness diagnostics without rewriting source. |
 | `typecheck` | Run the ecosystem type checker without rewriting source or locks. |
 | `test` | Run deterministic behavioral tests and the repository coverage gate. |
+| `dev` | Start the development process for its declared target. |
 | `build` | Produce the ordinary build output from reviewed source and locks. |
 | `package` | Produce and inspect distributable artifacts when packaging is distinct from building. |
 | `check` | Aggregate the repository's required non-mutating validation tasks. It must not invoke `format` or any update task. |
@@ -26,6 +27,38 @@ Use a domain verb such as `serve`, `deploy`, `download`, or `backup` for an
 operator action. Do not force unrelated operations into `run`, and avoid a task
 named `install` when readers could confuse tool installation, project dependency
 sync, and product deployment.
+
+## Public task boundaries
+
+Group operations at the granularity people select them. Use one `check` for
+checks normally run together and give a separate name to a check someone runs
+on its own. Put fixed pass/fail checks from operating instructions into a
+task, then update the operating instructions and CI to use it.
+
+Use a short operation name for tasks that act on the workspace. Workspace
+tasks can inspect package boundaries, use a shared lockfile, or operate on
+a group of packages. Document their actual scope.
+
+For a task that starts from one package, use
+`<package-name>:<operation>`, such as `web:check`. Use the package manifest name
+as the source for the prefix. Shorten a scoped name only when the result is
+unique in the workspace. Use an unambiguous prefix when scopes collide.
+A workspace `build` can build several packages, and `web:build` can build
+dependencies needed by the web package. Reserve `:` for the package and
+operation boundary in these task names. Preserve compatible entry points
+when migrating established names.
+
+## File tasks
+
+Put file tasks in `.mise/tasks/`. Use executable `.mts` entry points and a
+mise-managed Node.js runtime, including for tasks that invoke one external
+command. In Python projects that do not use Node.js, use `.py` entry points
+with dependencies locked by uv. Use the project lock or commit an adjacent
+script lock for a standalone uv script. Run with uv's locked mode.
+
+Put shared implementation in `.mise/lib/` and task tests in `.mise/tests/`.
+Check that file tasks are discovered and can run directly on the supported
+platforms. Keep the entry points small and forward arguments as an array.
 
 ## Mutation names
 
@@ -45,15 +78,10 @@ tool-provided cleanup operation over a broad recursive shell command.
 
 ## Composition
 
-- Keep one public task name per stable maintainer or user operation.
 - Use hidden tasks for reusable internal steps that are not a supported entry
   point.
 - Use dependency edges for semantic prerequisites, not merely to shorten a
   command list.
-- Forward caller arguments as an array or positional parameters; do not rebuild
-  them through string evaluation.
-- Keep short command sequences declarative. Put complex reusable behavior in a
-  typed and tested repository script, then let the task invoke it.
 - Keep cross-platform public tasks free of unguarded POSIX- or Windows-only
   syntax. Put necessary platform branches in a tested script or declare and
   verify the narrower supported platform set.
