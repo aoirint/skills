@@ -6,7 +6,7 @@ Use these names when the repository has the corresponding operation.
 
 | Task | Action |
 | --- | --- |
-| `sync` | Install project dependencies from committed package-manager locks. |
+| `sync` | Install project dependencies from package-manager locks. |
 | `format` | Format source files. |
 | `lint` | Run static checks, including type checks where applicable. |
 | `test` | Run tests and check coverage. |
