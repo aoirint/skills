@@ -23,11 +23,10 @@ replacement for a dependency.
    Investigate observed discrepancies or ambiguity that affects an
    expected result. Reconsider a stub that starts to duplicate the service.
 
-Use the published documentation when writing the fixture. Commit the relevant
-requests and responses as fixtures and reference the applicable specification
-section when it helps maintain them. Test the application's behavior against
-the fixtures. Keep live documentation fetching, prose or DOM parsing, and
-comparisons against changing documentation out of the test.
+Use the published documentation when deciding which inputs and outputs to
+test. Keep the request fixtures, response fixtures, and expected results
+with the tests. Test the application's behavior against those inputs and
+expected results. Keep source citations in the domain documentation.
 
 For a separately maintained API, keep its business rules with the provider's
 tests. Cover the consumer's requests and its handling of the responses it
@@ -36,6 +35,23 @@ and leave the provider's business decisions to the provider implementation.
 
 Provider-side tests belong in the provider repository. Changes or pull
 requests to that repository require separate authorization.
+
+## Record external facts that inform a decision
+
+Use `domain-architecture-docs-workflow` when findings about an external tool,
+API, or protocol influence design or implementation. Record the relevant
+external behavior in the owning domain document. Include facts about candidates
+whose capabilities or constraints affected the decision, even when the
+project chose a different option.
+
+Cite the exact source section and the applicable version, release, or API
+revision. Include the full commit SHA when the evidence is tied to a
+repository revision, and record the publication date when it establishes
+applicability. Record when the source was consulted. For an unversioned page,
+include the time and timezone.
+
+In the architecture documentation, link to those facts and explain the
+project's choice, including why it declined relevant alternatives.
 
 ## Connect the test to its dependencies
 

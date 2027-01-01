@@ -2777,7 +2777,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:117d6b438db72986c4818b0efa60ebe7ae2b405e8534fd9cd80eb3b2dfa3e471
+  content_hash: sha256:dfbef48545d09a9983ad130e0da5b71f90a37f0cfc0a7937043af2e319f3f895
 - kind: project-relative
   target: codex
   value: .agents/skills/unity-game-analyze
@@ -3490,7 +3490,7 @@ local_deployed_file_hashes:
   .agents/skills/test-quality-check/agents/openai.yaml: sha256:f95e08705c6d729bdcc9fd15cb6d61acd885fb253962cfc909f5e9022198a37f
   .agents/skills/test-quality-check/references/classification-and-placement.md: sha256:bf2a88e3d2ca30f8e07ee184b3dd02a865e29c10da562e2ac350d9ce3b91b713
   .agents/skills/test-quality-check/references/coverage-and-suite-audit.md: sha256:f780e5087e3a03167b452eb0a00833c1685f9343cc7da1956b368d9ddaa7f79e
-  .agents/skills/test-quality-check/references/external-dependencies.md: sha256:117d6b438db72986c4818b0efa60ebe7ae2b405e8534fd9cd80eb3b2dfa3e471
+  .agents/skills/test-quality-check/references/external-dependencies.md: sha256:dfbef48545d09a9983ad130e0da5b71f90a37f0cfc0a7937043af2e319f3f895
   .agents/skills/unity-game-analyze/README.md: sha256:844d7294c5867870315e0a2d521d59654e9b0f4ee14885902ceca84ba7c70ec7
   .agents/skills/unity-game-analyze/SKILL.md: sha256:68481c536fbfbda49b8c6e1a74f55faf4ce48c14006efeb13b37a83509e4e7d9
   .agents/skills/unity-game-analyze/agents/openai.yaml: sha256:d6b6ee37197ee95d8a81bddeabc3ccc6a87b80dababa874ed5ab514e317f3088
