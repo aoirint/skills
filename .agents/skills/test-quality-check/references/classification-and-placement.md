@@ -8,7 +8,7 @@ doubles. Use these criteria to classify tests and select when to run them.
 | --- | --- | --- | --- |
 | Unit | One cohesive rule or transformation works | In-process code with controlled dependencies | `tests/unit/` |
 | Integration | Components or an adapter cooperate across the boundary being tested | A service and its persistence adapter, or an HTTP client and a controlled HTTP endpoint | `tests/integration/` |
-| Contract | An implementation follows the interface it relies on or exposes | A published API specification or a versioned consumer/provider contract | `tests/contract/` |
+| Contract | The project's public interface conforms to its documented contract | Public API, CLI, or message protocol checked against its specification | `tests/contract/` |
 | Database | Migrations, queries, transactions, or constraints work on the target engine | A test-owned database with the relevant schema and data | `tests/db/` |
 | End-to-end | A complete user journey reaches an observable result | A running application's public UI, API, or CLI through to the outcome | `tests/e2e/` |
 | Smoke | A built or installed artifact can perform a critical minimal path | One or more representative checks against the final artifact | `tests/smoke/` |
