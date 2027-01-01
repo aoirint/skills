@@ -88,9 +88,7 @@ service = "example.project"
 API_TOKEN = { provider = "keychain", value = "API_TOKEN" }
 ```
 
-Configure [mise's fnox integration][mise-fnox] in `mise.toml` and list the
-required keys in each task's `secrets`. Running `mise run publish`
-lets mise resolve only that task's declared keys through fnox. Task grants
+Configure [mise's fnox integration][mise-fnox] in `mise.toml`. Task grants
 require mise 2026.10.4 or later and fnox 1.39.0 or later.
 
 ```toml
@@ -98,21 +96,24 @@ require mise 2026.10.4 or later and fnox 1.39.0 or later.
 experimental = true
 
 [secrets.fnox]
-
-[tasks.publish]
-file = ".mise/tasks/publish.mts"
-secrets = ["API_TOKEN"]
 ```
 
-To run the same task with CI's secret store, define the task in
-`mise.ci.toml` with an empty grant and the same file. Put the required values
-in the workflow step's environment and use `mise -E ci run publish`.
+In `.mise/tasks/publish.mts`, declare the required keys in the file header.
+`mise run publish` resolves those keys through fnox for the task.
+
+```typescript
+#!/usr/bin/env node
+//MISE secrets=["API_TOKEN"]
+```
+
+To use the CI secret store with the same task, clear the file task's grant
+in `mise.ci.toml`. Pass the required values through the workflow step's
+environment and use `mise -E ci run publish`.
 Use the same variable names in both paths. Fail before the operation starts
 if any required value is missing or empty.
 
 ```toml
 [tasks.publish]
-file = ".mise/tasks/publish.mts"
 secrets = []
 ```
 

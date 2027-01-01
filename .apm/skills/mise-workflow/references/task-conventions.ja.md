@@ -78,28 +78,30 @@ service = "example.project"
 API_TOKEN = { provider = "keychain", value = "API_TOKEN" }
 ```
 
-`mise.toml` で [mise と fnox の連携][mise-fnox] を設定し、タスクの `secrets` に必要なキーを列挙する。
-`mise run publish` を実行すると、mise がそのタスクに宣言したキーを fnox から取得して渡す。
-この設定には mise 2026.10.4 以降と fnox 1.39.0 以降が必要。
+`mise.toml` で [mise と fnox の連携][mise-fnox] を設定する。
+タスクへの受け渡しには mise 2026.10.4 以降と fnox 1.39.0 以降が必要。
 
 ```toml
 [settings]
 experimental = true
 
 [secrets.fnox]
-
-[tasks.publish]
-file = ".mise/tasks/publish.mts"
-secrets = ["API_TOKEN"]
 ```
 
-CI で同じタスクを使う場合は、`mise.ci.toml` に同じファイルを指定し、`secrets` を空にする。
+`.mise/tasks/publish.mts` の先頭に必要なキーを宣言する。
+`mise run publish` を実行すると、mise が宣言されたキーを fnox から取得してタスクに渡す。
+
+```typescript
+#!/usr/bin/env node
+//MISE secrets=["API_TOKEN"]
+```
+
+CI で同じタスクを使う場合は、`mise.ci.toml` でファイルタスクの `secrets` を空にする。
 必要な値を CI のシークレットからワークフローの実行ステップに渡し、`mise -E ci run publish` を実行する。
 ローカルと CI の環境変数名を揃える。必須の値が未設定か空なら、操作を始める前に失敗させる。
 
 ```toml
 [tasks.publish]
-file = ".mise/tasks/publish.mts"
 secrets = []
 ```
 
