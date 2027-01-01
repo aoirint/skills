@@ -69,23 +69,83 @@ running application, a database, or credentials their own task. Document the
 prerequisites and run the task in an environment that provides them.
 Run shared test cases once per required CI environment.
 
-## Secret-bearing tasks
+## Secrets supplied to tasks
 
-Treat the outer task as a credential adapter and the application task as a
-separate trust boundary.
+Default to fnox's [OS keychain provider][fnox-keychain] locally. Pin fnox in
+`mise.toml` and lock it with `mise.lock`. In `fnox.toml`, use a
+repository-specific `service` and record references by key name.
+`env = "exec"` keeps these values out of fnox shell integration and makes
+them available for a mise task grant.
+
+```toml
+env = "exec"
+
+[providers.keychain]
+type = "keychain"
+service = "example.project"
+
+[secrets]
+API_TOKEN = { provider = "keychain", value = "API_TOKEN" }
+```
+
+Configure [mise's fnox integration][mise-fnox] in `mise.toml` and list the
+required keys in each task's `secrets`. Running `mise run publish`
+lets mise resolve only that task's declared keys through fnox. Task grants
+require mise 2026.10.4 or later and fnox 1.39.0 or later.
+
+```toml
+[settings]
+experimental = true
+
+[secrets.fnox]
+
+[tasks.publish]
+file = ".mise/tasks/publish.mts"
+secrets = ["API_TOKEN"]
+```
+
+To run the same task with CI's secret store, define the task in
+`mise.ci.toml` with an empty grant and the same file. Put the required values
+in the workflow step's environment and use `mise -E ci run publish`.
+Use the same variable names in both paths. Fail before the operation starts
+if any required value is missing or empty.
+
+```toml
+[tasks.publish]
+file = ".mise/tasks/publish.mts"
+secrets = []
+```
+
+Linux, including WSL, needs a Secret Service reachable over D-Bus for the
+local keychain. When it is unavailable, report the setup required to run
+the local task.
+
+[mise-fnox]: https://github.com/jdx/mise/blob/28b789153d9376cae51787e5f281d86d24bcfe8a/docs/environments/secrets/fnox.md
+[fnox-keychain]: https://github.com/jdx/fnox/blob/62e51a47c0febc8a2df721f3d3ae140930b931cc/docs/providers/keychain.md
+
+## Secret isolation within a task
+
+Keep a secret-bearing CI step dedicated to the named task. Values from the
+step environment can also reach task dependencies and other child processes,
+so restrict their environment to the values they need.
+
+When a task runs multiple processes, define which process needs each value.
+Use an outer credential task and a separate application task when the
+application must receive a narrower environment.
 
 1. Start the credential task with only its required inherited variables when
    mise sandboxing is available.
-2. Retrieve only the selected secret objects. Avoid provider commands that
-   inject an entire project or collection when the application needs a subset.
-3. Validate object identity and non-empty values without printing them.
+2. Select the declared inputs. When reading provider objects directly,
+   retrieve only the selected objects and validate their identity.
+3. Check that required values are present without printing them.
 4. Remove access tokens, secret identifiers, and temporary variables.
 5. Invoke a hidden application task with environment inheritance denied and
    only the declared application variables allowed.
 
-Keep provider selectors, private-resource IDs, and secret values in local
-or CI secret configuration. Keep them out of task definitions, tracked files,
-lockfiles, logs, cache keys, and diagnostics.
+Public key names and repository-owned keychain labels can live in `fnox.toml`.
+Keep private selectors, resource IDs, and secret values in local or CI secret
+configuration. Keep them out of task definitions, tracked files, lockfiles,
+logs, cache keys, and diagnostics.
 Let the provider Skill define which immutable ID, collection/project identity,
 key/name, duplicate, and rename checks establish object identity. Do not pass
 secret values through `env KEY=value command`, an evaluated shell string, or
@@ -102,5 +162,5 @@ secret values as test fixtures or print the resulting environment values. Seed
 unrelated sentinel variables and inspect the final application process after
 nested mise configuration has loaded. Verify the allowlist boundary with the
 baseline mise release before running the task with real credentials.
-Keep live secret-bearing tasks out of `check`; CI executes only their
-fake-provider boundary tests.
+Run fake-provider boundary tests in ordinary `check` and CI validation.
+In CI, use real secrets only in the workflow step for the authorized operation.

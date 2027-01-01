@@ -57,7 +57,8 @@ skill for retrieval and credential management.
    - For tasks that need a restricted environment, deny inheritance and
      allowlist the required variables. Use the baseline mise version to test
      the final process after all configuration layers load. For secrets,
-     follow the [credential boundary](references/task-conventions.md#secret-bearing-tasks).
+     see [secrets supplied to tasks](references/task-conventions.md#secrets-supplied-to-tasks)
+     and [isolation within a task](references/task-conventions.md#secret-isolation-within-a-task).
 
 6. **Align local and CI use.**
    - Use the same `mise run` entry points in the README, operating instructions,
