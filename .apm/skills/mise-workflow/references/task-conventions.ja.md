@@ -100,7 +100,8 @@ experimental = true
 ```
 
 CI では `FNOX_PROFILE=ci` で [CI 用の fnox 設定][fnox-profiles] を選ぶ。
-`fnox.ci.toml` には同じキーを `if_missing = "error"` で宣言し、fnox が環境変数から取得するようにする。
+`fnox.ci.toml` は、そこに書いたキーと同名の `fnox.toml` の定義だけを丸ごと置き換える。
+そのキーを `if_missing = "error"` で宣言し、fnox が環境変数から取得するようにする。
 CI の実行ステップで `FNOX_PROFILE` とシークレットの `API_TOKEN` を渡し、`mise run publish` を実行する。
 ローカルと CI で同じファイルタスクの宣言を使う。空の値は操作を始める前にタスクで検出して失敗させる。
 

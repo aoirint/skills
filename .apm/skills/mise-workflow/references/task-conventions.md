@@ -112,7 +112,8 @@ In `.mise/tasks/publish.mts`, declare the required keys in the file header.
 ```
 
 In CI, select the [fnox configuration for the CI profile][fnox-profiles]
-with `FNOX_PROFILE=ci`. In `fnox.ci.toml`, declare the same key with
+with `FNOX_PROFILE=ci`. Each key in `fnox.ci.toml` replaces the entire
+definition of the matching key in `fnox.toml`. Declare the key with
 `if_missing = "error"` so fnox reads it from the environment. Pass
 `FNOX_PROFILE` and `API_TOKEN` from the CI step, then run `mise run publish`.
 Both paths use the file task's grant. Check for an empty value before the
