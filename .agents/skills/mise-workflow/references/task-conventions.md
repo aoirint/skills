@@ -47,6 +47,26 @@ Put shared implementation in `.mise/lib/` and task tests in `.mise/tests/`.
 Check that file tasks are discovered and can run directly on the supported
 platforms. Keep the entry points small and forward arguments as an array.
 
+### pnpm workspace for TypeScript tasks
+
+When using pnpm for TypeScript mise tasks, default to using the existing
+pnpm workspace or creating one at the repository root. Keep `.mise` as a
+workspace member. Create `.mise/package.json` with `"private": true` even
+when the tasks have no npm dependencies. Declare any npm dependencies
+used by the tasks in this manifest and use the workspace root's
+`pnpm-lock.yaml`.
+
+Use the `node-quality-check` template for the root `pnpm-workspace.yaml`,
+including its comments. Preserve existing member patterns and any stricter
+policy settings. Add `.mise` to `packages` if the existing patterns do not
+already include it.
+
+```yaml
+packages:
+  # Manage mise task dependencies with the workspace lockfile.
+  - '.mise'
+```
+
 ## Task execution and dependencies
 
 - Put reusable internal steps in hidden tasks.

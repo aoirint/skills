@@ -42,6 +42,23 @@ mise が管理する Node.js を使う。Node.js を使わない Python プロ�
 共通コードは `.mise/lib/`、タスクのテストは `.mise/tests/` に置く。対応プラットフォームでタスクを
 検出し、そのまま実行できることを確認する。入口を小さく保ち、引数は配列で渡す。
 
+### TypeScript タスク用の pnpm ワークスペース
+
+TypeScript の mise タスクを pnpm で管理する場合は、原則として既存の pnpm ワークスペースを使い、
+なければリポジトリルートに作る。`.mise` はワークスペースのメンバーにする。
+npm 依存がない場合も `.mise/package.json` を作り、`"private": true` を指定する。
+タスクが使う npm 依存はこのマニフェストに宣言し、ワークスペースルートの `pnpm-lock.yaml` を使う。
+
+ルートの `pnpm-workspace.yaml` には `node-quality-check` のテンプレートをコメントごと使う。
+既存のメンバー指定と、テンプレートより厳しいポリシー設定は維持する。
+既存のパターンが `.mise` を含まない場合は、`packages` に追加する。
+
+```yaml
+packages:
+  # Manage mise task dependencies with the workspace lockfile.
+  - '.mise'
+```
+
 ## タスクの実行と依存関係
 
 - 共通の内部処理には非公開タスクを使う。
