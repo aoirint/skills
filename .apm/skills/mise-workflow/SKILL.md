@@ -113,7 +113,8 @@ child-process exposure boundary.
 
 ## Completion Checklist
 
-- mise and managed tools use exact reviewed versions and locked artifacts.
+- CI runs the mise release specified by `min_version`.
+- Managed tools resolve from committed lockfiles.
 - Every supported platform has the required lock metadata and provenance.
 - Secondary ecosystem version files agree with the mise tool contract.
 - `sync`, `format`, `check`, and update tasks have distinct, documented effects.
