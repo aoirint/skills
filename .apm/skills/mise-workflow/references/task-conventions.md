@@ -108,7 +108,7 @@ In `.mise/tasks/publish.mts`, declare the required keys in the file header.
 
 To use the CI secret store with the same task, clear the file task's grant
 in `mise.ci.toml`. Pass the required values through the workflow step's
-environment and use `mise -E ci run publish`.
+environment and use `mise --env ci run publish`.
 Use the same variable names in both paths. Fail before the operation starts
 if any required value is missing or empty.
 

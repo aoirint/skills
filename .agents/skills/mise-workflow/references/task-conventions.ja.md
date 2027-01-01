@@ -97,7 +97,7 @@ experimental = true
 ```
 
 CI で同じタスクを使う場合は、`mise.ci.toml` でファイルタスクの `secrets` を空にする。
-必要な値を CI のシークレットからワークフローの実行ステップに渡し、`mise -E ci run publish` を実行する。
+必要な値を CI のシークレットからワークフローの実行ステップに渡し、`mise --env ci run publish` を実行する。
 ローカルと CI の環境変数名を揃える。必須の値が未設定か空なら、操作を始める前に失敗させる。
 
 ```toml
