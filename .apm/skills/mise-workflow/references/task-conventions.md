@@ -8,16 +8,13 @@ Use these names when the repository has the corresponding operation.
 | --- | --- |
 | `sync` | Install project dependencies from committed package-manager locks. It may update local environments and caches, but not maintained source, configuration, or locks. |
 | `format` | Rewrite maintained source using configured formatters. It must not lint, test, resolve, or update dependencies. |
-| `format-check` | Verify formatting without rewriting files. It may be composed into `check`. |
-| `lint` | Run static style and correctness diagnostics without rewriting source. |
-| `typecheck` | Run the ecosystem type checker without rewriting source or locks. |
+| `lint` | Run static checks, including type checks where applicable. Leave source and locks unchanged. |
 | `test` | Run deterministic behavioral tests and the repository coverage gate. |
 | `dev` | Start the development process for its declared target. |
 | `build` | Produce the ordinary build output from reviewed source and locks. |
-| `package` | Produce and inspect distributable artifacts when packaging is distinct from building. |
-| `check` | Aggregate the repository's required non-mutating validation tasks. It must not invoke `format` or any update task. |
+| `check` | Run `lint` and `test` through one entry point. Use the tasks that apply to the repository. |
 
-`format`, `format-check`, and `check` may depend on `sync` when environment
+`format` and `check` may depend on `sync` when environment
 reproduction is an accepted prerequisite. After that prerequisite, use the
 ecosystem's no-sync execution option when available so each task's own stage has
 only its declared effect. In CI, keep installation and validation visibly
@@ -30,10 +27,9 @@ sync, and product deployment.
 
 ## Public task boundaries
 
-Group operations at the granularity people select them. Use one `check` for
-checks normally run together and give a separate name to a check someone runs
-on its own. Put fixed pass/fail checks from operating instructions into a
-task, then update the operating instructions and CI to use it.
+Group operations at the granularity people select them. Give a separate name
+to a check people run on its own. Put fixed pass/fail checks from operating
+instructions into a task, then update the operating instructions and CI to use it.
 
 Use a short operation name for tasks that act on the workspace. Workspace
 tasks can inspect package boundaries, use a shared lockfile, or operate on
