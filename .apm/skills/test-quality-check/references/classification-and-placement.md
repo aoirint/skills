@@ -8,16 +8,15 @@ doubles. Use these criteria to classify tests and select when to run them.
 | --- | --- | --- |
 | Unit | One cohesive rule or transformation works | In-process code with controlled dependencies |
 | Integration | Components or an adapter cooperate across the boundary being tested | A service and its persistence adapter, or an HTTP client and a controlled HTTP endpoint |
-| Contract | The provider accepts the consumer's requests and meets its response expectations | A versioned interface verified against the provider |
+| Contract | An implementation follows the interface it relies on or exposes | A published API specification or a versioned consumer/provider contract |
 | Database | Migrations, queries, transactions, or constraints work on the target engine | A test-owned database with the relevant schema and data |
 | End-to-end | A complete user journey reaches an observable result | A running application's public UI, API, or CLI through to the outcome |
 | Smoke | A built or installed artifact can perform a critical minimal path | One or more representative checks against the final artifact |
 | Regression | A previously observed failure is detected | The smallest boundary that reproduces it |
 
 An integration test may use doubles for collaborators outside its scope. For
-example, a real HTTP client can send a request to a stub and verify request
-validation and response handling. Verify compatibility with the real provider
-separately when the provider's behavior matters.
+example, exercise a real HTTP client against a stub whose requests and
+responses follow the provider's published API specification.
 
 For an end-to-end test, run the application and the components needed to prove
 the journey. Use the entry point the user actually uses. A browser test that
@@ -25,6 +24,8 @@ exercises an isolated component fits the unit or integration boundary. For a
 user journey that saves and later displays data, use real persistence and verify
 the result after a reload or a separate request. An unrelated email provider
 can return a controlled response during that same journey.
+Use the [dependency design policy](external-dependencies.md) to keep the
+journey self-contained.
 
 Use the database label when the database behavior is the focus. For example,
 run the real migration tool on a test database, then exercise the changed
