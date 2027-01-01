@@ -203,7 +203,10 @@ configured development target.
 
 ## Locked verification
 
-Run from a clean repository root:
+Use this example from a clean standalone project root. For a uv workspace,
+verify the shared lock at its root and synchronize the members the repository's
+validation entry point checks. Use the configured source and test paths for
+those members.
 
 ```shell
 uv lock --check
@@ -214,8 +217,10 @@ uv run --locked mypy src tests
 uv run --locked pytest
 ```
 
-Run `uv build` when the project is an installable distribution. Do not use bare
-`pip install`, globally installed checkers, or unlocked `uv run` as release evidence.
+When a distribution is a current deliverable, follow
+[distribution verification](ci-and-distribution.md#distribution-verification).
+Do not use bare `pip install`, globally installed checkers, or unlocked `uv run`
+as release evidence.
 
 ## Dependency changes
 

@@ -27,7 +27,8 @@ description: >-
 
 1. Read the changed container files and repository guidance. Identify the build targets,
    runtime user, exposed services, mounted paths, environment variables, and expected
-   startup behavior.
+   startup behavior. Use `monorepo-workflow` when deciding how a workspace maps
+   packages to images, shared Dockerfile stages, and Bake groups.
 2. Run the repository's documented container checks. When no project-specific command
    exists, use the Dockerfile frontend's official build checks (`docker buildx build
    --check`) for each changed Dockerfile and `docker compose config` for each changed
@@ -35,7 +36,9 @@ description: >-
    arguments as the affected build contract. Treat hadolint as an optional additive
    check only when the repository intentionally relies on its ShellCheck or package
    policy rules and the selected hadolint parser supports the Dockerfile syntax.
-3. Build the affected image or target with `docker build` or `docker compose build`.
+3. Build the affected image with the repository's documented command. Verify
+   the selected targets when using Bake. For direct Docker or Compose builds,
+   use `docker build` or `docker compose build`.
    Pass only the build arguments and secrets required by the documented build contract;
    never place credentials in image layers, build logs, or committed configuration.
 4. When startup, routing, health checks, or service wiring changes, start the smallest

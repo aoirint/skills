@@ -17,6 +17,8 @@ description: >-
 - Use before committing or publishing a Node.js change.
 - Pair with `test-quality-check` when designing tests, coverage gates, or
   auditing a suite; this Skill retains Node.js and pnpm-specific commands.
+- Use `monorepo-workflow` when deciding pnpm workspace boundaries, shared
+  configuration, or workspace-wide and package-scoped entry points.
 - When the repository uses mise, use `mise-workflow` for mise's version, tool
   pins, lockfile, and task composition. This Skill retains Node.js compatibility,
   pnpm policy, package dependencies, and the commands behind those tasks.
@@ -118,16 +120,16 @@ description: >-
    resolver. Other ecosystem Skills compose the installed local action instead
    of carrying another editable copy.
 
-   The source-check action accepts
-   `package-directory` (default `.`); use it when those
-   files live below the repository root. It reads `.node-version` and `packageManager`
-   from that directory as the runtime and pnpm sources of truth, uses that directory's
-   lockfile for caching by default, and removes only its `node_modules` before returning.
-
-   Set optional `lockfile-path` only when a workspace shares a different repository-
-   relative lockfile. For packages with different Node.js or pnpm versions, use one CI
-   job per package and pass each job's `package-directory` and, when needed,
-   `lockfile-path`; do not try to switch runtimes within one job.
+   In the source-check action, `package-directory` (default `.`) selects both
+   the version-file directory and the lint working directory. Use the workspace
+   root when both are shared there. If the pins are at the workspace root and
+   the check runs in a member, separate root setup and member execution in the
+   workflow. `lockfile-path` supplies the lock path for the resolver and cache
+   key. Verify the frozen install uses the expected workspace lock. For
+   packages with distinct Node.js or pnpm pins, use a job per
+   package with its own version inputs and applicable lockfile. The bundled
+   source-check action removes its action-owned `node_modules` at the selected
+   working directory.
 8. Run the repository's documented type checking, linting, tests, and build commands
    with pnpm. When configuring or reviewing a Vitest coverage gate, use
    [Vitest coverage](references/vitest-coverage.md) with `test-quality-check`.

@@ -61,13 +61,13 @@ and hosted-builder runtime configuration. For a Git submodule theme, run
 
 ### Runtime compatibility
 
-Keep `packageManager` and `.node-version` as the pnpm and Node.js sources of
-truth. Align `engines.node`, CI, and hosted builders. Choose a supported LTS
-runtime from official evidence and validate with `engineStrict` enabled. For
-Cloudflare Pages, confirm the configured build image and use `.node-version` or
+Use `node-quality-check` for exact Node.js and pnpm version sources and verify
+that the builder supports the selected Node.js LTS and pnpm versions. Validate
+with `engineStrict` enabled. For Cloudflare Pages, confirm the configured
+build image and use `.node-version` or
 `NODE_VERSION`; Pages does not infer these contracts from `package.json`. Read
-[`references/hugo-build-contract.md`](references/hugo-build-contract.md) and apply
-`$node-quality-check` before choosing a runtime or build tool version.
+[`references/hugo-build-contract.md`](references/hugo-build-contract.md) before
+choosing a runtime or build tool version.
 
 ### Browser assets
 
@@ -113,20 +113,27 @@ the generated output.
 
 For reusable CI, apply `github-actions-quality-check` and its event-owned
 workflow template contract. For an APM-managed repository, also apply
-`apm-workflow`; the outer Hugo source-check action must run `apm audit --ci`
-and Markdown lint alongside the site checks. Read
+`apm-workflow` and keep `apm audit --ci` and Markdown lint alongside the site
+checks. When the pins and site scripts share a directory and CI uses the
+bundled Node setup, read
 [`assets/github/actions/check-hugo-site/action.yml`](assets/github/actions/check-hugo-site/action.yml),
 copy the Node-owned setup action from `node-quality-check`, and install them
 at `.github/actions/check-hugo-site/action.yml` and
 `.github/actions/setup-node-locked/action.yml`. Do not copy the setup
 implementation into this Skill.
 
+For a site with shared workspace pins and a separate script directory, use the
+[workspace CI guidance](references/hugo-build-contract.md#ci-adoption). In
+mise-managed CI, use the repository's documented `mise run` entry point for
+site validation.
+
 Retire a superseded workflow only after confirming its complete event and lifecycle
 responsibility is duplicated. The composite reads `.node-version` and
 `packageManager`, replays the lockfile, runs `lint` then `build`, and removes
 only the package directory’s `node_modules`.
 
-Preserve `submodules: recursive` in every Hugo checkout.
+When the theme uses a Git submodule, preserve `submodules: recursive` in every
+Hugo checkout.
 
 ### Verification
 

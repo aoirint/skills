@@ -878,7 +878,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:50e77fa4e1e39ce14911397e5cc30c7cae6a6c1591be58082cc0bf0490fb38b8
+  content_hash: sha256:851042d5526f8a20cea2159dd08a1ecfaa822a8a7152b69013dd4fc425aca5b7
 - kind: project-relative
   target: codex
   value: .agents/skills/docker-quality-check/agents/openai.yaml
@@ -1301,7 +1301,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:86f67bcc0f811118b02c9c36aeae3594cefe8fdd45fc2a43d7fbf5a8df31b813
+  content_hash: sha256:88a346ebc52855676eb0f832224cdfc19f789750b511ebd008c9f15c816a3b5e
 - kind: project-relative
   target: codex
   value: .agents/skills/github-actions-quality-check/agents/openai.yaml
@@ -1400,7 +1400,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:351a695ed8e81e33271a4697030f1905776fa6512b271b5693785e48329123c4
+  content_hash: sha256:0de1d430f5aa6c72a97cedf2778ffa86375636f9105137a7f07e81ddd0fe39a1
 - kind: project-relative
   target: codex
   value: .agents/skills/github-workflow
@@ -1535,7 +1535,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:6b36c61ba77b6b469e3ed52cedc162782816c875a035847de48e4f0ee61ea78f
+  content_hash: sha256:2fbb0a9e937c8a0e34a8ef1ac586e8477f7d0e8b3a20981d4c3a077c7b93bc37
 - kind: project-relative
   target: codex
   value: .agents/skills/hugo-quality-check/agents/openai.yaml
@@ -1580,7 +1580,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:1ceb29b22d428be697d1be8d05c3ced4a22de96e5258253958d4f7adad3ef11e
+  content_hash: sha256:dbb777fdf666d0bb8ffadc4c3351491d938161e2e8e071b31b00c1b64310026c
 - kind: project-relative
   target: codex
   value: .agents/skills/hugo-quality-check/scripts/render_markdownlint_config.py
@@ -2012,7 +2012,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:2fdf01c6e2e9ceb1804e587c03b81d39c9fb95d7566484fa6e07d9e045e695b5
+  content_hash: sha256:779d7162e444b5b7100bfff05b041e0fe983e96461bd28ca9bf365c54253ffc8
 - kind: project-relative
   target: codex
   value: .agents/skills/mise-workflow/SKILL.md
@@ -2021,7 +2021,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:ea913071a505a2df2517d36064e0d8c49bb5c1acec29db4a24fe0b42712f0fd5
+  content_hash: sha256:b24224623265d53012ce80b0f84ea95d7cb6003f740dad5758be677ece431db8
 - kind: project-relative
   target: codex
   value: .agents/skills/mise-workflow/agents/openai.yaml
@@ -2120,7 +2120,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:a6b194f555f3ed24f96bc9fa906b91809d417498085cc6c2242af06a7d5aaaaa
+  content_hash: sha256:23f81350e8af389f9662bda6fe2f1edd47e4c1e922236261dcb9f30590cc5900
 - kind: project-relative
   target: codex
   value: .agents/skills/monorepo-workflow/SKILL.md
@@ -2129,7 +2129,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:c181b67e14166a8af6f62bef5ec3fa557b4ed1570e9c5b1dda7b73b1a55d3fe3
+  content_hash: sha256:e117ccde070c6fe098e473a1be4eb31ac2844407f64eb101581ecc1b5ad6fcbb
 - kind: project-relative
   target: codex
   value: .agents/skills/monorepo-workflow/agents/openai.yaml
@@ -2201,7 +2201,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:e77f19c47032e15f00286665ac7cceb4f334683aa9bd24735404eca48c6c8d16
+  content_hash: sha256:c0b04731f6559372ba8247198f092bd868e53627e40410573e4f26767fbd42cc
 - kind: project-relative
   target: codex
   value: .agents/skills/node-quality-check/agents/openai.yaml
@@ -2408,7 +2408,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:f32a4b7f394e73c3d7ed56cd8c525cc679010573d8586776dbb54b1aff1c6491
+  content_hash: sha256:3ff541ec84615782fce8367a9310766bb9af75616c6607340f2723e2b9c71817
 - kind: project-relative
   target: codex
   value: .agents/skills/python-quality-check/agents/openai.yaml
@@ -2453,7 +2453,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:dd55defe261fd16e88e9ef4acf2487ec4c05cca160c153db1a0e6746b3e39b44
+  content_hash: sha256:f538a0853970abad4ebb5fa907d022895da32afca39759d0dcf4ff6e6813c39d
 - kind: project-relative
   target: codex
   value: .agents/skills/python-quality-check/scripts/check_project.py
@@ -3535,7 +3535,7 @@ local_deployed_file_hashes:
   .agents/skills/development-environment-update-workflow/agents/openai.yaml: sha256:82e01ae11a094de4a617550532b4af5605166616a7510f624cec41726c2fbf5c
   .agents/skills/development-environment-update-workflow/references/platform-discovery.md: sha256:745ba8380f934f42a415ebd2284bd94d736b899c3cbe7aa5de7b141555f26d90
   .agents/skills/docker-quality-check/README.md: sha256:912a73d3de06babc6eed1ecdaf275139ae465797083dc5427affb54d00c57bf0
-  .agents/skills/docker-quality-check/SKILL.md: sha256:50e77fa4e1e39ce14911397e5cc30c7cae6a6c1591be58082cc0bf0490fb38b8
+  .agents/skills/docker-quality-check/SKILL.md: sha256:851042d5526f8a20cea2159dd08a1ecfaa822a8a7152b69013dd4fc425aca5b7
   .agents/skills/docker-quality-check/agents/openai.yaml: sha256:56a5f1b83f050b12555bbf85d1fd66c206016b8f939b79370e250b4e661cafd7
   .agents/skills/docker-quality-check/assets/github/actions/check-docker-source/action.yml: sha256:23ef7751f59ea121de75a2237a309a2544f992373bdba75c79ae1a257a83102b
   .agents/skills/docker-quality-check/assets/github/workflows/main.yml: sha256:d18b2a7f7162779fcba2af1e4fc662a58f4a30856d1934482dc9668931b3e409
@@ -3573,7 +3573,7 @@ local_deployed_file_hashes:
   .agents/skills/git-worktree-workflow/SKILL.md: sha256:cb69640580964636669f5f60c0d97a4f1e6c7b20d3466695ffa35ab2efcca450
   .agents/skills/git-worktree-workflow/agents/openai.yaml: sha256:3eb9da73e7a041e77d82f0d5c3a8c67e914575cff8651b71d077db30fe3da99a
   .agents/skills/github-actions-quality-check/README.md: sha256:1ea1084b747315d281dfe92259bc1b1218f0ada5bed1cf556f60081e058760a8
-  .agents/skills/github-actions-quality-check/SKILL.md: sha256:86f67bcc0f811118b02c9c36aeae3594cefe8fdd45fc2a43d7fbf5a8df31b813
+  .agents/skills/github-actions-quality-check/SKILL.md: sha256:88a346ebc52855676eb0f832224cdfc19f789750b511ebd008c9f15c816a3b5e
   .agents/skills/github-actions-quality-check/agents/openai.yaml: sha256:505565c70b7441db1d8c17b5522b7f777acd748be441c55fdcc1f2093e185a5d
   .agents/skills/github-actions-quality-check/assets/github/actions/install-workflow-tools/action.yml: sha256:9a46e0ebabe3d4d2302e75e252a11b4639e88884feb2066665a9bcc099c2b0dd
   .agents/skills/github-actions-quality-check/assets/github/actions/install-workflow-tools/install-workflow-tools.sh: sha256:2ac71bae683da4d0db402a0eb679c598273bc4a03d47e977dc52c16776156615
@@ -3584,7 +3584,7 @@ local_deployed_file_hashes:
   .agents/skills/github-actions-quality-check/references/runner-selection.md: sha256:6e9929a316ba9efbf6171366de0d1a3c976aee73d22c26b2d1ec33017af6f164
   .agents/skills/github-actions-quality-check/references/template-contract.md: sha256:daf97ae3248bcd3e4300199e62369898e4827c9abfa749a7051bac82fd8b79bd
   .agents/skills/github-actions-quality-check/references/validation-and-reporting.md: sha256:29f1928158f2329cc3f0695a083a96469f09447de37c7e62c8451eaa58dbd54b
-  .agents/skills/github-actions-quality-check/references/version-file-releases.md: sha256:351a695ed8e81e33271a4697030f1905776fa6512b271b5693785e48329123c4
+  .agents/skills/github-actions-quality-check/references/version-file-releases.md: sha256:0de1d430f5aa6c72a97cedf2778ffa86375636f9105137a7f07e81ddd0fe39a1
   .agents/skills/github-workflow/README.md: sha256:5d23c667c4b4aedfdad8110690ac0a08cb9f91b91b6e75b8769a12f497324bae
   .agents/skills/github-workflow/SKILL.md: sha256:27ab6a9e3ce9a330084410978b8b77695bd8c1414cbb392f77b90938c62a097b
   .agents/skills/github-workflow/agents/openai.yaml: sha256:1f792d6b510760ad131a4b4d077dfc84da1cdee4c30efc8e47d3e92aac939e6c
@@ -3596,12 +3596,12 @@ local_deployed_file_hashes:
   .agents/skills/gitignore-workflow/SKILL.md: sha256:2ef38f42e418c10e0ba7632e3ba37614df97044dfa8847ad1338e6c4c896c089
   .agents/skills/gitignore-workflow/agents/openai.yaml: sha256:f6a9b176003028588ff4c1d9ee4e23c625892d00b65086bf4b6b26a3f896030d
   .agents/skills/hugo-quality-check/README.md: sha256:23f5c71358d96a859ad1329c09aa505fcd2636c63dd0682c839d7676c510c837
-  .agents/skills/hugo-quality-check/SKILL.md: sha256:6b36c61ba77b6b469e3ed52cedc162782816c875a035847de48e4f0ee61ea78f
+  .agents/skills/hugo-quality-check/SKILL.md: sha256:2fbb0a9e937c8a0e34a8ef1ac586e8477f7d0e8b3a20981d4c3a077c7b93bc37
   .agents/skills/hugo-quality-check/agents/openai.yaml: sha256:d2657904dab491e06f399aa01b1d23014082bb1cbeaa07a69b74b75b749efd91
   .agents/skills/hugo-quality-check/assets/github/actions/check-hugo-site/action.yml: sha256:b82f5542bf076ab3cdb70752246a465199b2d68cc343260aa389e47a532b989c
   .agents/skills/hugo-quality-check/assets/markdownlint-cli2-content.yaml: sha256:6f08d9d37534c90303aaec67418e2b1764e892d45bf954897b73d099a247293a
   .agents/skills/hugo-quality-check/assets/markdownlint-cli2.yaml: sha256:27c1231af6e3b3bcbf3f67c0e19c8723a5f538b52af50c3c23433e81da650168
-  .agents/skills/hugo-quality-check/references/hugo-build-contract.md: sha256:1ceb29b22d428be697d1be8d05c3ced4a22de96e5258253958d4f7adad3ef11e
+  .agents/skills/hugo-quality-check/references/hugo-build-contract.md: sha256:dbb777fdf666d0bb8ffadc4c3351491d938161e2e8e071b31b00c1b64310026c
   .agents/skills/hugo-quality-check/scripts/render_markdownlint_config.py: sha256:c19dfb6d8fb47ff3e5849778b230c828de7b488c0021a5d2a384ce351ac4e965
   .agents/skills/japanese-prose-quality-check/README.md: sha256:d590b2d775ac8cb9f8c114d56bff4c2d2374bf105619aebd4d7c7a480aa3e4a8
   .agents/skills/japanese-prose-quality-check/SKILL.md: sha256:be04f2704dc576be1a81588c25f80cda55ccaaf963a464c4216b88b0f6cdd97f
@@ -3644,8 +3644,8 @@ local_deployed_file_hashes:
   .agents/skills/local-llm-workflow/scripts/test_helpers.py: sha256:184d39fe71eabc66c261294041b2593b62d89e650e625b8e4caaa8eb36be2486
   .agents/skills/mise-workflow/README.ja.md: sha256:850d71b38b93f7e70ddb8a5210574bf04ad24e35feda620154f8b3c871586cd0
   .agents/skills/mise-workflow/README.md: sha256:e6d011fab3843ac986761ce88a2fb268790c00b29cd10f67712b32b50ee86070
-  .agents/skills/mise-workflow/SKILL.ja.md: sha256:2fdf01c6e2e9ceb1804e587c03b81d39c9fb95d7566484fa6e07d9e045e695b5
-  .agents/skills/mise-workflow/SKILL.md: sha256:ea913071a505a2df2517d36064e0d8c49bb5c1acec29db4a24fe0b42712f0fd5
+  .agents/skills/mise-workflow/SKILL.ja.md: sha256:779d7162e444b5b7100bfff05b041e0fe983e96461bd28ca9bf365c54253ffc8
+  .agents/skills/mise-workflow/SKILL.md: sha256:b24224623265d53012ce80b0f84ea95d7cb6003f740dad5758be677ece431db8
   .agents/skills/mise-workflow/agents/openai.yaml: sha256:f34cdf7e923b83842d6833bac07e64def1bf30271a3d8c428ae4df6d42012d4f
   .agents/skills/mise-workflow/references/ci.ja.md: sha256:3a7c6d7c70e2bac48180eaa725baf2fadfc3df5f63478b6aafa92aa251e2f521
   .agents/skills/mise-workflow/references/ci.md: sha256:0c3aa69e5933fa4030d49daf66dc27c16b45f57beb77652adb06fd840650f66e
@@ -3655,15 +3655,15 @@ local_deployed_file_hashes:
   .agents/skills/mise-workflow/references/tool-and-lock-management.md: sha256:02d34e00883518159585efb1b9193f7f99bfeea049a1f00d3626317b3c8500af
   .agents/skills/monorepo-workflow/README.ja.md: sha256:a07a9e651137c50a675abf6c81965f79ae656e1ef728ed1d993b33c20d2c2f1e
   .agents/skills/monorepo-workflow/README.md: sha256:39ae344ee48bf23a59b7d88ae82fc32a8e519506eed7d331bd927c0bba2c3e8f
-  .agents/skills/monorepo-workflow/SKILL.ja.md: sha256:a6b194f555f3ed24f96bc9fa906b91809d417498085cc6c2242af06a7d5aaaaa
-  .agents/skills/monorepo-workflow/SKILL.md: sha256:c181b67e14166a8af6f62bef5ec3fa557b4ed1570e9c5b1dda7b73b1a55d3fe3
+  .agents/skills/monorepo-workflow/SKILL.ja.md: sha256:23f81350e8af389f9662bda6fe2f1edd47e4c1e922236261dcb9f30590cc5900
+  .agents/skills/monorepo-workflow/SKILL.md: sha256:e117ccde070c6fe098e473a1be4eb31ac2844407f64eb101581ecc1b5ad6fcbb
   .agents/skills/monorepo-workflow/agents/openai.yaml: sha256:9ab23e6e63409b5241da8145f3cda88c8abb0769d9cf76033731ff197833265a
   .agents/skills/monorepo-workflow/references/delivery.ja.md: sha256:4a165d7e1f91ae1fc555104c04f4cf1fdfae2b5248e936de51d39c43f1d05524
   .agents/skills/monorepo-workflow/references/delivery.md: sha256:d45abe5fbcc5b4740fa69a410ecb03ad4cc31784320c3fa0c057691430a05ceb
   .agents/skills/monorepo-workflow/references/workspaces.ja.md: sha256:fb126ba7c5395946347da3e818e12d67745985e9ab322d8c6f5230c51cbb9936
   .agents/skills/monorepo-workflow/references/workspaces.md: sha256:8cceca08938aa1a56aa8988e591698425d477e06c8fdb6b60a1c955beeab5f42
   .agents/skills/node-quality-check/README.md: sha256:f87def599866d3cf6d4102a1ca80f28dcb827b51be47803c448e041ae9a125da
-  .agents/skills/node-quality-check/SKILL.md: sha256:e77f19c47032e15f00286665ac7cceb4f334683aa9bd24735404eca48c6c8d16
+  .agents/skills/node-quality-check/SKILL.md: sha256:c0b04731f6559372ba8247198f092bd868e53627e40410573e4f26767fbd42cc
   .agents/skills/node-quality-check/agents/openai.yaml: sha256:81c5bd6e1b0fcb3d228bb7cef8c913a28d0849a02001d71ffd2edbc1f120e9e0
   .agents/skills/node-quality-check/assets/github/actions/check-node-source/action.yml: sha256:e6703f4a71736c67f13c672e1c149afcfcabe7afb17a81b1c21f37b20fe77573
   .agents/skills/node-quality-check/assets/github/actions/setup-node-locked/action.yml: sha256:ee2b2734d0bee089eb570e416e2c02d9c958601a3065156b160b5ef830ef31b9
@@ -3684,12 +3684,12 @@ local_deployed_file_hashes:
   .agents/skills/prose-quality-check/references/status-wording.md: sha256:6b1778b7da38392f493944751d75b2c1659efc307382874baeb2e3083f06db2c
   .agents/skills/prose-quality-check/references/writing-guides.md: sha256:56dd0b84a682205f4a65ec634438c2a933719f99445f4761f79d4c6803f73cb1
   .agents/skills/python-quality-check/README.md: sha256:20a23003a24a8caf2f03dd5a06bed99c81cf93ab53fe5a196c6a67ab59c53b0e
-  .agents/skills/python-quality-check/SKILL.md: sha256:f32a4b7f394e73c3d7ed56cd8c525cc679010573d8586776dbb54b1aff1c6491
+  .agents/skills/python-quality-check/SKILL.md: sha256:3ff541ec84615782fce8367a9310766bb9af75616c6607340f2723e2b9c71817
   .agents/skills/python-quality-check/agents/openai.yaml: sha256:f0b4ad3807e177becec02271314fb32c1ec8d5a7682725ddd4a611a5381084d1
   .agents/skills/python-quality-check/assets/github/actions/setup-python-locked/action.yml: sha256:5722aa8c85e0c180c695778ddf1c199e109782ec054cee85494f90c7e9d4e774
   .agents/skills/python-quality-check/assets/github/actions/setup-python-locked/resolve-python-contract.sh: sha256:35527906567cc9dcc0f3d1850645d67b0d3ef33bfa295c2638b9a2784f3a141e
   .agents/skills/python-quality-check/references/ci-and-distribution.md: sha256:bfd313b057b0a93518f641bbc1b0f0fa8ada41f06fbb075c8315d00225684784
-  .agents/skills/python-quality-check/references/tooling-and-testing.md: sha256:dd55defe261fd16e88e9ef4acf2487ec4c05cca160c153db1a0e6746b3e39b44
+  .agents/skills/python-quality-check/references/tooling-and-testing.md: sha256:f538a0853970abad4ebb5fa907d022895da32afca39759d0dcf4ff6e6813c39d
   .agents/skills/python-quality-check/scripts/check_project.py: sha256:8175b500198399a2ce8b79b4fc8d1902f791d163a0d6dfd35b5ce56b41c5ccc5
   .agents/skills/python-quality-check/scripts/check_project.py.lock: sha256:76042d39ffdbb675188966b4fc41d312b0ec9374a7aa438d4f5e919adcf04c07
   .agents/skills/python-quality-check/scripts/inspect_distribution.py: sha256:86cc60199cf85c6eab39f648c9892963fbfd2ec6d913106119b0eb679eca6849
