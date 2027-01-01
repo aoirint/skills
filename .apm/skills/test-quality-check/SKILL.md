@@ -29,8 +29,9 @@ with `github-actions-quality-check` for workflow security and structure.
   contracts. Add concurrency, compatibility, and recovery cases only when the
   product contract or risk justifies them.
 - Keep tests deterministic, isolated, readable, and cheaper than the defect
-  they prevent. Prefer controlled clocks, randomness, processes, filesystems,
-  and networks over sleeps, retries, or live services.
+  they prevent. Control clocks, randomness, processes, filesystems, and
+  networks. Follow the [dependency design policy](references/external-dependencies.md)
+  to run automated tests in a self-contained test environment.
 - Continuously remove tests whose maintenance cost exceeds their distinct
   behavioral evidence.
 
