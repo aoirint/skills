@@ -20,10 +20,7 @@ ecosystem's no-sync execution option when available so each task's own stage has
 only its declared effect. In CI, keep installation and validation visibly
 separate when their logs or failure ownership differ.
 
-Use a domain verb such as `serve`, `deploy`, `download`, or `backup` for an
-operator action. Do not force unrelated operations into `run`, and avoid a task
-named `install` when readers could confuse tool installation, project dependency
-sync, and product deployment.
+Use a verb that describes the action when naming an operational task.
 
 ## Public task boundaries
 
