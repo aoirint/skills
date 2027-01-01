@@ -2777,7 +2777,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:f8db88a66b9b003bec4adca56ec10741e0ff3dc930e92bed12e04501dcf7f54a
+  content_hash: sha256:f1b9ac97d7614cf4bfb37da9e9eeaca7e19efee26921123bfdfa4385f5150d4d
 - kind: project-relative
   target: codex
   value: .agents/skills/test-quality-check/references/classification-and-placement.md
@@ -2786,7 +2786,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:12d592fc2130daf31752591ad33b49762281ab3349735298ecc69a0fa09bf28d
+  content_hash: sha256:82f0c730276e5482e126495d795e0babfbfa7ad85010e7d0086cae5f3916229d
 - kind: project-relative
   target: codex
   value: .agents/skills/test-quality-check/references/coverage-and-suite-audit.ja.md
@@ -3540,8 +3540,8 @@ local_deployed_file_hashes:
   .agents/skills/test-quality-check/SKILL.ja.md: sha256:bb912c26739662d72a5f16a4bff5dd0d8201833da7d3eb5cf6f818157190b64d
   .agents/skills/test-quality-check/SKILL.md: sha256:4d06fd1995abcfb39a2b460fc6891de238908074021cadedfa1e8881037b72e4
   .agents/skills/test-quality-check/agents/openai.yaml: sha256:f95e08705c6d729bdcc9fd15cb6d61acd885fb253962cfc909f5e9022198a37f
-  .agents/skills/test-quality-check/references/classification-and-placement.ja.md: sha256:f8db88a66b9b003bec4adca56ec10741e0ff3dc930e92bed12e04501dcf7f54a
-  .agents/skills/test-quality-check/references/classification-and-placement.md: sha256:12d592fc2130daf31752591ad33b49762281ab3349735298ecc69a0fa09bf28d
+  .agents/skills/test-quality-check/references/classification-and-placement.ja.md: sha256:f1b9ac97d7614cf4bfb37da9e9eeaca7e19efee26921123bfdfa4385f5150d4d
+  .agents/skills/test-quality-check/references/classification-and-placement.md: sha256:82f0c730276e5482e126495d795e0babfbfa7ad85010e7d0086cae5f3916229d
   .agents/skills/test-quality-check/references/coverage-and-suite-audit.ja.md: sha256:a4c8f7bce98fbe1026be87f6ad41c11ad6a44f863678fbe10b0a3e45015d2354
   .agents/skills/test-quality-check/references/coverage-and-suite-audit.md: sha256:f780e5087e3a03167b452eb0a00833c1685f9343cc7da1956b368d9ddaa7f79e
   .agents/skills/test-quality-check/references/external-dependencies.ja.md: sha256:5aee70cecd58e2f7926cebf85844568653fc2b2a861c44c84472a074aab123ab

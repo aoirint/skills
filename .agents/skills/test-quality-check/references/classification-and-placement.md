@@ -11,8 +11,7 @@ doubles. Use these criteria to classify tests and select when to run them.
 | Contract | An implementation follows the interface it relies on or exposes | A published API specification or a versioned consumer/provider contract | `tests/contract/` |
 | Database | Migrations, queries, transactions, or constraints work on the target engine | A test-owned database with the relevant schema and data | `tests/db/` |
 | End-to-end | A complete user journey reaches an observable result | A running application's public UI, API, or CLI through to the outcome | `tests/e2e/` |
-| Smoke | A built or installed artifact can perform a critical minimal path | One or more representative checks against the final artifact | Reuse the original suite. Use `tests/smoke/` for dedicated cases. |
-| Regression | A previously observed failure is detected | The smallest boundary that reproduces it | Use the suite that covers the boundary where the failure occurred. |
+| Smoke | A built or installed artifact can perform a critical minimal path | One or more representative checks against the final artifact | `tests/smoke/` |
 
 An integration test may use doubles for collaborators outside its scope. For
 example, exercise a real HTTP client against a stub whose requests and
@@ -30,8 +29,11 @@ journey self-contained.
 Use the database label when the database behavior is the focus. For example,
 run the real migration tool on a test database, then exercise the changed
 queries and check the affected constraints or data. Integration and end-to-end
-tests can also use a database. Smoke and regression describe why a case runs.
-A smoke task can select an existing end-to-end case for the critical path.
+tests can also use a database.
+
+A regression test goes in the suite for the behavior it verifies. For example,
+a test that prevents an input validation bug from recurring belongs in
+`tests/unit/` when it exercises only the validation rule.
 
 ## Placement
 
