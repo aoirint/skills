@@ -2057,7 +2057,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:0121cfd3edb3fa7cd5ae2132fb20fd27f17afd76bcc831435d72069c4a785a54
+  content_hash: sha256:7e9fc1b233ccb9267e2d649b5bd67d8e32a16d8d44af38087e7a0de7226ae0fd
 - kind: project-relative
   target: codex
   value: .agents/skills/mise-workflow/references/task-conventions.md
@@ -2066,7 +2066,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:d209638f82f06f1c7ee7c0b5f5ac922eeae67d7820335cecc0c38c8d2b0ea2b4
+  content_hash: sha256:0ff188a3ac576ff35cabbea394ce792f0338578ad934c0cf0cfb6cb00d405566
 - kind: project-relative
   target: codex
   value: .agents/skills/mise-workflow/references/tool-and-lock-management.ja.md
@@ -3529,8 +3529,8 @@ local_deployed_file_hashes:
   .agents/skills/mise-workflow/agents/openai.yaml: sha256:f34cdf7e923b83842d6833bac07e64def1bf30271a3d8c428ae4df6d42012d4f
   .agents/skills/mise-workflow/references/ci.ja.md: sha256:41759c87677aa67a574f46ed0d6e473f0b6a6b840438f1c5714a29ba5e6234c0
   .agents/skills/mise-workflow/references/ci.md: sha256:0d64373a364a82940f5f76af7eed7f82cd3657e6f3a5d8bfe86948887caf36b5
-  .agents/skills/mise-workflow/references/task-conventions.ja.md: sha256:0121cfd3edb3fa7cd5ae2132fb20fd27f17afd76bcc831435d72069c4a785a54
-  .agents/skills/mise-workflow/references/task-conventions.md: sha256:d209638f82f06f1c7ee7c0b5f5ac922eeae67d7820335cecc0c38c8d2b0ea2b4
+  .agents/skills/mise-workflow/references/task-conventions.ja.md: sha256:7e9fc1b233ccb9267e2d649b5bd67d8e32a16d8d44af38087e7a0de7226ae0fd
+  .agents/skills/mise-workflow/references/task-conventions.md: sha256:0ff188a3ac576ff35cabbea394ce792f0338578ad934c0cf0cfb6cb00d405566
   .agents/skills/mise-workflow/references/tool-and-lock-management.ja.md: sha256:3966f7c1ef1c5150d11ed7378c930fa70daed9b1da1f9d44a98372c1888c6b7a
   .agents/skills/mise-workflow/references/tool-and-lock-management.md: sha256:02d34e00883518159585efb1b9193f7f99bfeea049a1f00d3626317b3c8500af
   .agents/skills/node-quality-check/README.md: sha256:f87def599866d3cf6d4102a1ca80f28dcb827b51be47803c448e041ae9a125da

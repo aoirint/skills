@@ -67,6 +67,9 @@ mise が管理する Node.js を使う。Node.js を使わない Python プロ�
 `mise.lock` で固定する。`fnox.toml` にはリポジトリ固有の `service` とキーリングの項目名を書く。
 `env = "exec"` を使うと、fnox のシェル連携では自動注入せず、mise のタスクには渡せる。
 
+Linux では D-Bus 経由の Secret Service、Windows では資格情報マネージャー、macOS ではキーチェーンを使う。
+利用できない場合は、ローカルでの実行に必要な準備を示す。
+
 ```toml
 env = "exec"
 
@@ -79,7 +82,7 @@ API_TOKEN = { provider = "keychain", value = "API_TOKEN" }
 ```
 
 `mise.toml` で [mise と fnox の連携][mise-fnox] を設定する。
-タスクへの受け渡しには mise 2026.10.4 以降と fnox 1.39.0 以降が必要。
+タスクへの受け渡しには、mise 2026.10.4 以降、fnox 1.39.0 以降、`[settings].experimental = true` が必要。
 
 ```toml
 [settings]
@@ -104,9 +107,6 @@ CI で同じタスクを使う場合は、`mise.ci.toml` でファイルタス�
 [tasks.publish]
 secrets = []
 ```
-
-WSL を含む Linux では、D-Bus 経由で利用できる Secret Service が必要。
-キーリングが利用できない場合は、ローカルでの実行に必要な準備を示す。
 
 [mise-fnox]: https://github.com/jdx/mise/blob/28b789153d9376cae51787e5f281d86d24bcfe8a/docs/environments/secrets/fnox.md
 [fnox-keychain]: https://github.com/jdx/fnox/blob/62e51a47c0febc8a2df721f3d3ae140930b931cc/docs/providers/keychain.md

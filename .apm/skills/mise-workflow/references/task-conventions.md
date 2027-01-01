@@ -77,6 +77,10 @@ repository-specific `service` and record references by key name.
 `env = "exec"` keeps these values out of fnox shell integration and makes
 them available for a mise task grant.
 
+Use Secret Service over D-Bus on Linux, Credential Manager on Windows, or
+Keychain on macOS. If the store is unavailable, report the setup needed
+to run the local task.
+
 ```toml
 env = "exec"
 
@@ -89,7 +93,8 @@ API_TOKEN = { provider = "keychain", value = "API_TOKEN" }
 ```
 
 Configure [mise's fnox integration][mise-fnox] in `mise.toml`. Task grants
-require mise 2026.10.4 or later and fnox 1.39.0 or later.
+require mise 2026.10.4 or later, fnox 1.39.0 or later, and
+`[settings].experimental = true`.
 
 ```toml
 [settings]
@@ -116,10 +121,6 @@ if any required value is missing or empty.
 [tasks.publish]
 secrets = []
 ```
-
-Linux, including WSL, needs a Secret Service reachable over D-Bus for the
-local keychain. When it is unavailable, report the setup required to run
-the local task.
 
 [mise-fnox]: https://github.com/jdx/mise/blob/28b789153d9376cae51787e5f281d86d24bcfe8a/docs/environments/secrets/fnox.md
 [fnox-keychain]: https://github.com/jdx/fnox/blob/62e51a47c0febc8a2df721f3d3ae140930b931cc/docs/providers/keychain.md
