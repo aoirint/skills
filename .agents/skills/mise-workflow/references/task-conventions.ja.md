@@ -43,8 +43,8 @@ CI ではログや失敗時の対応責任が異なるなら、インストー�
 
 ## テストの入口
 
-既定のテスト群には `test` を使う。普段から単独で実行するテスト群には、`test:unit`、`test:integration`、
-`test:db`、`test:e2e` のようなタスクを用意する。パッケージ単位では、`web:test:e2e` のように
+既定のテスト群には `test` を使う。単独で実行するテスト群には、`test:unit`、`test:integration`、
+`test:contract`、`test:db`、`test:e2e`、`test:smoke` のようなタスクを用意する。パッケージ単位では、`web:test:e2e` のように
 同じ操作と種類を使う。
 
 `test` に含めるテスト群は、リポジトリが再現できる環境で決める。起動中のアプリ、DB、資格情報が

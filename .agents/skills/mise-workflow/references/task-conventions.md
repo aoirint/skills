@@ -53,8 +53,8 @@ established names.
 ## Test entry points
 
 Use `test` for the default test suite. Expose a task such as `test:unit`,
-`test:integration`, `test:db`, or `test:e2e` when contributors run that suite
-independently. Use the same operation and suffix for a package-specific
+`test:integration`, `test:contract`, `test:db`, `test:e2e`, or `test:smoke`
+when contributors run that suite independently. Use the same operation and suffix for a package-specific
 suite, such as `web:test:e2e`.
 
 Choose which suites `test` includes based on the environment the repository
