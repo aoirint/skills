@@ -2174,7 +2174,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:679f6572f64824db88ca84ee054d1898bb33d06d515d506b4e3102ae9d7d18c8
+  content_hash: sha256:c04315971dc3d3ce5e027d9ae8ef3b168653d553f2468d88502d8c14ab1047cd
 - kind: project-relative
   target: codex
   value: .agents/skills/node-quality-check/scripts/test_resolve_node_contract.sh
@@ -3561,7 +3561,7 @@ local_deployed_file_hashes:
   .agents/skills/node-quality-check/assets/github/actions/setup-node-locked/resolve-node-contract.sh: sha256:f26633b24172eb3708143804badcf0537569c9db591755cbf0ac4419285f2d27
   .agents/skills/node-quality-check/assets/pnpm-workspace.yaml: sha256:9a6749f0b56831b6acf904450a0fd24b90cd20c1d1c614fadbb93ee9c27c18ef
   .agents/skills/node-quality-check/references/execution-versions.md: sha256:0ab95a260969c91fe715ed0e3bff2528c8c2f5f8f27036ae4b9fbc5e933ba66b
-  .agents/skills/node-quality-check/references/vitest-coverage.md: sha256:679f6572f64824db88ca84ee054d1898bb33d06d515d506b4e3102ae9d7d18c8
+  .agents/skills/node-quality-check/references/vitest-coverage.md: sha256:c04315971dc3d3ce5e027d9ae8ef3b168653d553f2468d88502d8c14ab1047cd
   .agents/skills/node-quality-check/scripts/test_resolve_node_contract.sh: sha256:87b48e1444c2d78ab0f2c02057976879fa61ebc3ec9025fb2aaa6f21154a2748
   .agents/skills/prose-quality-check/README.md: sha256:a799be9d0af50e20a0862b251ddd40fb1e0c34265e16584ac7bd99433bac41e2
   .agents/skills/prose-quality-check/SKILL.ja.md: sha256:199ca0c4746bed241d3ae4d6603f7b8a578d9c1b558ea65fecc37c8707e8fc1e
