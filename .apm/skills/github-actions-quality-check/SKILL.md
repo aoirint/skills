@@ -45,6 +45,9 @@ repository and its ecosystem Skill do not establish.
      action or reusable workflow, release scripts, the expected check contexts
      supplied by repository policy, and the ecosystem's local validation
      contract.
+   - When deciding workspace-wide or package-scoped jobs, use `monorepo-workflow`
+     to establish the operation scope and which outputs belong in a shared build
+     or release. Use the workflow rules here for execution and trust boundaries.
    - Record each event, job name, runner, `needs` edge, permission, concurrency
      rule, external `uses:`, download, secret, cache, artifact, and publication
      side effect.

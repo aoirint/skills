@@ -44,6 +44,8 @@ skill for retrieval and credential management.
      `minimum_release_age = "7d"` in `[settings]`. Generate and commit
      `mise.lock` for every supported platform, then install from that lock.
 4. **Define the task interface.**
+   - For a pnpm or uv workspace, use `monorepo-workflow` when deciding package
+     boundaries, shared settings, or which operations span packages.
    - Read [task conventions](references/task-conventions.md). Use file tasks
      under `.mise/tasks/` and give each public task a distinct use.
    - Put deterministic checks from operating instructions into the relevant

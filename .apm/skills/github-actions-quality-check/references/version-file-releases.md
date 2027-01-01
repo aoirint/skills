@@ -22,8 +22,8 @@ from tag-push, GitHub Release event, manual-dispatch, and external release-manag
 ## Read-only release plan
 
 1. Parse one canonical version from `VERSION`. By default, accept one bare stable or
-   prerelease value matching
-   `^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$`, with only one optional trailing newline.
+   prerelease [SemVer](https://semver.org/), with only one optional trailing newline.
+   Validate numeric components and prerelease identifiers with the SemVer grammar.
    Reject a `v` prefix, leading or embedded whitespace, extra lines, and build metadata.
    Use a different SemVer subset only when repository evidence requires it; document and test
    that canonicalization contract.

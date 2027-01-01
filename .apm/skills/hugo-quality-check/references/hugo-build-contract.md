@@ -4,9 +4,8 @@ Use this reference after identifying a pnpm-managed Hugo site.
 
 ## Runtime and builder
 
-- Treat `.node-version` and `packageManager` as the committed Node.js and pnpm
-  contracts. Keep `engines.node` compatible with them and validate with
-  `engineStrict` enabled.
+- Use `node-quality-check` to align the exact Node.js and pnpm pins with
+  `engines.node` and to apply the `engineStrict` policy.
 - Inspect the hosted builder rather than assuming its runner default. Cloudflare
   Pages supports `.node-version` and `NODE_VERSION`, but does not infer Node.js or
   package-manager versions from `package.json`. Use an officially supported LTS
@@ -61,6 +60,7 @@ Use this reference after identifying a pnpm-managed Hugo site.
 Before copying the bundled entry workflows from
 `github-actions-quality-check`, ensure the project has a `.node-version`,
 `packageManager`, `pnpm-lock.yaml`, `lint` script, and `build` script. Keep a
-submodule checkout only when the configured theme uses one. Pass
-`package-directory` and optional `lockfile-path` to the composite action for a
-package below the repository root or a shared lockfile.
+submodule checkout only when the configured theme uses one. If the site is a
+workspace member, use `monorepo-workflow` to identify the shared lock root, site
+working directory, and publish output. Use the Node setup contract to separate
+root setup from site execution when the version pins and scripts live apart.

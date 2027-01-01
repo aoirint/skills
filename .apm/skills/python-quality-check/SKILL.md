@@ -44,6 +44,8 @@ coverage policy, and overengineering audits. When the repository uses mise,
 use `mise-workflow` for mise's own version, managed tool pins, `mise.lock`, and
 task composition; this Skill continues to own Python compatibility and the uv,
 Ruff, mypy, pytest, coverage, and distribution commands behind those tasks.
+Use `monorepo-workflow` when deciding uv workspace boundaries, shared
+configuration, or workspace-wide and package-scoped entry points.
 
 This Skill owns the Python-specific baseline. Framework Skills should add only
 their framework contracts and should not redefine weaker uv, Ruff, typing,
@@ -54,7 +56,9 @@ testing, coverage, or distribution rules.
 - Use PEP 621 metadata, a real build backend, and a `src/` package layout for an
   installable project. Do not use `pythonpath = ["src"]` to disguise a package
   that cannot be installed.
-- Commit `pyproject.toml`, `.python-version`, and `uv.lock`. For a new
+- Commit `pyproject.toml`, `.python-version`, and `uv.lock` at their owning
+  scope. In a uv workspace, keep `uv.lock` at the workspace root and each
+  member's metadata in its `pyproject.toml`. For a new
   application, select the newest stable Python minor supported by every direct
   runtime and build dependency; require a documented compatibility reason for
   an older minor. Pin one development minor unless a documented library matrix
@@ -84,10 +88,14 @@ testing, coverage, or distribution rules.
      alone does not establish that requirement. Keep an existing distribution
      obligation and its verification gates in scope.
    - Mark unavailable facts `blocked`; do not copy values from another project.
-   - Run
+   - For a standalone project whose repository root owns its metadata, lock,
+     and source layout, run
      `uv run --no-config --locked --script <skill-root>/scripts/check_project.py <repository-root>`
-     for the deterministic mechanical floor. Review every finding semantically;
-     a pass does not establish behavior, artifact correctness, or release readiness.
+     for the deterministic mechanical floor. For a workspace with split roots,
+     verify shared configuration and the lock at the workspace root, then verify
+     metadata, source layout, and distribution applicability for the relevant
+     members. Report the single-root checker's scope limitation and run the
+     documented locked quality gates for those members. Review findings in context.
 2. Align project and dependency metadata.
    - Read [tooling-and-testing.md](references/tooling-and-testing.md) before
      editing Python metadata, Ruff, mypy, pytest, coverage, or test layout.
@@ -95,7 +103,8 @@ testing, coverage, or distribution rules.
      group. Verify the newest stable compatible Python minor and newest
      cooldown-eligible uv release instead of copying an older peer value.
      Update only intended packages, inspect the full lock delta, then replay
-     with `uv lock --check` and `uv sync --locked --all-groups`.
+     with `uv lock --check` and `uv sync --locked --all-groups`. In a workspace,
+     select the members required by the validation gate for synchronization.
 3. Align source and API quality.
    - Keep entry points thin, package imports explicit, and external effects
      behind typed boundaries.
@@ -112,10 +121,12 @@ testing, coverage, or distribution rules.
 5. Align CI and distribution.
    - Read [ci-and-distribution.md](references/ci-and-distribution.md) before
      changing workflows, build metadata, wheels, sdists, executables, or releases.
-   - Use this Skill's `assets/github/actions/setup-python-locked` as the single
-     shared implementation for committed Python/uv resolution, cache setup,
-     lock verification, and synchronization. Domain Skills may compose the
-     installed local action but must not carry another editable copy.
+   - In mise-managed projects, follow `mise-workflow` for tool setup and the
+     shared validation entry point. For the bundled Python setup, reuse
+     `assets/github/actions/setup-python-locked` for version resolution, cache
+     setup, lock verification, and root synchronization. A workspace check must
+     also synchronize the selected members. Compose the installed action when
+     reusing that setup across domain Skills.
    - Re-run the complete locked validation on pull requests and on the exact
      protected integration-branch commit.
    - When a distribution is a current deliverable, follow the complete
@@ -124,18 +135,9 @@ testing, coverage, or distribution rules.
      archive paths, metadata, entry points, contents, permissions, licenses,
      and absence of secrets, caches, tests, and unrelated development files.
 6. Verify and report.
-   - Run the repository-documented commands, using this default floor when no
-     stronger local command exists:
-
-     ```shell
-     uv lock --check
-     uv sync --locked --all-groups
-     uv run --locked ruff check .
-     uv run --locked ruff format --check .
-     uv run --locked mypy src tests
-     uv run --locked pytest
-     ```
-
+   - Run the repository-documented commands, with the
+     [locked verification baseline](references/tooling-and-testing.md#locked-verification)
+     as the default when no stronger local command exists.
    - Add `uv build`, safe archive inspection with
      `scripts/inspect_distribution.py`, and clean-environment install/import
      checks when distributions are current deliverables. For a local application

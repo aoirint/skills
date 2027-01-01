@@ -13,15 +13,13 @@ description: >-
    Keep direct dependencies with the member that consumes them. Use the
    existing pnpm or uv workspace and its root lock for its members. Apply
    `node-quality-check` or `python-quality-check` for ecosystem policy.
-2. **Name operations by their scope.** Default to mise as the task runner and
-   apply `mise-workflow`. Use the same public `mise run` entry points in
-   contributor instructions, operations, and CI. Give workspace operations and
-   workflows that intentionally span package boundaries unqualified names.
-   Name operations that start from one package `<package>:<operation>` using
-   the manifest-derived prefix. A package task keeps its scope when it builds
-   a dependency as a prerequisite. Add public names for independently used
-   operations. Read [workspace layouts and examples](references/workspaces.md)
-   to choose names for a single app, a primary app, or multiple apps.
+2. **Choose the scope of each operation.** Default to mise as the task runner.
+   Use `mise-workflow` for task names and shared `mise run` entry points across
+   contributor instructions, operations, and CI. Distinguish operations that
+   intentionally span packages from operations that start at one package.
+   A package task keeps its scope when it builds a dependency as a prerequisite.
+   Apply [workspace layouts and examples](references/workspaces.md) to a single
+   app, a primary app, or multiple apps.
 3. **Put shared rules at the root.** Keep common type checking, linting,
    formatting, and test configuration at the workspace root. Use member
    settings for runtime or framework differences and inherit the shared rules
@@ -48,8 +46,7 @@ description: >-
    - Keep the developer `CHANGELOG.md` at the root for coordinated releases.
      Use `changelog-workflow` for the canonical history and
      `release-note-workflow` for each publication channel's notes.
-   - Start with a root `AGENTS.md`. Add member instructions only where
-     scope-specific rules are needed, using `agents-md-workflow`.
+   - Use `agents-md-workflow` to place shared and member-specific instructions.
    - When using APM, keep repository-wide skill declarations and their lock at
      the root. Follow `apm-workflow` for ownership, frozen deployment, and
      notices. Use the root `THIRD_PARTY_NOTICES.md` to record applicable
