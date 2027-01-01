@@ -2111,7 +2111,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:fc8b1412ebd95b2061bff4f001b3403b07060936522b288a18e73c1e9643e60d
+  content_hash: sha256:e77f19c47032e15f00286665ac7cceb4f334683aa9bd24735404eca48c6c8d16
 - kind: project-relative
   target: codex
   value: .agents/skills/node-quality-check/agents/openai.yaml
@@ -2157,6 +2157,24 @@ deployments:
   - .
   active_owner: .
   content_hash: sha256:9a6749f0b56831b6acf904450a0fd24b90cd20c1d1c614fadbb93ee9c27c18ef
+- kind: project-relative
+  target: codex
+  value: .agents/skills/node-quality-check/references/execution-versions.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:0ab95a260969c91fe715ed0e3bff2528c8c2f5f8f27036ae4b9fbc5e933ba66b
+- kind: project-relative
+  target: codex
+  value: .agents/skills/node-quality-check/references/vitest-coverage.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:679f6572f64824db88ca84ee054d1898bb33d06d515d506b4e3102ae9d7d18c8
 - kind: project-relative
   target: codex
   value: .agents/skills/node-quality-check/scripts/test_resolve_node_contract.sh
@@ -3237,6 +3255,8 @@ local_deployed_files:
 - .agents/skills/node-quality-check/assets/github/actions/setup-node-locked/action.yml
 - .agents/skills/node-quality-check/assets/github/actions/setup-node-locked/resolve-node-contract.sh
 - .agents/skills/node-quality-check/assets/pnpm-workspace.yaml
+- .agents/skills/node-quality-check/references/execution-versions.md
+- .agents/skills/node-quality-check/references/vitest-coverage.md
 - .agents/skills/node-quality-check/scripts/test_resolve_node_contract.sh
 - .agents/skills/prose-quality-check
 - .agents/skills/prose-quality-check/README.md
@@ -3534,12 +3554,14 @@ local_deployed_file_hashes:
   .agents/skills/mise-workflow/references/tool-and-lock-management.ja.md: sha256:3966f7c1ef1c5150d11ed7378c930fa70daed9b1da1f9d44a98372c1888c6b7a
   .agents/skills/mise-workflow/references/tool-and-lock-management.md: sha256:02d34e00883518159585efb1b9193f7f99bfeea049a1f00d3626317b3c8500af
   .agents/skills/node-quality-check/README.md: sha256:f87def599866d3cf6d4102a1ca80f28dcb827b51be47803c448e041ae9a125da
-  .agents/skills/node-quality-check/SKILL.md: sha256:fc8b1412ebd95b2061bff4f001b3403b07060936522b288a18e73c1e9643e60d
+  .agents/skills/node-quality-check/SKILL.md: sha256:e77f19c47032e15f00286665ac7cceb4f334683aa9bd24735404eca48c6c8d16
   .agents/skills/node-quality-check/agents/openai.yaml: sha256:81c5bd6e1b0fcb3d228bb7cef8c913a28d0849a02001d71ffd2edbc1f120e9e0
   .agents/skills/node-quality-check/assets/github/actions/check-node-source/action.yml: sha256:e6703f4a71736c67f13c672e1c149afcfcabe7afb17a81b1c21f37b20fe77573
   .agents/skills/node-quality-check/assets/github/actions/setup-node-locked/action.yml: sha256:ee2b2734d0bee089eb570e416e2c02d9c958601a3065156b160b5ef830ef31b9
   .agents/skills/node-quality-check/assets/github/actions/setup-node-locked/resolve-node-contract.sh: sha256:f26633b24172eb3708143804badcf0537569c9db591755cbf0ac4419285f2d27
   .agents/skills/node-quality-check/assets/pnpm-workspace.yaml: sha256:9a6749f0b56831b6acf904450a0fd24b90cd20c1d1c614fadbb93ee9c27c18ef
+  .agents/skills/node-quality-check/references/execution-versions.md: sha256:0ab95a260969c91fe715ed0e3bff2528c8c2f5f8f27036ae4b9fbc5e933ba66b
+  .agents/skills/node-quality-check/references/vitest-coverage.md: sha256:679f6572f64824db88ca84ee054d1898bb33d06d515d506b4e3102ae9d7d18c8
   .agents/skills/node-quality-check/scripts/test_resolve_node_contract.sh: sha256:87b48e1444c2d78ab0f2c02057976879fa61ebc3ec9025fb2aaa6f21154a2748
   .agents/skills/prose-quality-check/README.md: sha256:a799be9d0af50e20a0862b251ddd40fb1e0c34265e16584ac7bd99433bac41e2
   .agents/skills/prose-quality-check/SKILL.ja.md: sha256:199ca0c4746bed241d3ae4d6603f7b8a578d9c1b558ea65fecc37c8707e8fc1e
