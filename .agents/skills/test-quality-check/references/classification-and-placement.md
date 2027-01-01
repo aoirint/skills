@@ -1,23 +1,52 @@
 # Classification and placement
 
-Classify a test by the boundary it actually crosses and the evidence it returns.
-The labels guide ownership and execution; they are not mandatory layers or a
-fixed pipeline order.
+Choose the smallest boundary that can prove the intended behavior. Record the
+entry point, the observable outcome, and any dependencies replaced by test
+doubles. Use these criteria to classify tests and select when to run them.
 
 | Class | Evidence | Typical boundary |
 | --- | --- | --- |
-| Unit | One cohesive policy or transformation | In-process, controlled collaborators |
-| Integration | Components cooperate through a real adapter | Database, filesystem, process, framework |
-| Contract | Two sides agree on a versioned interface | Schema, protocol, provider/consumer boundary |
-| End-to-end | A user journey works through deployed-like boundaries | Application entry point to observable result |
-| Smoke | A built or installed artifact can perform a critical minimal path | Final package, image, executable, or service |
-| Regression | A previously observed failure cannot recur | Use the smallest class that reproduces it |
+| Unit | One cohesive rule or transformation works | In-process code with controlled dependencies |
+| Integration | Components or an adapter cooperate across the boundary being tested | A service and its persistence adapter, or an HTTP client and a controlled HTTP endpoint |
+| Contract | The provider accepts the consumer's requests and meets its response expectations | A versioned interface verified against the provider |
+| Database | Migrations, queries, transactions, or constraints work on the target engine | A test-owned database with the relevant schema and data |
+| End-to-end | A complete user journey reaches an observable result | A running application's public UI, API, or CLI through to the outcome |
+| Smoke | A built or installed artifact can perform a critical minimal path | One or more representative checks against the final artifact |
+| Regression | A previously observed failure is detected | The smallest boundary that reproduces it |
 
-Do not create every class for every feature. Choose the cheapest stable level
-that can observe the contract without reimplementing it. Split jobs when cost,
-permissions, runner, credentials, artifact lineage, or failure ownership differ;
-do not split merely to match a taxonomy.
+An integration test may use doubles for collaborators outside its scope. For
+example, a real HTTP client can send a request to a stub and verify request
+validation and response handling. Verify compatibility with the real provider
+separately when the provider's behavior matters.
 
-Checks such as lint, formatting, type analysis, schema validation, and build
-validation are valuable but are not behavior tests. Report them separately so
-they do not substitute for test or coverage evidence.
+For an end-to-end test, run the application and the components needed to prove
+the journey. Use the entry point the user actually uses. A browser test that
+exercises an isolated component fits the unit or integration boundary. For a
+user journey that saves and later displays data, use real persistence and verify
+the result after a reload or a separate request. An unrelated email provider
+can return a controlled response during that same journey.
+
+Use the database label when the database behavior is the focus. For example,
+run the real migration tool on a test database, then exercise the changed
+queries and check the affected constraints or data. Integration and end-to-end
+tests can also use a database. Smoke and regression describe why a case runs.
+A smoke task can select an existing end-to-end case for the critical path.
+
+## Placement
+
+Use a plural `tests/` directory for suites that live outside production source.
+Create directories for the suites the project runs independently, such as
+`tests/unit/`, `tests/integration/`, `tests/db/`, and `tests/e2e/`. This
+directory convention also applies to TypeScript suites whose filenames end
+in `.test.mts`. Preserve framework-required placement and keep the filename
+suffix separate from the suite directory name.
+
+In a workspace, keep package-owned tests under the package root, such as
+`packages/web/tests/integration/`. Keep tests whose scope crosses package
+boundaries at the workspace level, such as `tests/e2e/`. Use the smallest
+suite that provides the evidence and select shared cases once per required
+environment. Split jobs when cost, permissions, runner, credentials, artifact
+lineage, or failure ownership differ.
+
+Report lint, formatting, type analysis, schema validation, and build validation
+separately from behavioral test and coverage results.
