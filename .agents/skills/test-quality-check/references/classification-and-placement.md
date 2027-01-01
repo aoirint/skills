@@ -4,15 +4,15 @@ Choose the smallest boundary that can prove the intended behavior. Record the
 entry point, the observable outcome, and any dependencies replaced by test
 doubles. Use these criteria to classify tests and select when to run them.
 
-| Class | Evidence | Typical boundary |
-| --- | --- | --- |
-| Unit | One cohesive rule or transformation works | In-process code with controlled dependencies |
-| Integration | Components or an adapter cooperate across the boundary being tested | A service and its persistence adapter, or an HTTP client and a controlled HTTP endpoint |
-| Contract | An implementation follows the interface it relies on or exposes | A published API specification or a versioned consumer/provider contract |
-| Database | Migrations, queries, transactions, or constraints work on the target engine | A test-owned database with the relevant schema and data |
-| End-to-end | A complete user journey reaches an observable result | A running application's public UI, API, or CLI through to the outcome |
-| Smoke | A built or installed artifact can perform a critical minimal path | One or more representative checks against the final artifact |
-| Regression | A previously observed failure is detected | The smallest boundary that reproduces it |
+| Class | Evidence | Typical boundary | Default placement |
+| --- | --- | --- | --- |
+| Unit | One cohesive rule or transformation works | In-process code with controlled dependencies | `tests/unit/` |
+| Integration | Components or an adapter cooperate across the boundary being tested | A service and its persistence adapter, or an HTTP client and a controlled HTTP endpoint | `tests/integration/` |
+| Contract | An implementation follows the interface it relies on or exposes | A published API specification or a versioned consumer/provider contract | `tests/contract/` |
+| Database | Migrations, queries, transactions, or constraints work on the target engine | A test-owned database with the relevant schema and data | `tests/db/` |
+| End-to-end | A complete user journey reaches an observable result | A running application's public UI, API, or CLI through to the outcome | `tests/e2e/` |
+| Smoke | A built or installed artifact can perform a critical minimal path | One or more representative checks against the final artifact | Reuse the original suite. Use `tests/smoke/` for dedicated cases. |
+| Regression | A previously observed failure is detected | The smallest boundary that reproduces it | Use the suite that covers the boundary where the failure occurred. |
 
 An integration test may use doubles for collaborators outside its scope. For
 example, exercise a real HTTP client against a stub whose requests and
@@ -35,12 +35,10 @@ A smoke task can select an existing end-to-end case for the critical path.
 
 ## Placement
 
-Use a plural `tests/` directory for suites that live outside production source.
-Create directories for the suites the project runs independently, such as
-`tests/unit/`, `tests/integration/`, `tests/db/`, and `tests/e2e/`. This
-directory convention also applies to TypeScript suites whose filenames end
-in `.test.mts`. Preserve framework-required placement and keep the filename
-suffix separate from the suite directory name.
+Use the plural `tests/` directory for suites that live outside production source.
+Use the placements in the table when the project has the corresponding suites.
+The convention also applies to TypeScript filenames ending in `.test.mts`.
+Preserve framework-required placement.
 
 In a workspace, keep package-owned tests under the package root, such as
 `packages/web/tests/integration/`. Keep tests whose scope crosses package
