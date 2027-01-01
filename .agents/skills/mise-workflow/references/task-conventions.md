@@ -14,11 +14,9 @@ Use these names when the repository has the corresponding operation.
 | `build` | Produce build output. |
 | `check` | Run `lint` and `test`. |
 
-`format` and `check` may depend on `sync` when environment
-reproduction is an accepted prerequisite. After that prerequisite, use the
-ecosystem's no-sync execution option when available so each task's own stage has
-only its declared effect. In CI, keep installation and validation visibly
-separate when their logs or failure ownership differ.
+After installing dependencies, use the ecosystem's no-sync option when available.
+In CI, keep installation and validation separate when their logs or failure
+ownership differ.
 
 Use a verb that describes the action when naming an operational task.
 
