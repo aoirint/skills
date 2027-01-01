@@ -8,7 +8,7 @@ Use these names when the repository has the corresponding operation.
 | --- | --- |
 | `sync` | Install project dependencies from package-manager locks. |
 | `format` | Format source files. |
-| `lint` | Run static checks, including type checks where applicable. |
+| `lint` | Run static checks such as linters, formatting checks, and type checks. |
 | `test` | Run tests and check coverage. |
 | `dev` | Start the development process. |
 | `build` | Produce build output. |
