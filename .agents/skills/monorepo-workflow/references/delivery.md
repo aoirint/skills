@@ -75,9 +75,12 @@ target "worker" {
   | `2.4.0-rc.3` | `2.4.0-rc.3` | `2.4.0rc3` |
 
 - Start release preparation with a clean worktree. Update only participating
-  manifests with exact values derived from `VERSION`. The pnpm command below
-  allows the expected edits in that batch and disables automatic commits and
-  tags. The uv command defers locking and syncing until the batch is complete.
+  manifests with exact values derived from `VERSION`. Use the pnpm example
+  when the pinned release has a built-in `version` command that supports the
+  exact filter and options. Otherwise, update `version` in each selected
+  `package.json` with a structured manifest edit. The pnpm example allows the
+  expected batch edits and disables automatic commits and tags. The uv command
+  defers locking and syncing until the batch is complete.
 
   ```shell
   pnpm --filter @example/web --fail-if-no-match version 2.4.0-rc.3 --no-git-tag-version --no-git-checks
@@ -97,10 +100,11 @@ target "worker" {
 
 Sources include [Bake configuration][bake], [the Buildx Bake CLI][cli],
 [Semantic Versioning][semver], [Python package version specifiers][pep440],
-and [uv package versioning][uv].
+[pnpm package versioning][pnpm-version], and [uv package versioning][uv].
 
 [bake]: https://docs.docker.com/build/bake/reference/
 [cli]: https://docs.docker.com/reference/cli/docker/buildx/bake/
 [semver]: https://semver.org/
 [pep440]: https://packaging.python.org/en/latest/specifications/version-specifiers/
+[pnpm-version]: https://pnpm.io/cli/version
 [uv]: https://docs.astral.sh/uv/guides/package/

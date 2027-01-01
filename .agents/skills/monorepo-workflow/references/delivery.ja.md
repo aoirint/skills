@@ -68,7 +68,9 @@ target "worker" {
   | `2.4.0-rc.3` | `2.4.0-rc.3` | `2.4.0rc3` |
 
 - 変更のないワークツリーからリリース準備を始める。対象マニフェストだけに `VERSION` から導いた固定値を反映する。
-  下の pnpm コマンドは、一括更新で予定した差分を許容し、コミットとタグの自動作成を無効にする。
+  pnpm の例は、固定した版に組み込みの `version` コマンドがあり、フィルターとオプションに対応する場合に使う。
+  それ以外は、選択した各 `package.json` の `version` を構造化編集で更新する。下の pnpm コマンドは、
+  一括更新で予定した差分を許容し、コミットとタグの自動作成を無効にする。
   uv コマンドは、ロック更新と同期を一括更新の完了まで延期する。
 
   ```shell
@@ -84,10 +86,11 @@ target "worker" {
   再試行時は一致する公開済み成果物を確認して再利用する。競合や既存タグは VERSION 起点の規約に従う。
 
 [Bake の設定][bake]、[Buildx Bake の CLI][cli]、[Semantic Versioning][semver]、
-[Python パッケージの版仕様][pep440]、[uv のパッケージ版更新][uv]を参照する。
+[Python パッケージの版仕様][pep440]、[pnpm のパッケージ版更新][pnpm-version]、[uv のパッケージ版更新][uv]を参照する。
 
 [bake]: https://docs.docker.com/build/bake/reference/
 [cli]: https://docs.docker.com/reference/cli/docker/buildx/bake/
 [semver]: https://semver.org/
 [pep440]: https://packaging.python.org/en/latest/specifications/version-specifiers/
+[pnpm-version]: https://pnpm.io/cli/version
 [uv]: https://docs.astral.sh/uv/guides/package/
