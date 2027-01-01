@@ -84,6 +84,11 @@ lock entry is missing. `lockfile = true` enables lockfile management, including
 automatic creation when running unlocked. Use `mise install --locked` for
 explicit reproduction commands.
 
+`[settings].locked` applies to tools loaded from parent, user, and system
+configurations as well as the current project. Keep the inherited tools
+locked in the configuration roots that declare them. Verify the locked
+workflow with the settings contributors normally inherit.
+
 Use a targeted `mise lock <tool>` only for an authorized update. Reject:
 
 - missing platform entries;
